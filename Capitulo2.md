@@ -16,6 +16,8 @@ Se seleccionaron tres competidores: SIT-OPTICAL, OptiGestion y OPTOL. Los dos pr
 La selección de estos competidores permite contrastar la propuesta de OptiFlow con soluciones existentes que ya cubren parcialmente las necesidades identificadas. Por este motivo, el análisis no se limita a comparar funcionalidades, sino que busca identificar oportunidades reales de diferenciación en términos de movilidad, experiencia de usuario, integración entre áreas y trazabilidad del flujo completo de una orden óptica.
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.1.1. Análisis competitivo
 
 El análisis competitivo tiene como objetivo identificar las principales diferencias entre OptiFlow y las soluciones existentes para la gestión de ópticas, permitiendo reconocer oportunidades de diferenciación y establecer estrategias frente a los principales competidores del mercado (ver Tabla 7).
@@ -247,6 +249,8 @@ El análisis competitivo tiene como objetivo identificar las principales diferen
 </table>
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
 A partir del análisis competitivo realizado sobre SIT-OPTICAL, OptiGestion y OPTOL, OptiFlow plantea una serie de estrategias orientadas a responder a las fortalezas de los competidores, aprovechar oportunidades identificadas en sus debilidades y reforzar los elementos diferenciales de la propuesta. Estas estrategias se enfocan principalmente en la simplicidad operativa, la continuidad de la información, la especialización por roles y el aprovechamiento del contexto móvil.
@@ -281,6 +285,8 @@ OptiFlow buscará reducir esta barrera mediante un proceso de adopción progresi
 Los competidores ya incorporan mecanismos relacionados con seguimiento de órdenes y notificaciones, por lo que OptiFlow deberá ofrecer una experiencia clara y consistente en este aspecto para generar valor adicional tanto para el personal como para los pacientes.
 
 Como tácticas, se plantea implementar estados comprensibles para las órdenes, notificaciones push ante cambios relevantes y mecanismos para consultar recetas y seguimiento de pedidos. Esto busca reducir consultas repetitivas mediante llamadas o mensajería y aumentar la transparencia durante el proceso de fabricación de los lentes.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 2.2. Entrevistas
 
@@ -322,6 +328,8 @@ Preguntas generales:
 13. ¿Qué canales digitales utilizas para investigar ofertas, marcas de monturas o salud visual antes de comprar?
 14. ¿Has tenido problemas para recordar el tipo de luna o tratamiento que compraste en tu última visita?
 15. ¿Qué haría que recomiendes una óptica a tus familiares o amigos sobre otras alternativas?
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.2.2. Registro de entrevistas
 
@@ -465,6 +473,8 @@ El registro de la entrevista 3 del segmento clientes de la óptica se detalla en
 | **Resumen** | Antares Megan Celis es una joven de 18 años que reside en San Juan de Lurigancho. Utiliza principalmente su celular y laptop durante el día y pasa aproximadamente entre 8 y 9 horas frente a pantallas debido a sus actividades diarias y entretenimiento. Actualmente utiliza lentes de visión sencilla para corregir la miopía y suele acudir a la óptica aproximadamente una vez al año o cuando percibe cambios en su visión. Durante la entrevista señaló que valora principalmente una buena asesoría y la puntualidad en la entrega de sus lentes. Además, mostró interés en contar con una solución digital que le permita acceder desde su teléfono a su receta e historial visual, ya que suele olvidar datos como la medida, el tipo de luna o los tratamientos adquiridos anteriormente. También considera útil poder rastrear en tiempo real el estado de fabricación de sus lentes para saber cuándo estarán listos sin necesidad de contactar constantemente a la óptica. Prefiere recibir notificaciones y recordatorios mediante WhatsApp, tanto para conocer cuándo sus lentes están disponibles como para recordar futuros controles visuales. Finalmente, considera que una buena atención, la claridad en los precios, el asesoramiento y el cumplimiento de los tiempos de entrega son factores importantes para recomendar una óptica a familiares o amigos. |
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.2.3. Análisis de entrevistas
 
 El análisis de las entrevistas organiza los hallazgos por segmento para fundamentar los perfiles de usuario y las decisiones de diseño. Los porcentajes describen solo a los participantes entrevistados.
@@ -488,6 +498,8 @@ En conclusión, el 100% de los entrevistados presenta expectativas relacionadas 
 **Conclusión del análisis**
 
 En conjunto, las entrevistas identifican necesidades de acceso a la información, coordinación y seguimiento que orientan la propuesta de OptiFlow. Los testimonios aportan evidencia cualitativa para priorizar requisitos, pero no permiten demostrar por sí solos una reducción de errores, tiempos o costos. Esos efectos deberán contrastarse mediante evaluaciones posteriores de la solución.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 2.3. Needfinding
 
@@ -528,6 +540,8 @@ Para este segmento se elaboró el User Persona Valeria Morales. Se consideraron 
   <img src="assets/cap2/Valeria Morales.png">
 </div>
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.3.2. User Task Matrix
 
@@ -604,6 +618,8 @@ Por otro lado, la Verificación de disponibilidad y stock de productos y el Cier
 
 <div style="page-break-after: always;"></div>
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.3.3. User Journey Mapping
 
 El User Journey Mapping representa las etapas del servicio óptico y las expectativas, dificultades y emociones asociadas a cada una. Permite relacionar los puntos de fricción del proceso actual con las oportunidades de diseño de OptiFlow, sin confundir la experiencia propuesta con una mejora ya validada.
@@ -642,6 +658,8 @@ El recorrido de Valeria Morales abarca desde la necesidad de atención visual ha
 </div>
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.3.4. Empathy Mapping
 
 El Empathy Mapping es una herramienta de diseño centrada en el usuario que permite profundizar en la comprensión de los arquetipos identificados, analizando lo que dicen, hacen, piensan, sienten, oyen y ven durante su interacción con los servicios ópticos. Este análisis resulta fundamental para alinear los requisitos funcionales de OptiFlow con los dolores (*pains*) y motivaciones (*gains*) prioritarios de cada segmento.
@@ -679,6 +697,8 @@ Se detalla el mapa de empatía de Valeria Morales, reflejando su experiencia com
   <img src="assets/cap2/Empathy map 2.png"/>
 </div>
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.3.5. Big Picture EventStorming
 
@@ -749,6 +769,8 @@ Las fronteras funcionales y semánticas descubiertas durante el Big Picture Even
 - **Production & Tracking Context:** Administra la orden de trabajo en taller, el tablero Kanban y la trazabilidad de fabricación.
 - **Store Management & Inventory Context:** Controla el catálogo de monturas, precios, reabastecimiento y stock físico.
 - **Notification & Loyalty Context:** Gestiona los avisos de recojo mediante notificaciones push (Firebase Cloud Messaging), encuestas de satisfacción y recordatorios preventivos de salud visual.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.3.6. Ubiquitous Language
 
@@ -838,6 +860,8 @@ El lenguaje ubicuo constituye el vocabulario común y riguroso compartido entre 
   </tbody>
 </table>
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## 2.4. Requirements Specification
 
 ### 2.4.1. User Stories
@@ -875,6 +899,8 @@ Esta sección presenta las historias de usuario de **OptiFlow** para los proceso
 | EP08 / US19 | Generación y exportación de reportes | **Como** administrador, **quiero** generar y exportar reportes de las operaciones de la óptica **para** analizar y compartir información con las áreas correspondientes. | **Escenario 1:** Reporte generado. **Dado que** existen datos en el periodo seleccionado, **cuando** el administrador solicita un reporte, **entonces** el sistema genera el documento con la información correspondiente.<br><br>**Escenario 2:** Sin datos. **Dado que** el periodo seleccionado no contiene registros, **cuando** se solicita el reporte, **entonces** el sistema informa que no existen datos disponibles para exportar. | EP08: Analytics & Reporting |
 | EP09 / US20 | Consulta de información sin conexión | **Como** usuario de la aplicación, **quiero** consultar la última información descargada aunque no tenga conexión a internet **para** seguir revisando mis citas, pedidos, avisos y el catálogo durante una interrupción temporal. | **Escenario 1:** Consulta sin conexión. **Dado que** el usuario abrió antes sus citas, pedidos, avisos o el catálogo con conexión, **cuando** el dispositivo pierde la conexión, **entonces** la aplicación muestra la información guardada en el dispositivo e indica la fecha de su última actualización.<br><br>**Escenario 2:** Operación que requiere conexión. **Dado que** el dispositivo no tiene conexión, **cuando** el usuario intenta reservar, pagar o registrar información, **entonces** la aplicación le indica que la operación requiere conexión y no la envía. | EP09: Mobile Offline Capability |
 | EP04 / US21 | Probador virtual de monturas | **Como** paciente, **quiero** probarme virtualmente las monturas del catálogo con la cámara frontal de mi celular **para** elegir el modelo que mejor se adapta a mi rostro antes de visitar la óptica. | **Escenario 1:** Prueba de montura. **Dado que** la montura tiene un modelo de prueba virtual, **cuando** el paciente selecciona "Probar" y concede el permiso de cámara, **entonces** la aplicación muestra la montura sobre su rostro en tiempo real mediante la detección de rostro de ML Kit.<br><br>**Escenario 2:** Montura sin modelo virtual. **Dado que** la montura no tiene un modelo de prueba virtual, **cuando** el paciente consulta su detalle, **entonces** la aplicación no muestra la opción "Probar". | EP04: Inventory & Catalog Management |
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.4.2. Impact Mapping
 
 El Impact Mapping es una herramienta que nos permitió estructurar y visualizar de manera clara la relación entre los objetivos del proyecto, los actores involucrados y las funcionalidades propuestas en la solución. A partir de la información recopilada en las entrevistas y el análisis de necesidades, se identificaron los principales problemas que enfrentan los usuarios.
@@ -908,6 +934,8 @@ El Impact Map del segmento clientes de la óptica se presenta en la Figura 18.
 <div align="center"><img src="assets/cap2/IMPACT MAPPING 2.png">
 </div>
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.4.3. Product Backlog
 
@@ -944,6 +972,8 @@ El backlog relaciona las historias con su prioridad y estimación para organizar
 | **19** | **US19** | Generación y exportación de reportes | **Como** administrador, **quiero** generar y exportar reportes de las operaciones de la óptica **para** analizar y compartir información relevante del negocio. | **5** |
 | **20** | **US20** | Consulta de información sin conexión | **Como** usuario de la aplicación, **quiero** consultar la última información descargada cuando no tenga conexión a internet **para** evitar interrupciones en la consulta. | **5** |
 | **21** | **US21** | Probador virtual de monturas | **Como** paciente, **quiero** probarme virtualmente las monturas del catálogo con la cámara de mi celular **para** elegir el modelo que mejor se adapta a mi rostro. | **8** |
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
@@ -1287,6 +1317,8 @@ Los siguientes canvases complementan las tablas anteriores con propósito, regla
 *Bounded Context Canvas del Store Management & Inventory Context*
 ![canvas-store-inventory.png](assets/cap2/bounded-context-canvases/canvas-store-inventory.png)
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.5.2. Context Mapping
 
 El Context Mapping representa las relaciones estructurales entre los cinco Bounded Contexts de OptiFlow: qué contexto provee información (upstream), qué contexto la consume (downstream) y cómo se protege el modelo de cada uno durante la integración (DDD Crew, s. f.-b). El mapa se elaboró a partir de los resultados del EventStorming, de los eventos identificados en los Domain Message Flows de la sección 2.5.1.2 y de los Bounded Context Canvases de la sección 2.5.1.3.
@@ -1489,6 +1521,8 @@ La relación entre Firebase Cloud Messaging y Notification & Loyalty se muestra 
 - **Firebase Cloud Messaging como upstream:** servicio externo de Google que entrega notificaciones push a los dispositivos Android a partir de un token de registro.
 - **Notification & Loyalty como downstream:** registra cada aviso en su modelo (`Notification`) y su ACL (`FirebaseMessagingAdapter`) lo traduce al formato de mensaje de Firebase Cloud Messaging, con el token del dispositivo del paciente (`DeviceToken`). Si el envío falla, la notificación queda registrada y el paciente puede consultarla en la aplicación.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.5.3. Software Architecture
 
 #### 2.5.3.1. Software Architecture Context Level Diagrams
@@ -1550,6 +1584,8 @@ La configuración de cada entorno se detalla en la sección 4.1.4 (ver Figura 42
 
 
 <a id="Tactical-Level Domain-Driven Design"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## 2.6. Tactical-Level Domain-Driven Design
 
 Los cinco contextos de OptiFlow comparten una sola base de datos PostgreSQL. El backend accede a ella mediante JPA/Hibernate. La separación por Bounded Context organiza las responsabilidades y las reglas del negocio, sin crear una base de datos por contexto. Las migraciones V1 a V9 definen 27 tablas: siete de Search & Booking, siete de Clinical & Commercial, cinco de Production & Tracking, cinco de Store Management & Inventory y tres de Notification & Loyalty.
@@ -1563,6 +1599,8 @@ Las relaciones físicas del modelo corresponden a las claves foráneas declarada
 Los diagramas de base de datos de las Figuras 45, 48, 51 y 57 se elaboraron directamente a partir de las migraciones V1–V9: muestran cada tabla con sus columnas, tipos, nulabilidad, claves primarias, claves foráneas y restricciones `UNIQUE`; los `CHECK` y los índices se describen en el texto de cada contexto. Los identificadores sin `FOREIGN KEY` no se dibujan como relaciones. La Figura 54 corresponde a Store Management & Inventory (migración V6).
 
 <a id="2.6.1. Bounded Context: Search & Booking Context"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.6.1. Bounded Context: Search & Booking Context
 
 <a id="2.6.1.1. Domain Layer"></a>
@@ -2240,6 +2278,8 @@ Las fechas y horas de V1 se representan como `TIMESTAMP WITH TIME ZONE`. Los est
 
 
 <a id="2.6.2. Bounded Context: Clinical & Commercial Context"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.6.2. Bounded Context: Clinical & Commercial Context
 
 <a id="2.6.2.1. Domain Layer"></a>
@@ -2433,6 +2473,8 @@ Las relaciones se establecen mediante Primary Keys, Foreign Keys y restricciones
 
 
 <a id="2.6.3. Bounded Context: Production & Tracking Context"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.6.3. Bounded Context: Production & Tracking Context
 
 <a id="2.6.3.1. Domain Layer"></a>
@@ -2862,6 +2904,8 @@ Las fechas estimadas usan `DATE`, mientras que los momentos de creación, cambio
 
 
 <a id="2.6.4. Bounded Context: Store Management & Inventory Contexty"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.6.4. Bounded Context: Store Management & Inventory Context
 
 Store Management & Inventory se implementa como un módulo del backend, con persistencia en la base PostgreSQL compartida mediante la migración V6. Recibe `SaleWasClosed` para descontar del stock los productos vendidos y genera las alertas de stock crítico.
@@ -3275,6 +3319,8 @@ Las tablas son `frame_models`, `inventories`, `inventory_stocks`, `suppliers` y 
 
 
 <a id="2.6.5. Bounded Context: Notification & Loyalty Context"></a>
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.6.5. Bounded Context: Notification & Loyalty Context
 
 Notification & Loyalty registra cada aviso en su modelo (`Notification`), lo envía como notificación push mediante Firebase Cloud Messaging al dispositivo del paciente (`DeviceToken`) y gestiona los beneficios de fidelización (`LoyaltyAccount`). La persistencia se documenta en 2.6.5.4 y 2.6.5.6.2.
