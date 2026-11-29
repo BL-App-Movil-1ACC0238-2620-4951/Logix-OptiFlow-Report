@@ -16,6 +16,8 @@ Las entrevistas y la evaluación heurística anteriores encontraron problemas de
 
 Las hipótesis de Lean UX siguen como metas: aumentar la conversión comercial en 20%, reducir los tiempos de entrega al menos en 25%, superar el 95% de cumplimiento de plazos y disminuir las consultas manuales en 80% en los primeros tres meses de uso. Para la hipótesis de inventario hay que medir tiempos de consulta y diferencias de stock. Las pruebas técnicas de AV2 todavía no permiten confirmar estas mejoras; para eso hay que usar el producto en una óptica durante un tiempo.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## Recomendaciones
 
 1. Terminar la integración de Flutter: actualizar las rutas, el formato de sesión y el encabezado Bearer, y probar con cuentas separadas las funciones del paciente y del personal.
@@ -24,6 +26,8 @@ Las hipótesis de Lean UX siguen como metas: aumentar la conversión comercial e
 4. Repetir las tareas con entre tres y cinco participantes por segmento. Anotar el tiempo, la ayuda que necesitaron, los errores y sus comentarios, y compararlos con la evaluación heurística anterior.
 5. Medir las hipótesis con una línea base y un periodo de observación: conversión, tiempos de entrega, cumplimiento de plazos, consultas manuales y diferencias de inventario. En el siguiente incremento, priorizar las funciones que guarden los datos necesarios para esas medidas.
 6. Mantener al día el tablero, la matriz de responsabilidades y las evidencias de cada versión, y que cada dato del informe tenga el enlace al commit o al archivo de donde sale.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## Video App Validation
 
@@ -41,21 +45,23 @@ La Tabla CO1 registra los datos del video y el minuto en que empieza cada sesió
 
 | Dato | Registro |
 |---|---|
-| Versión de la aplicación / commit | |
-| Dispositivo y sistema operativo | |
-| Enlace de distribución | |
-| Video en OneDrive / Microsoft Stream | |
-| Duración total | |
-| Inicio de las sesiones por segmento | |
-| Captura representativa | |
+| Versión de la aplicación / commit | Aplicación Android/Kotlin, versión 1.0 (1), commit `22bf023`; backend `71ed60c` en Render. |
+| Dispositivo y sistema operativo | Celular Android (registro "Android / Móvil" de la [Tabla 137](Capitulo4.md#tabla-137)). |
+| Enlace de distribución | Firebase App Distribution, grupo `optiflow-testers`: [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
+| Video en OneDrive / Microsoft Stream | [Video entrevista 1 – Personal de óptica](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) y [Video entrevista 2 – Paciente](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing), grabados el 12/11/2026. |
+| Duración total | 32 minutos: 19 minutos de la sesión con el personal de óptica y 13 minutos de la sesión con el paciente. |
+| Inicio de las sesiones por segmento | Personal de óptica (V2-S01, Camila Gutiérrez): 00:00 del video de la entrevista 1. Paciente (V2-P01, Juan Pablo): 00:00 del video de la entrevista 2. |
+| Captura representativa | [Figura 209](Capitulo4.md#figura-209) (personal de óptica) y [Figura 210](Capitulo4.md#figura-210) (paciente). |
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## Video About the Product
 
 El video presenta OptiFlow como una solución que reúne en un solo lugar la información y los procesos de la atención en ópticas. Muestra las funciones para el paciente —búsqueda de ópticas en un mapa, reserva de citas, pedidos, avisos y prueba virtual de monturas— y para el personal de la óptica —cotizaciones, ventas, inventario, taller y reportes—, además de la seguridad y los servicios en la nube. La captura muestra la búsqueda de ópticas cercanas y la opción de reservar una cita.
 
-<a id="figura-209"></a>
+<a id="figura-211"></a>
 
-**Figura 209**
+**Figura 211**
 
 *Búsqueda de ópticas cercanas y opción de reservar una cita en OptiFlow*
 
@@ -71,13 +77,15 @@ El video presenta OptiFlow como una solución que reúne en un solo lugar la inf
 - [OneDrive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417405_upc_edu_pe/IQDkcvZ_f404Q7KTI0hx7GlBAcd_AJtuvGxw_VgAyL_fvk0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=pagewO)
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## Video About the Team
 
 El video empieza con una portada del equipo Logix y sigue con el testimonio de cada uno de los cinco integrantes.
 
-<a id="figura-210"></a>
+<a id="figura-212"></a>
 
-**Figura 210**
+**Figura 212**
 
 *Portada del video About the Team del equipo Logix*
 

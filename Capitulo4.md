@@ -10,6 +10,8 @@ Cada evidencia identifica la versión del producto y el entorno de ejecución.
 
 **Recorrido del capítulo:** [configuración](#41-software-configuration-management), [Sprint 1](#421-sprint-1), [Sprint 2](#422-sprint-2) y [validación](#43-validation-interviews).
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 4.1. Software Configuration Management
 
 #### 4.1.1. Software Development Environment Configuration
@@ -110,7 +112,7 @@ Ruta de referencia: https://miro.com
 
 Para AV2 se incorpora [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). La revisión `0344413` define la versión `1.0.0+1` y exige Dart `>=3.5.0 <4.0.0`. Utiliza `go_router` para las rutas, `provider` para el estado, `http` para las solicitudes y `shared_preferences` para datos locales de sesión y preferencias. Las dependencias se encuentran declaradas en `pubspec.yaml`.
 
-La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** ____________________.
+La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
 ##### Desarrollo y pruebas de servicios
 
@@ -291,6 +293,8 @@ El Deployment Diagram muestra los nodos de publicación y ejecución de OptiFlow
 
 
 <a id="42-landing-page--mobile-application-implementation"></a>
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 4.2. Landing Page, Services & Applications Implementation
 ### 4.2.1. Sprint 1
@@ -1452,6 +1456,8 @@ Los commits por semana del repositorio de la aplicación móvil se observan en l
 
 ![Commits de la app móvil](assets/cap4/sprint1/insights-activity-mobile.png)
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 4.2.2. Sprint 2
 
 El Sprint 2 amplía el trabajo del primer incremento con la versión `/api/v1` de los servicios, autenticación con tokens, permisos por rol, ubicación de las ópticas, la aplicación Android en Kotlin conectada a esos servicios y una nueva aplicación Flutter. La Landing Page incorpora ajustes de navegación, accesibilidad y publicación. Cada sección indica el commit o la versión de cada repositorio, revisados el 11/11/2026.
@@ -1767,7 +1773,15 @@ mvn -B test
 mvn -B -DskipTests package
 ```
 
-**Resultados de `flutter pub get`, `flutter analyze` y `flutter test`:** ____________________.
+Desde el cliente Flutter en `develop`, commit `68a352e` (versión `1.1.0+2`):
+
+```powershell
+flutter pub get
+flutter analyze
+flutter test
+```
+
+**Resultados de `flutter pub get`, `flutter analyze` y `flutter test`:** se ejecutaron el 27/11/2026 con Flutter 3.47.9 y Dart 3.13.7. `flutter pub get` resolvió todas las dependencias sin errores (*Got dependencies!*); `flutter analyze` terminó sin observaciones (*No issues found!*), y `flutter test` aprobó las 53 pruebas de los diez archivos de la carpeta `test` (*All tests passed!*), entre ellas las de autenticación, reserva, atención clínica, ventas, inventario, acceso por rol, sesión y estados de cita.
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -2090,7 +2104,7 @@ La Tabla 135 muestra la versión de cada producto y dónde está publicada.
 | Landing Page | `main`, `ef1c032`; enlace de descarga en `6258035`. | [Workflow completado correctamente](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) y página pública en línea el 08/11/2026. La [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746) publicó `6258035` el 11/11/2026. | Publicada; capturas en las Figuras 199 y 200. El botón de descarga enlaza el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) de la versión 1.0 desde el commit `6258035`, del 11/11/2026. |
 | Backend | `develop`, `71ed60c`. | 133 pruebas aprobadas, [CI exitosa](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) y 70 operaciones documentadas. | `71ed60c` activo en Render desde el 11/11/2026; Swagger publicado en la Figura 173. |
 | Android/Kotlin | `develop`, `22bf023`, versión 1.0 (1). | APK release firmado, instalado y probado contra Render. | Distribuida el 11/11/2026 por Firebase App Distribution al grupo `optiflow-testers`; [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
-| Flutter | `main`, `0344413`, versión `1.0.0+1`. | Código publicado y definición de pantallas, cliente HTTP y prueba de estados. | APK, enlace de distribución y captura de versión: ____________________. |
+| Flutter | `main`, `0344413`, versión `1.0.0+1`. | Código publicado y definición de pantallas, cliente HTTP y prueba de estados. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
 
 ##### Publicación de la Landing Page
 
@@ -2217,6 +2231,8 @@ Las Figuras 204, 205, 206 y 207 muestran los paneles de contribuciones de [backe
 
 El backend y la aplicación Kotlin están publicados y probados. El cliente Flutter termina de conectarse a la API `/api/v1` según la Tabla 130.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de entrevistas
@@ -2284,7 +2300,9 @@ En cada sesión se anota la aplicación usada, la versión del APK, el dispositi
 
 Se consideran entre tres y cinco participantes de cada segmento. En el registro de cada participante se anotan nombres y apellidos, edad, distrito, fecha, versión y dispositivo, enlace del video, inicio y duración, captura representativa y resumen de sus comentarios. Sus observaciones se comparan con los problemas de usabilidad ya encontrados y se vuelven a revisar en la versión corregida.
 
-**Cliente, versión y dispositivo usados en AV2:** ____________________.
+**Cliente, versión y dispositivo usados en AV2:** aplicación Android/Kotlin, versión 1.0 (1), commit `22bf023`, instalada desde Firebase App Distribution en celulares Android y conectada al backend `71ed60c` en Render. El cliente Flutter no se utilizó en las sesiones de AV2.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 4.3.2. Registro de entrevistas
 

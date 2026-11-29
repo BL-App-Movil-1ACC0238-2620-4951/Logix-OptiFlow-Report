@@ -85,6 +85,8 @@ El registro de versiones del informe se detalla en la Tabla 1.
 | AV2 | 12/11/2026 | Atoche Nicolas Fernando <br><br> Becerra Felix Orlando <br><br> Celis Eslander <br><br> Morocho Pinedo Mariana <br><br> Quispe César Augusto | Corrección de las observaciones del TB1: Domain Message Flows y Context Mapping con las consultas entre contextos, la pasarela de pagos y Firebase Cloud Messaging; EventStorming, Ubiquitous Language y Bounded Context Canvases; diagramas C4 de contexto, contenedores, componentes y despliegue; diagramas de clases y de base de datos alineados con las migraciones de PostgreSQL; diseño táctico de los cinco Bounded Contexts; documentación de los Web Services de la API `/api/v1`; y actualización de las User Stories, el Product Backlog, la Style Guide, la Information Architecture, la Landing Page y los wireframes, wireflows y mock-ups de la aplicación móvil. Desarrollo del Sprint 2 en el Capítulo IV: planning, aspect leaders, backlog y tablero, evidencias de desarrollo, pruebas automatizadas, ejecución de la aplicación Kotlin para pacientes y personal, documentación de los servicios desplegados en Render, despliegue de la Landing Page, el backend y la versión 1.0 en Firebase App Distribution, y colaboración del equipo. Registro de los videos About the Product y About the Team, y actualización de las conclusiones, el Student Outcome y Project Report Collaboration Insights. |
 <div style="page-break-after: always;"></div>
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 # Project Report Collaboration Insights
 
 Para el desarrollo del **Project Report**, el equipo utiliza un repositorio dentro de la organización en GitHub. A continuación, se presenta la evidencia de colaboración de cada entregable, en coherencia con el **Registro de Versiones del Informe**.
@@ -266,6 +268,8 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
 | Morocho Pinedo, Mariana | `Patto04` | 11 | 388 | 253 |
 | Quispe Llacsahuanga, César Augusto | `user20-bit` | 10 | 413 | 270 |
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 # Tabla de Contenidos
 
@@ -489,49 +493,49 @@ En OptiFlow, este aprendizaje se relaciona con la investigación del dominio, la
     <th>Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.</th>
     <td>
 
-<b>Atoche Nicolas Fernando: AV1</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: AV1</b><br>
 Durante el desarrollo del AV1, actualicé mis conocimientos relacionados con el análisis y diseño de soluciones de software mediante la investigación y aplicación de conceptos como Lean UX, User Personas, User Journey Mapping, Empathy Mapping y Big Picture EventStorming. Asimismo, reforcé conocimientos relacionados con la identificación de necesidades de los usuarios y la representación de sus experiencias, permitiéndome aplicar estos conceptos de manera adecuada dentro del proyecto.<br><br>
 
-<b>Atoche Nicolas Fernando: TB1</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: TB1</b><br>
 Durante el TB1, actualicé mis conocimientos sobre la configuración de entornos de desarrollo, GitFlow y la configuración de despliegue al documentar las herramientas, los repositorios y las convenciones del proyecto en el Capítulo IV. Además, utilicé Figma para elaborar el wireframe y el mock-up de la Landing Page, y revisé el proceso de EventStorming para corregir las observaciones del AV1.<br><br>
 
-<b>Atoche Nicolas Fernando: AV2</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: AV2</b><br>
 Durante el AV2, actualicé mis conocimientos sobre EventStorming, Bounded Context Canvases y el modelo C4 al corregir los diagramas de contexto y contenedores según la implementación del backend. También revisé el diseño táctico de Clinical & Commercial y la configuración de desarrollo y despliegue del Capítulo IV.<br><br>
 
-<b>Becerra Felix Orlando: AV1</b><br>
+<b>Becerra Ttito, Felix Orlando: AV1</b><br>
 Durante el desarrollo del AV1, amplié mis conocimientos sobre análisis competitivo, entrevistas y procesos de Needfinding. Profundicé en herramientas como User Task Matrix, User Personas, User Journey Mapping y análisis de entrevistas, las cuales permitieron identificar las principales necesidades y características de los segmentos objetivo. La investigación realizada contribuyó a mejorar mi comprensión sobre el proceso de levantamiento y análisis de información para una solución de software.<br><br>
 
-<b>Becerra Felix Orlando: TB1</b><br>
+<b>Becerra Ttito, Felix Orlando: TB1</b><br>
 Durante el TB1, aprendí a documentar servicios web con OpenAPI y Swagger UI, a desplegar un backend de Spring Boot con Docker en Render y a distribuir una aplicación Android mediante Firebase App Distribution. Apliqué estos conocimientos al elaborar las evidencias de documentación de servicios, despliegue y colaboración del Sprint 1.<br><br>
 
-<b>Becerra Felix Orlando: AV2</b><br>
+<b>Becerra Ttito, Felix Orlando: AV2</b><br>
 Durante el AV2, profundicé en Domain Message Flows y Context Mapping para representar las consultas entre contextos, la pasarela de pagos y Firebase Cloud Messaging. Además, apliqué pruebas unitarias, de integración y de aceptación con JUnit, MockMvc y Cucumber, e integré la aplicación Kotlin con la API `/api/v1`, Hilt y Room antes de firmar y distribuir la versión 1.0.<br><br>
 
-<b>Celis Eslander: AV1</b><br>
+<b>Celis Berrospi, Eslander: AV1</b><br>
 Durante el desarrollo del AV1, actualicé mis conocimientos relacionados con la especificación de requisitos y Strategic-Level Domain-Driven Design. Profundicé en conceptos como User Stories, Product Backlog, Impact Mapping, EventStorming, Ubiquitous Language, Candidate Context Discovery, Domain Message Flows Modeling y Bounded Context Canvases. Esto me permitió comprender mejor cómo organizar los requisitos y dividir el dominio de una solución de software en contextos claramente definidos.<br><br>
 
-<b>Celis Eslander: TB1</b><br>
+<b>Celis Berrospi, Eslander: TB1</b><br>
 Durante el TB1, actualicé mis conocimientos sobre la planificación de un sprint con Scrum, la elaboración del Sprint Backlog y la definición de pruebas de aceptación con Gherkin. Apliqué estos conceptos al documentar el Sprint 1 y al corregir las observaciones del AV1 sobre EventStorming, Domain Message Flows, Bounded Context Canvases y el modelo C4.<br><br>
 
-<b>Celis Eslander: AV2</b><br>
+<b>Celis Berrospi, Eslander: AV2</b><br>
 Durante el AV2, actualicé mis conocimientos sobre el modelado de datos en PostgreSQL y su relación con el diseño táctico al alinear Production & Tracking, Store Management & Inventory y Notification & Loyalty con las migraciones del backend. También apliqué Scrum en la planificación, el backlog y las evidencias del Sprint 2.<br><br>
 
-<b>Morocho Pinedo Mariana: AV1</b><br>
+<b>Morocho Pinedo, Mariana: AV1</b><br>
 Durante el desarrollo del AV1, reforcé mis conocimientos relacionados con la definición de una propuesta de solución mediante el Startup Profile, Solution Profile y Lean UX Process. Profundicé en conceptos como Lean UX Problem Statements, Lean UX Assumptions, Lean UX Hypothesis Statements y Lean UX Canvas, aplicándolos para analizar la problemática, identificar supuestos y establecer hipótesis relacionadas con las necesidades de los segmentos objetivo.<br><br>
 
-<b>Morocho Pinedo Mariana: TB1</b><br>
+<b>Morocho Pinedo, Mariana: TB1</b><br>
 Durante el TB1, reforcé mis conocimientos de diseño de interfaces al elaborar en Figma los wireframes de la Landing Page y de la aplicación móvil. Esto me permitió aplicar criterios de jerarquía visual, consistencia y navegación por rol en las pantallas del paciente y del personal de la óptica.<br><br>
 
-<b>Morocho Pinedo Mariana: AV2</b><br>
+<b>Morocho Pinedo, Mariana: AV2</b><br>
 Durante el AV2, reforcé mis conocimientos de diseño de interfaces móviles al actualizar en Figma los wireframes, wireflows y mock-ups según las funciones implementadas en la aplicación. También actualicé los diagramas de componentes y de despliegue, y la Landing Page.<br><br>
 
-<b>Quispe César Augusto: AV1</b><br>
+<b>Quispe Llacsahuanga, César Augusto: AV1</b><br>
 Durante el desarrollo del AV1, actualicé mis conocimientos relacionados con Domain-Driven Design y arquitectura de software. Profundicé en conceptos como Context Mapping, Bounded Contexts, Domain Layer, Application Layer, Interface Layer e Infrastructure Layer. Asimismo, reforcé mis conocimientos sobre diagramas de arquitectura a nivel de Context, Container, Component y Code, además del diseño de diagramas de clases y base de datos correspondientes a los diferentes Bounded Contexts de la solución.<br><br>
 
-<b>Quispe César Augusto: TB1</b><br>
+<b>Quispe Llacsahuanga, César Augusto: TB1</b><br>
 Durante el TB1, profundicé en conceptos de diseño UX/UI y de Information Architecture, como Organization, Labeling, Searching y Navigation Systems, además de SEO tags y meta tags. Apliqué estos conocimientos al definir las Style Guidelines y la arquitectura de información del Capítulo III, y al implementar el flujo de búsqueda y reserva de la aplicación móvil conectado al backend.<br><br>
 
-<b>Quispe César Augusto: AV2</b><br>
+<b>Quispe Llacsahuanga, César Augusto: AV2</b><br>
 Durante el AV2, actualicé mis conocimientos sobre diseño táctico y modelado de bases de datos al revisar Search & Booking y los diagramas de base de datos de los contextos según las migraciones del backend. También actualicé las User Stories, el Product Backlog, la Style Guide y la Information Architecture, y preparé los videos About the Product y About the Team.<br><br>
     </td>
     <td>
@@ -544,49 +548,49 @@ Durante el AV2, el equipo actualizó sus conocimientos sobre modelado de datos e
     <th>Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.</th>
     <td>
 
-<b>Atoche Nicolas Fernando: AV1</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: AV1</b><br>
 Durante el desarrollo del AV1, reconocí la importancia de mantener un aprendizaje permanente debido a la necesidad de comprender y aplicar herramientas como Lean UX, User Journey Mapping, Empathy Mapping y EventStorming. La revisión de documentación y materiales de apoyo fue necesaria para desarrollar correctamente estas actividades, permitiéndome comprender que en el desarrollo profesional es fundamental continuar adquiriendo nuevos conocimientos y adaptarse a diferentes metodologías de trabajo.<br><br>
 
-<b>Atoche Nicolas Fernando: TB1</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: TB1</b><br>
 Durante el TB1, reconocí que cada herramienta de control de versiones y de despliegue tiene configuraciones propias que debo revisar en su documentación antes de utilizarlas. Documentar el entorno del proyecto me mostró que necesito actualizar mis conocimientos de forma constante para mantener un flujo de trabajo ordenado en equipo.<br><br>
 
-<b>Atoche Nicolas Fernando: AV2</b><br>
+<b>Atoche Gonzales, Nicolas Fernando: AV2</b><br>
 Durante el AV2, reconocí que los diagramas de diseño deben actualizarse cada vez que cambia la implementación. Mantener el EventStorming y los diagramas C4 coherentes con el backend me mostró que debo revisar la documentación de las herramientas y del dominio de forma continua.<br><br>
 
-<b>Becerra Felix Orlando: AV1</b><br>
+<b>Becerra Ttito, Felix Orlando: AV1</b><br>
 Durante el desarrollo del AV1, comprendí que el aprendizaje continuo es necesario para realizar correctamente actividades como el análisis competitivo, diseño y análisis de entrevistas y Needfinding. La necesidad de investigar la forma adecuada de utilizar herramientas como User Personas y User Task Matrix me permitió reconocer que los conocimientos deben actualizarse constantemente para responder de manera adecuada a nuevos problemas y necesidades dentro de un proyecto de software.<br><br>
 
-<b>Becerra Felix Orlando: TB1</b><br>
+<b>Becerra Ttito, Felix Orlando: TB1</b><br>
 Durante el TB1, al desplegar el backend y distribuir la aplicación enfrenté problemas de compatibilidad del Android Gradle Plugin y de conexión entre el emulador y el servidor local, que resolví consultando la documentación oficial. Esta experiencia me mostró que el aprendizaje permanente es necesario para resolver problemas técnicos que surgen fuera del aula.<br><br>
 
-<b>Becerra Felix Orlando: AV2</b><br>
+<b>Becerra Ttito, Felix Orlando: AV2</b><br>
 Durante el AV2, alinear el informe con el backend y la aplicación me exigió revisar la documentación de Spring Security, Mercado Pago y Firebase para resolver problemas de autenticación, notificaciones y firma de la aplicación. Esta experiencia me mostró que debo actualizar mis conocimientos de forma constante, porque cada servicio externo tiene reglas propias.<br><br>
 
-<b>Celis Eslander: AV1</b><br>
+<b>Celis Berrospi, Eslander: AV1</b><br>
 Durante el desarrollo del AV1, reconocí la necesidad de continuar aprendiendo nuevos conceptos relacionados con requisitos y Domain-Driven Design. La aplicación de EventStorming, Ubiquitous Language, Candidate Context Discovery, Domain Message Flows y Bounded Context Canvases requirió revisar nuevos conceptos y comprender su relación con la solución desarrollada. Esta experiencia me permitió reconocer que el aprendizaje permanente es necesario para afrontar temas cada vez más especializados dentro del desarrollo de software.<br><br>
 
-<b>Celis Eslander: TB1</b><br>
+<b>Celis Berrospi, Eslander: TB1</b><br>
 Durante el TB1, reconocí la necesidad de seguir aprendiendo al atender las observaciones del docente sobre el AV1, ya que corregirlas exigió revisar nuevamente las técnicas de DDD Crew y el modelo C4. Comprendí que la retroalimentación es una fuente de aprendizaje continuo para mejorar la calidad de los artefactos.<br><br>
 
-<b>Celis Eslander: AV2</b><br>
+<b>Celis Berrospi, Eslander: AV2</b><br>
 Durante el AV2, comprendí que la trazabilidad entre tareas, commits y evidencias exige revisar el estado real de cada repositorio antes de documentarlo. Coordinar el cierre del Sprint 2 me mostró que necesito seguir aprendiendo prácticas de gestión ágil y de control de versiones.<br><br>
 
-<b>Morocho Pinedo Mariana: AV1</b><br>
+<b>Morocho Pinedo, Mariana: AV1</b><br>
 Durante el desarrollo del AV1, reconocí la importancia del aprendizaje permanente al trabajar con herramientas y conceptos del Lean UX Process que requerían una comprensión previa para ser aplicados correctamente. La elaboración de Problem Statements, Assumptions, Hypothesis Statements y Lean UX Canvas implicó investigar y reforzar conocimientos, permitiéndome comprender que la actualización constante es necesaria para mejorar el análisis de problemas y la definición de soluciones dentro de proyectos de software.<br><br>
 
-<b>Morocho Pinedo Mariana: TB1</b><br>
+<b>Morocho Pinedo, Mariana: TB1</b><br>
 Durante el TB1, comprendí que el diseño de interfaces móviles cambia constantemente y que debo mantenerme actualizada en patrones de diseño y en herramientas como Figma para proponer pantallas claras y accesibles para distintos tipos de usuarios.<br><br>
 
-<b>Morocho Pinedo Mariana: AV2</b><br>
+<b>Morocho Pinedo, Mariana: AV2</b><br>
 Durante el AV2, reconocí que el diseño debe acompañar los cambios de la implementación. Actualizar las pantallas y los diagramas me mostró que debo mantenerme al día en patrones de diseño móvil y en herramientas de modelado.<br><br>
 
-<b>Quispe César Augusto: AV1</b><br>
+<b>Quispe Llacsahuanga, César Augusto: AV1</b><br>
 Durante el desarrollo del AV1, reconocí la necesidad de mantener un proceso constante de aprendizaje al trabajar con conceptos de Domain-Driven Design y arquitectura de software. La elaboración de diagramas a nivel de Context, Container, Component y Code, así como la definición de las diferentes capas de los Bounded Contexts, requirió profundizar en conocimientos técnicos adicionales. Esto me permitió comprender que la actualización permanente es fundamental para adaptarse a nuevas prácticas y desarrollar soluciones de software mejor estructuradas.<br><br>
 
-<b>Quispe César Augusto: TB1</b><br>
+<b>Quispe Llacsahuanga, César Augusto: TB1</b><br>
 Durante el TB1, reconocí que integrar la aplicación móvil con el backend exigió aprender nuevas bibliotecas y prácticas, como Retrofit y la configuración de perfiles de Spring. Esta experiencia me mostró que debo actualizar mis conocimientos de forma permanente para adaptarme a las tecnologías que requiere cada proyecto.<br><br>
 
-<b>Quispe César Augusto: AV2</b><br>
+<b>Quispe Llacsahuanga, César Augusto: AV2</b><br>
 Durante el AV2, reconocí que los requisitos y el diseño cambian a medida que avanza la implementación. Revisar las historias de usuario y los diagramas de base de datos me mostró que debo actualizar mis conocimientos para mantener la coherencia entre el informe y el producto.<br><br>
     </td>
     <td>

@@ -6,6 +6,8 @@
 
 El diseño de OptiFlow responde a las necesidades identificadas en las entrevistas y el modelado del dominio: búsqueda y reserva de citas para el paciente, junto con consulta de recetas, seguimiento de pedidos y gestión interna para el personal. El proceso sigue un enfoque de diseño centrado en las personas, en el que las decisiones de interfaz se basan en las necesidades y tareas de los usuarios (International Organization for Standardization, 2019). Este capítulo presenta la experiencia propuesta y sus criterios visuales. Los wireframes y prototipos abarcan un alcance mayor que el incremento implementado en TB1, cuya evidencia se presenta en el capítulo IV.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 3.1.1. Style Guidelines
 
 
@@ -312,6 +314,8 @@ Se considerarán los siguientes aspectos:
 * No depender únicamente del color para comunicar estados.
 * Uso de etiquetas descriptivas.
 * Estructura visual consistente.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 3.1.2. Information Architecture
 
@@ -704,6 +708,8 @@ La pantalla de inicio con la barra de navegación se presenta en la Figura 73.
 </p> 
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 3.1.3. Landing Page UI Design
 
 La Landing Page presenta la propuesta de valor de OptiFlow a los propietarios de ópticas y a sus pacientes. Su diseño organiza la información del producto, los beneficios y las acciones principales para que cada visitante comprenda el propósito de la solución y encuentre el siguiente paso de interacción. El botón "Descargar la app" de la sección de inicio enlaza al vínculo de invitación de Firebase App Distribution para instalar la aplicación Android.
@@ -773,6 +779,8 @@ El mock-up aplica la identidad visual de OptiFlow a la estructura definida en lo
 
 ![Landing page mockup.png](assets/cap3/mockups/Landing%20page%20mockup.png)
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
