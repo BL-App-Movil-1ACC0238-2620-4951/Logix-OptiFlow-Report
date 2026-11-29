@@ -2332,7 +2332,7 @@ La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 1
 
 **Figura 210**
 
-*Captura del video de la entrevista 3 de AV2 (Ana Cordoba - Personal de óptica)*
+*Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
 
