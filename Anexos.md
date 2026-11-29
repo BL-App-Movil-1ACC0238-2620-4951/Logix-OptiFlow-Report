@@ -4,7 +4,7 @@
 
 Los anexos reúnen los artefactos de diseño y las evidencias que complementan los capítulos del informe. Cada registro conserva su alcance: modelado del dominio, arquitectura, implementación o validación.
 
-**Contenido:** [A. EventStorming](#anexo-a-eventstorming-del-dominio-de-optiflow), [B. Bounded Contexts](#anexo-b-bounded-contexts-identificados), [C. Domain Message Flows](#anexo-c-domain-message-flows), [D. Context Mapping](#anexo-d-context-mapping), [E. Arquitectura](#anexo-e-arquitectura-de-software), [F. Diseño táctico y persistencia](#anexo-f-diagramas-de-diseño-táctico), [G. Product Backlog](#anexo-g-product-backlog), [H. Entrevistas](#anexo-h-entrevistas-de-validación), [I. Evidencias del Sprint 2](#anexo-i-evidencias-técnicas-del-sprint-2) y [J. Sustento académico](#anexo-j-relación-entre-investigación-y-decisiones-del-proyecto).
+**Contenido:** [A. EventStorming](#anexo-a-eventstorming-del-dominio-de-optiflow), [B. Bounded Contexts](#anexo-b-bounded-contexts-identificados), [C. Domain Message Flows](#anexo-c-domain-message-flows), [D. Context Mapping](#anexo-d-context-mapping), [E. Arquitectura](#anexo-e-arquitectura-de-software), [F. Diseño táctico y persistencia](#anexo-f-diagramas-de-diseño-táctico), [G. Product Backlog](#anexo-g-product-backlog), [H. Entrevistas](#anexo-h-entrevistas-de-validación), [I. Evidencias del Sprint 2](#anexo-i-evidencias-técnicas-del-sprint-2), [J. Sustento académico](#anexo-j-relación-entre-investigación-y-decisiones-del-proyecto), [K. Evaluación heurística](#anexo-k-registro-de-evaluación-heurística), [L. Alineación de Flutter](#anexo-l-alineación-del-cliente-flutter-con-los-web-services) y [M. Videos de Exposiciones](#anexo-m-videos-de-exposiciones).
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -830,3 +830,48 @@ La Tabla K4 permite dejar constancia del cierre o de la persistencia de cada obs
 | Compatibilidad del contrato | Rutas `/api/v1`, respuesta de autenticación y encabezado Bearer del cliente Flutter. | Kotlin `22bf023` y Flutter `0344413`, 11/11/2026. | Kotlin: cumple; usa 64 de las 70 operaciones de `/api/v1`, inicia sesión con `POST /api/v1/auth/tokens` y envía el token Bearer. Flutter `0344413`: pendiente; mantiene `/login` y rutas antiguas y no envía el token. | Tablas 129 y 130. Kotlin: Becerra Ttito, Felix Orlando. Flutter: Atoche Gonzales, Nicolas Fernando (S2-T04). |
 | Datos de demostración | Mostrar qué pantallas usan datos locales y cuáles confirman información persistida. | Kotlin `d6a6439`, 11/11/2026. | Kotlin: las pantallas de paciente y personal leen y guardan en el backend; Room solo conserva los últimos datos descargados para consultarlos sin conexión. Flutter: parte de las vistas usa `DemoData` y no se cuenta como integración terminada. | Tablas 129 y 130. Becerra Ttito, Felix Orlando. |
 | Instalación y acceso | APK distribuido, dispositivo de prueba y conexión con la revisión del backend. | Kotlin 1.0 (1) y backend `71ed60c`, 11/11/2026. | APK release firmado, distribuido al grupo `optiflow-testers`, instalado en un celular Android y probado contra el backend `71ed60c` en Render. | Tabla 135 y Figuras 201 a 203. Becerra Ttito, Felix Orlando. |
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+## Anexo L: Alineación del cliente Flutter con los Web Services
+
+Este anexo registra cómo se resolvieron las diferencias de la [Tabla 130](Capitulo4.md#tabla-130) en el cliente Flutter. La alineación con `/api/v1` la hizo Quispe Llacsahuanga, César Augusto en el commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) y los siguientes del 11/11/2026; después, Becerra Ttito, Felix Orlando reorganizó el código por contexto y retiró los datos de demostración ([3ec741d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/3ec741d39039562ad1e2fa2efa721c024edf9f98)). La revisión que se describe es `develop`, [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e), del 29/11/2026.
+
+<a id="tabla-l1"></a>
+
+**Tabla L1**
+
+*Correspondencia entre las diferencias de AV2 y el cliente Flutter de TB2*
+
+| Operación | AV2 (`0344413`) | TB2 (`231e941`) | Commit | Archivo |
+|---|---|---|---|---|
+| URL de servicios | Base sin prefijo y rutas antiguas. | Base `https://logix-optiflow-back-end.onrender.com/api/v1/`; cualquier `API_BASE_URL` termina en `/api/v1/`. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) | [api_client.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/core/network/api_client.dart) |
+| Inicio de sesión | `POST /login`; datos dentro de `patient`. | `POST auth/tokens`; con el rol recibido consulta `patients/{id}` o `staff-members/{id}`. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7), [48ec5d4](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/48ec5d4d2da35bb2cd4b94ccc66c726f0e461d50) | [auth_api.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/infrastructure/auth_api.dart) |
+| Búsqueda filtrada | `GET /optical-stores/search`. | `GET optical-stores` con `name` y `address`, y búsqueda por cercanía. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) | [search_booking_api.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/searchbooking/infrastructure/search_booking_api.dart) |
+| Disponibilidad | `GET /optical-stores/{id}/availability`. | `GET optical-stores/{id}/time-slots`. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) | [search_booking_api.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/searchbooking/infrastructure/search_booking_api.dart) |
+| Recursos protegidos | Sin token. | Encabezado `Authorization: Bearer <token>`; un 401 con el token vigente cierra la sesión. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) | [api_client.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/core/network/api_client.dart) |
+| Pantallas por rol | Una sola navegación. | `go_router` redirige a cada rol a su experiencia y bloquea las rutas de otros roles. | [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7), [48ec5d4](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/48ec5d4d2da35bb2cd4b94ccc66c726f0e461d50) | [app.dart](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/app.dart) |
+| Personal y catálogo | Vistas con `DemoData`. | Catálogo, inventario, pacientes, citas, atención clínica, cotizaciones y ventas leen y guardan en el backend. | [3ec741d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/3ec741d39039562ad1e2fa2efa721c024edf9f98) y commits del 11/11/2026 | `lib/features/` |
+
+Las 53 pruebas de la carpeta `test` se aprobaron el 29/11/2026 sobre [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). Entre ellas, `route_access_test.dart` comprueba que cada rol entra a su experiencia sin cruzar rutas y que una sesión vencida vuelve al acceso, y `api_auth_test.dart` y `session_test.dart` cubren el token y la sesión.
+
+**Prueba con cuentas separadas:** [COMPLETAR: cuenta de paciente y cuenta de personal usadas, fecha, dispositivo y capturas de cada experiencia].
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+## Anexo M: Videos de Exposiciones
+
+La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la sección del informe donde se describen. Los videos About the Product y About the Team están incrustados en la Landing Page desde el commit [ab60d46](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/commit/ab60d466dee48e3f34058668f61efe2256f45624) del 12/11/2026.
+
+<a id="tabla-m1"></a>
+
+**Tabla M1**
+
+*Registro de los videos de exposiciones de OptiFlow*
+
+| Video | Duración | Enlaces | Ubicación en el informe | Observación |
+|---|---|---|---|---|
+| Video de exposición TB2 (máximo 15 minutos) | [COMPLETAR] | OneDrive: [COMPLETAR] | — | Cada integrante se presenta ante la cámara. |
+| Video App Validation | [COMPLETAR: duración del video final] | OneDrive: [COMPLETAR] | [Tabla CO1](Conclusiones.md#tabla-co1) | Las sesiones de AV2 están en Google Drive y deben pasarse a OneDrive. |
+| Video About the Product | 00:02:03 | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 211](Conclusiones.md#figura-211) | Incrustado en la Landing Page. El enunciado pide entre 1 y 2 minutos y al menos un testimonio por segmento: [COMPLETAR: confirmar o reeditar]. |
+| Video About the Team | 00:06:09 | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 212](Conclusiones.md#figura-212) | Incrustado en la Landing Page. El enunciado pide 5 minutos de retrospectiva más 1 minuto por testimonio: [COMPLETAR: confirmar o reeditar]. |
