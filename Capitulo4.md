@@ -2468,7 +2468,7 @@ La Tabla 141 presenta la Spike Story que guió la investigación, con su context
 | Historia | **Como** desarrollador del cliente Flutter, **quiero** investigar cómo ejecutar ML Kit Face Detection en iOS **para** que el probador virtual ubique la montura igual que en Android. |
 | Criterios de aceptación | **Escenario 1:** Detección en iOS. **Dado que** el cliente se ejecuta en un iPhone con cámara frontal, **cuando** el detector procesa los cuadros de la cámara, **entonces** devuelve la posición de ambos ojos del rostro principal.<br><br>**Escenario 2:** Coordenadas consistentes. **Dado que** el detector devuelve los ojos, **cuando** el cliente convierte las coordenadas a la vista de la cámara, **entonces** las posiciones coinciden con el rostro sin giros ni reflejos de más, en iOS y en Android.<br><br>**Escenario 3:** Fallas repetidas. **Dado que** el detector falla en quince cuadros seguidos, **cuando** ocurre la última falla, **entonces** el cliente informa el error una sola vez y deja de esperar el rostro. |
 | Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico con captura; otro integrante revisa e integra el Pull Request (PR #17). |
-| Tiempo asignado | [COMPLETAR: horas planificadas y horas reales]. |
+| Tiempo asignado | Unas 6 horas, con pausas, el 27/11/2026. |
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
 
@@ -2515,7 +2515,7 @@ El cambio se integró en `develop` con el PR #17, en la revisión [231e941](http
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS [COMPLETAR: versión] | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
 | Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
 
 <a id="figura-213"></a>
