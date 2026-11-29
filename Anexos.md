@@ -855,7 +855,25 @@ Este anexo registra cómo se resolvieron las diferencias de la [Tabla 130](Capit
 
 Las 53 pruebas de la carpeta `test` se aprobaron el 29/11/2026 sobre [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). Entre ellas, `route_access_test.dart` comprueba que cada rol entra a su experiencia sin cruzar rutas y que una sesión vencida vuelve al acceso, y `api_auth_test.dart` y `session_test.dart` cubren el token y la sesión.
 
-**Prueba con cuentas separadas:** [COMPLETAR: cuenta de paciente y cuenta de personal usadas, fecha, dispositivo y capturas de cada experiencia].
+**Prueba con cuentas separadas.** El 29/11/2026 se compiló el cliente Flutter de la revisión `231e941` para web (`flutter build web`) y se ejecutó en Chrome con una vista de 400 × 860 píxeles, conectado al backend `develop` (`05e61d2`) levantado en local con el perfil `local` (H2). Se ingresó con dos cuentas de prueba que el backend crea al iniciar: `patient@optiflow.test` (paciente Valeria Morales) y `advisor@optiflow.test` (asesor comercial Diego Fernández, sede Miraflores). Cada cuenta entró a su propia experiencia, como muestran las Figuras L1 y L2. Los nombres, la sede y los armazones vienen del backend.
+
+<a id="figura-l1"></a>
+
+**Figura L1**
+
+*Inicio del paciente en el cliente Flutter con la cuenta patient@optiflow.test*
+
+<img src="assets/cap4/tb2/flutter-paciente-inicio.png" alt="Pantalla de inicio del paciente en el cliente Flutter" width="300">
+
+<a id="figura-l2"></a>
+
+**Figura L2**
+
+*Inicio del asesor comercial en el cliente Flutter con la cuenta advisor@optiflow.test*
+
+<img src="assets/cap4/tb2/flutter-personal-inicio.png" alt="Pantalla de inicio del personal en el cliente Flutter" width="300">
+
+*Nota.* Capturas propias del cliente Flutter ejecutado en Chrome el 29/11/2026. La prueba en un celular físico se registra en la [Tabla 144](Capitulo4.md#tabla-144).
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -873,5 +891,5 @@ La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la se
 |---|---|---|---|---|
 | Video de exposición TB2 (máximo 15 minutos) | [COMPLETAR] | OneDrive: [COMPLETAR] | — | Cada integrante se presenta ante la cámara. |
 | Video App Validation | [COMPLETAR: duración del video final] | OneDrive: [COMPLETAR] | [Tabla CO1](Conclusiones.md#tabla-co1) | Las sesiones de AV2 están en Google Drive y deben pasarse a OneDrive. |
-| Video About the Product | 00:02:03 | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 211](Conclusiones.md#figura-211) | Incrustado en la Landing Page. El enunciado pide entre 1 y 2 minutos y al menos un testimonio por segmento: [COMPLETAR: confirmar o reeditar]. |
-| Video About the Team | 00:06:09 | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 212](Conclusiones.md#figura-212) | Incrustado en la Landing Page. El enunciado pide 5 minutos de retrospectiva más 1 minuto por testimonio: [COMPLETAR: confirmar o reeditar]. |
+| Video About the Product | 00:02:03 (123 s) | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 211](Conclusiones.md#figura-211) | Incrustado en la Landing Page. Supera en 3 segundos el máximo de 2 minutos del enunciado, que además pide al menos un testimonio por segmento: [COMPLETAR: confirmar o reeditar]. |
+| Video About the Team | 00:06:09 (369 s) | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 212](Conclusiones.md#figura-212) | Incrustado en la Landing Page. El enunciado pide 5 minutos de retrospectiva más 1 minuto por testimonio: [COMPLETAR: confirmar o reeditar]. |
