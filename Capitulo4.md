@@ -2515,7 +2515,7 @@ El cambio se integró en `develop` con el PR #17, en la revisión [231e941](http
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone [COMPLETAR: modelo], app instalada como "Logix OptiFlow" | iOS [COMPLETAR: versión] | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS [COMPLETAR: versión] | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
 | Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
 
 <a id="figura-213"></a>
