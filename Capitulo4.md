@@ -2467,7 +2467,7 @@ La Tabla 141 presenta la Spike Story que guió la investigación, con su context
 | Contexto | El probador virtual (US21) detecta el rostro en Android, pero en iOS el detector no devuelve rostros. No se sabe si la causa está en la configuración del proyecto iOS, en el formato de los cuadros de la cámara o en el paquete de Flutter. |
 | Historia | **Como** desarrollador del cliente Flutter, **quiero** investigar cómo ejecutar ML Kit Face Detection en iOS **para** que el probador virtual ubique la montura igual que en Android. |
 | Criterios de aceptación | **Escenario 1:** Detección en iOS. **Dado que** el cliente se ejecuta en un iPhone con cámara frontal, **cuando** el detector procesa los cuadros de la cámara, **entonces** devuelve la posición de ambos ojos del rostro principal.<br><br>**Escenario 2:** Coordenadas consistentes. **Dado que** el detector devuelve los ojos, **cuando** el cliente convierte las coordenadas a la vista de la cámara, **entonces** las posiciones coinciden con el rostro sin giros ni reflejos de más, en iOS y en Android.<br><br>**Escenario 3:** Fallas repetidas. **Dado que** el detector falla en quince cuadros seguidos, **cuando** ocurre la última falla, **entonces** el cliente informa el error una sola vez y deja de esperar el rostro. |
-| Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico y en un celular Android con captura; otro integrante revisa e integra el Pull Request (PR #17). |
+| Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico con captura; otro integrante revisa e integra el Pull Request (PR #17). |
 | Tiempo asignado | [COMPLETAR: horas planificadas y horas reales]. |
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
@@ -2498,9 +2498,10 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 
 | Fecha | Actividad | Resultado o error encontrado | Fuente consultada |
 |---|---|---|---|
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
+| 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 213](#figura-213)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
 
 ### 4.4.4. Integración y pruebas
 
@@ -2514,5 +2515,24 @@ El cambio se integró en `develop` con el PR #17, en la revisión [231e941](http
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone [COMPLETAR: modelo] | iOS [COMPLETAR] | [COMPLETAR] | [COMPLETAR: captura con la montura sobre el rostro] |
-| Android [COMPLETAR: modelo] | Android [COMPLETAR] | [COMPLETAR] | [COMPLETAR: captura] |
+| iPhone [COMPLETAR: modelo], app instalada como "Logix OptiFlow" | iOS [COMPLETAR: versión] | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
+
+<a id="figura-213"></a>
+
+**Figura 213**
+
+*Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
+
+<img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
+
+<a id="figura-214"></a>
+
+**Figura 214**
+
+*Aplicación Logix OptiFlow instalada en el iPhone de prueba*
+
+<img src="assets/cap4/tb2/flutter-ios-icono.png" alt="Ícono de la aplicación Logix OptiFlow en la pantalla de inicio del iPhone" width="200">
+
+*Nota.* Capturas propias tomadas en el iPhone de Quispe Llacsahuanga, César Augusto, con la revisión que incluye el commit 81edf5d.
+
