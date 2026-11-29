@@ -2328,10 +2328,12 @@ La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 1
 
 *Registro de entrevistas de validación de AV2*
 
-| ID | Segmento | Nombre y apellidos | Edad | Distrito | Fecha | Versión / dispositivo | URL del video | Inicio y duración | Resumen de tareas y comentarios | Captura del cuadro de video |
-|---|---|---|---|---|---|---|---|---|---|---|
-| V2-P01 | Paciente | Juan Pablo | 20 | Lima | 12/11/2026 | Android / Móvil | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing) | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 210](#figura-210) |
-| V2-S01 | Personal de óptica | Camila Gutiérrez | 35 | Chorrillos, Lima | 12/11/2026 | Android / Móvil | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas. | [Figura 209](#figura-209) |
+| ID | Segmento | Nombre y apellidos | Edad | Distrito                      | Fecha      | Versión / dispositivo | URL del video                                                                                               | Inicio y duración     | Resumen de tareas y comentarios                                                                      | Captura del cuadro de video |
+|---|---|--------------------|------|-------------------------------|------------|-----------------------|-------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------|-----------------------------|
+| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 211](#figura-211)   |
+| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 210](#figura-210)   |
+| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 209](#figura-209)   |
+| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 212](#figura-212)   |
 
 
 **Capturas de los cuadros de video de AV2:**
@@ -2344,16 +2346,29 @@ La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 1
 
 ![Entrevista 1](assets/cap4/entrevistas/entrevista_1.jpg)
 
-
 <a id="figura-210"></a>
 
 **Figura 210**
+
+*Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
+
+![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
+
+<a id="figura-211"></a>
+
+**Figura 211**
 
 *Captura del video de la entrevista 2 de AV2 (Juan Pablo - Paciente)*
 
 ![Entrevista 2](assets/cap4/entrevistas/entrevista_2.jpg)
 
-<div style="break-before: page; page-break-before: always;"></div>
+<a id="figura-212"></a>
+
+**Figura 212**
+
+*Captura del video de la entrevista 2 de AV2 (Mauro Barreto - Personal de óptica)*
+
+![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_op2.jpg)
 
 ### 4.3.3. Evaluaciones según heurísticas
 
