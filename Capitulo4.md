@@ -2015,9 +2015,9 @@ Para TB2, la rama de idiomas [a0c610d](https://github.com/BL-App-Movil-1ACC0238-
 
 **Capturas de Flutter:** [acceso en inglés](assets/cap4/tb2/i18n/flutter-access-en.png) y [acceso en español latinoamericano](assets/cap4/tb2/i18n/flutter-access-es-419.png), obtenidos en las pruebas de interfaz del 29/11/2026. La prueba cambia el idioma sin borrar el correo ingresado; estas imágenes corresponden a Flutter Test.
 
-**Video de ejecución del Sprint 2:** ____________________
+**Video de ejecución del Sprint 2:**
 
-**Duración y momentos de búsqueda, inicio de sesión y reserva:** ____________________
+**Duración y momentos de búsqueda, inicio de sesión y reserva:**
 
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
