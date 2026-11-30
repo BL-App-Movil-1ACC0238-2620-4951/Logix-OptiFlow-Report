@@ -384,6 +384,8 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
 - [3.1. Product design](Capitulo3.md#31-product-design)
   - [3.1.1. Style Guidelines](Capitulo3.md#311-style-guidelines)
     - [3.1.1.1. General Style Guidelines](Capitulo3.md#3111-general-style-guidelines)
+    - [3.1.1.2. Web Style Guidelines](Capitulo3.md#3112-web-style-guidelines)
+    - [3.1.1.3. Mobile Style Guidelines](Capitulo3.md#3113-mobile-style-guidelines)
   - [3.1.2. Information Architecture](Capitulo3.md#312-information-architecture)
     - [3.1.2.1. Organization Systems](Capitulo3.md#3121-organization-systems)
     - [3.1.2.2. Labeling Systems](Capitulo3.md#3122-labeling-systems)
@@ -433,6 +435,7 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
   - [4.3.1. Diseño de entrevistas](Capitulo4.md#431-diseño-de-entrevistas)
   - [4.3.2. Registro de entrevistas](Capitulo4.md#432-registro-de-entrevistas)
   - [4.3.3. Evaluaciones según heurísticas](Capitulo4.md#433-evaluaciones-según-heurísticas)
+- [4.4. Ética y responsabilidad profesional](Capitulo4.md#44-ética-y-responsabilidad-profesional)
 
 
 ## [Conclusiones](Conclusiones.md)
