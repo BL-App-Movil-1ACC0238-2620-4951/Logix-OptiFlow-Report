@@ -4,9 +4,9 @@
 
 El cierre de TB2 reúne la búsqueda y reserva del paciente con la atención clínica, la venta, el inventario y el seguimiento del pedido. Los cinco Bounded Contexts mantienen responsabilidades distintas y comparten la persistencia relacional del backend. El valor de esta organización se observa en la continuidad de los datos entre una cita, su receta, la cotización y la orden de trabajo; su efecto en los tiempos del establecimiento necesita seguimiento en operación real.
 
-La revisión actual de Flutter corrige la descripción que lo presentaba como un cliente con rutas antiguas y sin token. El corte `231e941` utiliza `/api/v1`, guarda la sesión con identidad y rol, y restringe la navegación según los permisos. Sus 53 pruebas se aprobaron antes del cambio de idiomas. La rama [a0c610d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36) agrega recursos ARB, inglés por defecto, español latinoamericano y persistencia del idioma. La regresión completa aprobó 61 pruebas con Flutter 3.47.9 y Dart 3.13.7; el análisis terminó sin observaciones. Este resultado corresponde al código de la rama y a su entorno de prueba, no a una nueva distribución del APK.
+La versión 2.0.0 de Flutter corrige la descripción que lo presentaba como un cliente con rutas antiguas y sin token. Utiliza `/api/v1`, guarda la sesión con identidad y rol, y restringe la navegación según los permisos. La rama [a0c610d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36) agregó recursos ARB, inglés por defecto, español latinoamericano y persistencia del idioma. En `main`, revisión `060976c`, el análisis terminó sin observaciones y se aprobaron 61 pruebas con Flutter 3.47.7: las 53 anteriores al cambio de idiomas y ocho de idioma. El cliente Kotlin, en `main` `a2bb026`, aprobó 50 pruebas. Esos mismos cortes se compilaron como APK firmados y se publicaron como versión 2.0.0 en Firebase App Distribution; Flutter se compiló además para iOS.
 
-La integración actual permite revisar Kotlin y Flutter frente al mismo contrato de servicios. Los códigos de rol y estado, los identificadores y las rutas conservan su valor cuando cambia el idioma. La prueba de acceso mantiene los datos escritos y la preferencia se restaura al reiniciar o cerrar sesión. La distribución final y los recorridos en dispositivos físicos deben identificar el commit utilizado para que puedan relacionarse con las evidencias del incremento.
+La integración actual permite revisar Kotlin y Flutter frente al mismo contrato de servicios. Los códigos de rol y estado, los identificadores y las rutas conservan su valor cuando cambia el idioma. La prueba de acceso mantiene los datos escritos y la preferencia se restaura al reiniciar o cerrar sesión. La distribución final identifica el commit de cada aplicación (4.2.3.8), y la matriz US01–US21 relaciona cada historia con la pantalla que la resuelve en los dos clientes.
 
 Las entrevistas registradas reúnen dos pacientes y dos integrantes del personal de óptica. Juan Pablo consideró interesante la propuesta de reserva y gestión de citas; Ana Cordoba encontró dificultades de navegación. Camila Gutiérrez sugirió consejos relacionados con la atención y Mauro Barreto recomendó mejorar la selección de días. Estos comentarios orientan correcciones concretas, pero no permiten atribuir una mejora cuantitativa al negocio ni trasladar los resultados de Kotlin a Flutter. La Tabla CO2 contrasta las hipótesis y sus criterios de éxito, y la Tabla CO3 relaciona los supuestos con la evidencia disponible.
 
@@ -20,9 +20,9 @@ La entrega muestra avances técnicos comprobables y observaciones de uso que per
 
 ## Recomendaciones
 
-1. Revisar la matriz US01–US21 en Kotlin y Flutter con cuentas separadas de paciente y personal, registrando los datos y la versión de cada recorrido.
+1. Repetir la matriz US01–US21 en Kotlin y Flutter con cada nueva versión, con cuentas separadas de paciente y personal, y registrar los datos y la versión de cada recorrido.
 2. Mantener la generación de idiomas, el análisis y la regresión en cada cambio; comprobar que las etiquetas traducidas no alteren los códigos ni la autorización de la API.
-3. Distribuir los APK finales con su commit e instalar esa misma versión en los dispositivos de validación. Asociar la publicación de Render y la Landing con el corte utilizado.
+3. Mantener la práctica de la versión 2.0.0: distribuir cada APK con su commit e instalar esa misma versión en los dispositivos de validación, asociando la publicación de Render y la Landing con el corte utilizado.
 4. Completar entre tres y cinco participantes por segmento y repetir las tareas que presentaron dificultades, especialmente navegación y selección de fechas. Registrar tiempos, ayuda y errores del recorrido.
 5. Medir conversión, plazos, consultas manuales, tiempos de inventario y diferencias de stock antes y después de usar OptiFlow durante un periodo operativo comparable.
 6. Conservar el vínculo entre historias, cambios de código, pruebas y evidencias audiovisuales. Las conclusiones deben actualizarse cuando se incorpore una nueva sesión o versión del producto.
@@ -91,9 +91,9 @@ Las Tablas CO2 y CO3 utilizan las hipótesis y supuestos de 1.2.2.2 y 1.2.2.3, l
 
 El video presenta OptiFlow como una solución que reúne en un solo lugar la información y los procesos de la atención en ópticas. Muestra las funciones para el paciente —búsqueda de ópticas en un mapa, reserva de citas, pedidos, avisos y prueba virtual de monturas— y para el personal de la óptica —cotizaciones, ventas, inventario, taller y reportes—, además de la seguridad y los servicios en la nube. La captura muestra la búsqueda de ópticas cercanas y la opción de reservar una cita.
 
-<a id="figura-231"></a>
+<a id="figura-233"></a>
 
-**Figura 231**
+**Figura 233**
 
 *Búsqueda de ópticas cercanas y opción de reservar una cita en OptiFlow*
 
@@ -115,9 +115,9 @@ El video presenta OptiFlow como una solución que reúne en un solo lugar la inf
 
 El video empieza con una portada del equipo Logix y sigue con el testimonio de cada uno de los cinco integrantes.
 
-<a id="figura-232"></a>
+<a id="figura-234"></a>
 
-**Figura 232**
+**Figura 234**
 
 *Portada del video About the Team del equipo Logix*
 

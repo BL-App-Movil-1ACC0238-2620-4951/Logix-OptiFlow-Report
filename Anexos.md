@@ -831,6 +831,24 @@ La Tabla K4 permite dejar constancia del cierre o de la persistencia de cada obs
 | Datos de demostración | Mostrar qué pantallas usan datos locales y cuáles confirman información persistida. | Kotlin `d6a6439`, 11/11/2026. | Kotlin: las pantallas de paciente y personal leen y guardan en el backend; Room solo conserva los últimos datos descargados para consultarlos sin conexión. Flutter: parte de las vistas usa `DemoData` y no se cuenta como integración terminada. | Tablas 131 y 132. Becerra Ttito, Felix Orlando. |
 | Instalación y acceso | APK distribuido, dispositivo de prueba y conexión con la revisión del backend. | Kotlin 1.0 (1) y backend `71ed60c`, 11/11/2026. | APK release firmado, distribuido al grupo `optiflow-testers`, instalado en un celular Android y probado contra el backend `71ed60c` en Render. | Tabla 137 y Figuras 206 a 208. Becerra Ttito, Felix Orlando. |
 
+### Seguimiento para TB2
+
+La Tabla K4 se conserva como registro de AV2. La Tabla K5 indica el estado de cada referencia en la versión 2.0.0 que se entrega en TB2.
+
+<a id="tabla-k5"></a>
+
+**Tabla K5**
+
+*Estado de las referencias de la Tabla K4 en la versión 2.0.0 de TB2*
+
+| Referencia | Versión / fecha | Estado en TB2 | Evidencia |
+|---|---|---|---|
+| Hallazgos de la Landing Page | `main`, `ab60d46`, 12/11/2026. | Página pública en inglés y español es-419, con el enlace a los términos en el pie. Los botones de descarga llevan al vínculo de invitación del grupo `optiflow-testers`, que ahora entrega la versión 2.0.0. | [Tabla 147](Capitulo4.md#tabla-147) y Figuras 214, 215, 217 a 219. |
+| Hallazgos de la aplicación anterior | Kotlin 2.0.0 (3), `a2bb026`, 30/11/2026. | Se mantienen las correcciones del 12/11/2026 y del 24/11/2026: cancelación por el personal, confirmación antes de cancelar y bloqueo de la reprogramación cuando no cargan las ópticas. | [Tabla 142](Capitulo4.md#tabla-142). |
+| Compatibilidad del contrato | Flutter 2.0.0+3, `060976c`, 30/11/2026. | Cumple. Flutter usa las rutas `/api/v1`, inicia sesión con `POST /api/v1/auth/tokens` y envía el token Bearer, como Kotlin. | Anexo L y [Tabla 144](Capitulo4.md#tabla-144). |
+| Datos de demostración | Flutter `3ec741d`, 25/11/2026. | Cumple. Las pantallas de Flutter leen y guardan en el backend; `sqflite`, como Room en Kotlin, solo conserva las últimas lecturas para consultarlas sin conexión. | [Tabla 142](Capitulo4.md#tabla-142) y [Tabla 149](Capitulo4.md#tabla-149). |
+| Instalación y acceso | Kotlin 2.0.0 (3) y Flutter 2.0.0+3, backend `05e61d2`, 30/11/2026. | APK release firmados, publicados en Firebase App Distribution para el grupo `optiflow-testers`, instalados en el emulador Pixel 8 y conectados a Render. Flutter se instaló además como `.ipa` en un iPhone 14 Pro. | [Tabla 148](Capitulo4.md#tabla-148) y [Figura 220](Capitulo4.md#figura-220). Becerra Ttito, Felix Orlando. |
+
 <div style="break-before: page; page-break-before: always;"></div>
 
 ## Anexo L: Alineación del cliente Flutter con los Web Services
@@ -873,7 +891,7 @@ Las 53 pruebas de la carpeta `test` se aprobaron el 29/11/2026 sobre [231e941](h
 
 <img src="assets/cap4/tb2/flutter-personal-inicio.png" alt="Pantalla de inicio del personal en el cliente Flutter" width="300">
 
-*Nota.* Capturas propias del cliente Flutter ejecutado en Chrome el 29/11/2026. La prueba en un celular físico se registra en la [Tabla 151](Capitulo4.md#tabla-151).
+*Nota.* Capturas propias del cliente Flutter ejecutado en Chrome el 29/11/2026. La prueba en un celular físico se registra en la [Tabla 158](Capitulo4.md#tabla-158).
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -889,9 +907,9 @@ La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la se
 
 | Video | Duración | Enlaces | Ubicación en el informe | Observación |
 |---|---|---|---|---|
-| Video App Validation | 54 minutos y 36 segundos en cuatro sesiones: 13:00, 14:36, 19:00 y 8:00. | Un enlace por sesión en la [Tabla 144](Capitulo4.md#tabla-144); la sesión V2-S02 ya está en OneDrive. | [Tabla 144](Capitulo4.md#tabla-144) y [Tabla CO1](Conclusiones.md#tabla-co1) | Graba a pacientes y personal de óptica usando la aplicación. Las sesiones V2-P01, V2-P02 y V2-S01 siguen en Google Drive y se pasan a OneDrive con la tarea H3. |
-| Video About the Product | 00:02:03 (123 s) | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 231](Conclusiones.md#figura-231) | Incrustado en la Landing Page. Dura 2 minutos y 3 segundos; el equipo decidió mantenerlo sin recortar. |
-| Video About the Team | 00:06:09 (369 s) | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 232](Conclusiones.md#figura-232) | Incrustado en la Landing Page. Dura 6 minutos y 9 segundos, con la portada, el testimonio de los cinco integrantes y el cierre; el equipo decidió mantenerlo así. |
+| Video App Validation | 54 minutos y 36 segundos en cuatro sesiones: 13:00, 14:36, 19:00 y 8:00. | Un enlace por sesión en la [Tabla 151](Capitulo4.md#tabla-151); la sesión V2-S02 ya está en OneDrive. | [Tabla 151](Capitulo4.md#tabla-151) y [Tabla CO1](Conclusiones.md#tabla-co1) | Graba a pacientes y personal de óptica usando la aplicación. Las sesiones V2-P01, V2-P02 y V2-S01 siguen en Google Drive y se pasan a OneDrive con la tarea H3. |
+| Video About the Product | 00:02:03 (123 s) | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 233](Conclusiones.md#figura-233) | Incrustado en la Landing Page. Dura 2 minutos y 3 segundos; el equipo decidió mantenerlo sin recortar. |
+| Video About the Team | 00:06:09 (369 s) | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 234](Conclusiones.md#figura-234) | Incrustado en la Landing Page. Dura 6 minutos y 9 segundos, con la portada, el testimonio de los cinco integrantes y el cierre; el equipo decidió mantenerlo así. |
 
 <div style="break-before: page; page-break-before: always;"></div>
 

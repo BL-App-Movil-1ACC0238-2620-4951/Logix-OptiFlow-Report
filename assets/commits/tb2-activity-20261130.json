@@ -1,0 +1,485 @@
+{
+  "corte": "2026-11-30",
+  "periodo": "2026-11-13 a 2026-11-30, America/Lima",
+  "report_historial_sin_merges": 235,
+  "repositorios": [
+    {
+      "name": "Report",
+      "branch": "develop",
+      "head": "bb741a84772141fe9c79b42d72b62d69071231e2",
+      "commits": [
+        {
+          "sha": "236f0c5be5d7b1daf8a7330f9707944c2f0fbff7",
+          "author": "THECOMAX",
+          "date": "2026-11-30T01:25:12-05:00",
+          "message": "images added"
+        },
+        {
+          "sha": "78562ff08d109b51ae5d79fd8c2be01387ecbbd5",
+          "author": "THECOMAX",
+          "date": "2026-11-30T01:22:38-05:00",
+          "message": "coordinate-corrections"
+        },
+        {
+          "sha": "faac9e070fd107f5383d4b57e2162066a613a341",
+          "author": "Patto04",
+          "date": "2026-11-30T01:03:49-05:00",
+          "message": "docs: update bibliography references and report version registry"
+        },
+        {
+          "sha": "6f543273b649d1f6a8f3a99d7712ec76ba3a35a8",
+          "author": "Patto04",
+          "date": "2026-11-30T01:03:44-05:00",
+          "message": "docs(cap4): update AV2 validation interviews, onedrive links and heuristic evaluation"
+        },
+        {
+          "sha": "7fdad93e26eb83ea7d63f0b4e5636f54121a443c",
+          "author": "Patto04",
+          "date": "2026-11-30T01:01:42-05:00",
+          "message": "docs(cap3): add web and mobile style guidelines, ASO metadata and convert breakpoints to text"
+        },
+        {
+          "sha": "711399107e2a6431fb5fd8039c6db9b9aba49891",
+          "author": "Felixb14",
+          "date": "2026-11-29T23:42:29-05:00",
+          "message": "docs: align api localization story with backend behavior"
+        },
+        {
+          "sha": "02215db852949ae7ff5ad0d19f1afbacbba2ab3c",
+          "author": "Felixb14",
+          "date": "2026-11-29T23:40:49-05:00",
+          "message": "docs: add sprint 3 development, testing and services evidence"
+        },
+        {
+          "sha": "544b55a696273735223ec2b9c8b33a237263125e",
+          "author": "user20-bit",
+          "date": "2026-11-29T22:04:50-05:00",
+          "message": "docs: drop exposition video row for tb2"
+        },
+        {
+          "sha": "c53cb90e0329f4eca582c8a355b4098885b6c1d6",
+          "author": "Eslander-Celis",
+          "date": "2026-11-29T18:48:58-05:00",
+          "message": "docs(report): registrar TB2 y el aprendizaje de cada integrante"
+        },
+        {
+          "sha": "124134cdb417c28404dce07a1d62b29409f3494b",
+          "author": "Eslander-Celis",
+          "date": "2026-11-29T18:45:48-05:00",
+          "message": "docs(results): actualizar Flutter y contrastar las hipótesis de Lean UX"
+        },
+        {
+          "sha": "9256c253cdf3b63e138a25ceb246aa0d36862774",
+          "author": "Eslander-Celis",
+          "date": "2026-11-29T18:39:36-05:00",
+          "message": "docs(sprint3): incorporar planificación y colaboración del cierre TB2"
+        },
+        {
+          "sha": "4407e2b416b8776aaeaebbd127b0802c3b18eab7",
+          "author": "Eslander-Celis",
+          "date": "2026-11-29T18:23:54-05:00",
+          "message": "docs(backlog): definir historias técnicas y spike de idiomas para TB2"
+        },
+        {
+          "sha": "2fd74ae86192cabf9e20856817d065ac5d22681a",
+          "author": "user20-bit",
+          "date": "2026-11-29T17:13:55-05:00",
+          "message": "docs: keep about the team video as published"
+        },
+        {
+          "sha": "ed54dc4c48d7ca1a1219f947756be26f80dc626b",
+          "author": "user20-bit",
+          "date": "2026-11-29T17:10:16-05:00",
+          "message": "docs: complete validation and product video rows"
+        },
+        {
+          "sha": "f92371f0862362e63c995623e40d98504ab413ef",
+          "author": "user20-bit",
+          "date": "2026-11-29T17:08:27-05:00",
+          "message": "docs: add ios version and spike time"
+        },
+        {
+          "sha": "91683d52ab463ca6472bb73150941d27a5f8e385",
+          "author": "user20-bit",
+          "date": "2026-11-29T17:05:38-05:00",
+          "message": "docs: add iphone model to try-on test"
+        },
+        {
+          "sha": "74a3998c9251efec9d3f5d2ccce6d6b9872abed5",
+          "author": "user20-bit",
+          "date": "2026-11-29T16:47:25-05:00",
+          "message": "docs: add iphone try-on evidence and learning log"
+        },
+        {
+          "sha": "a5eeb0fd6749d0a90864330a1ada884af04af87d",
+          "author": "user20-bit",
+          "date": "2026-11-29T16:42:48-05:00",
+          "message": "docs: add flutter role screenshots and confirm video durations"
+        },
+        {
+          "sha": "7bf26cf4e8b1d855561b52f4129b1bdb44837b32",
+          "author": "user20-bit",
+          "date": "2026-11-29T16:07:10-05:00",
+          "message": "docs: add autonomous learning feature, flutter api alignment and videos annex"
+        },
+        {
+          "sha": "f30f6686d09fcfffbd937623dd1400e33ddf1de5",
+          "author": "Patto04",
+          "date": "2026-11-29T09:00:50-05:00",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "d47e669753ff3aee49fb625945da3af6c4df6333",
+          "author": "Patto04",
+          "date": "2026-11-29T08:57:50-05:00",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "398c0ebae95036bcea465de717cc5e68bddae58b",
+          "author": "Patto04",
+          "date": "2026-11-29T08:56:13-05:00",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "939a46b93270be82580f32a34ebd78a4afcd0af0",
+          "author": "THECOMAX",
+          "date": "2026-11-29T01:23:46-05:00",
+          "message": "fix: interview link modified"
+        },
+        {
+          "sha": "71de53a4a41e5ec55c969d101958b984a2aba8c7",
+          "author": "THECOMAX",
+          "date": "2026-11-29T01:11:35-05:00",
+          "message": "feat: interview patient added"
+        },
+        {
+          "sha": "68e838f1fa7c68809d376e1b99d788682fff9344",
+          "author": "user20-bit",
+          "date": "2026-11-27T20:43:40-05:00",
+          "message": "docs: fill pending av2 fields and add page breaks per section"
+        }
+      ]
+    },
+    {
+      "name": "Flutter",
+      "branch": "main",
+      "head": "060976cb51279f3b0d0e5e7995dc7e0cd7556d50",
+      "commits": [
+        {
+          "sha": "408f01f63469a815d5c48c68ec3bb46a0c9391f6",
+          "author": "Felixb14",
+          "date": "2026-11-30T02:48:59-05:00",
+          "message": "chore: bump app version to 2.0.0"
+        },
+        {
+          "sha": "2962631165dc1942be6609c7480b675614e0e4e0",
+          "author": "Felixb14",
+          "date": "2026-11-30T02:36:47-05:00",
+          "message": "fix(i18n): fit patient home card and tab labels in english"
+        },
+        {
+          "sha": "321c80549abe16390a606f7eec63a1bf88228366",
+          "author": "Felixb14",
+          "date": "2026-11-29T22:42:27-05:00",
+          "message": "fix(i18n): translate remaining texts"
+        },
+        {
+          "sha": "2117264e30a24d0c3a0e896c83a678f9cdf40f90",
+          "author": "Felixb14",
+          "date": "2026-11-29T22:25:11-05:00",
+          "message": "feat(auth): link registration terms and privacy policy"
+        },
+        {
+          "sha": "a0c610d55db4d857463d23c06e2fc0b3a4a18c36",
+          "author": "Eslander-Celis",
+          "date": "2026-11-29T18:39:04-05:00",
+          "message": "feat(i18n): incorporar inglés y español latinoamericano en Flutter"
+        },
+        {
+          "sha": "81edf5d98a39fe68a694487d125f36f32e9f4c39",
+          "author": "user20-bit",
+          "date": "2026-11-27T22:01:05-05:00",
+          "message": "feat: Fix iOS face detection in virtual try-on"
+        },
+        {
+          "sha": "2d8ef8d336973eb2f958ec001c647c0fa28af93c",
+          "author": "user20-bit",
+          "date": "2026-11-27T21:56:09-05:00",
+          "message": "feat: Add staff help and agenda navigation"
+        },
+        {
+          "sha": "53c6d250774b17292ef986b8a791124aae9ebc65",
+          "author": "Felixb14",
+          "date": "2026-11-26T02:59:45-05:00",
+          "message": "fix: home card overflow"
+        },
+        {
+          "sha": "9d07c420414d295fed07ccac00429b65b02c73d1",
+          "author": "Felixb14",
+          "date": "2026-11-26T02:59:45-05:00",
+          "message": "fix: improve ios support"
+        },
+        {
+          "sha": "30660fe88b2219bec4c7963f56e0717c1770c677",
+          "author": "Felixb14",
+          "date": "2026-11-26T02:25:44-05:00",
+          "message": "chore: use optiflow launcher icon and app name"
+        },
+        {
+          "sha": "2263b4d8614ebcbd5476045b2879a764cb11898c",
+          "author": "Felixb14",
+          "date": "2026-11-26T01:50:55-05:00",
+          "message": "chore: add release signing, version 1.1.0 and build guide"
+        },
+        {
+          "sha": "17f12658a74717c83539b68ac3ab504d97a264e6",
+          "author": "Felixb14",
+          "date": "2026-11-26T01:36:10-05:00",
+          "message": "chore: add iOS camera and location permission texts"
+        },
+        {
+          "sha": "713138622ec097fc7131252dd32b98faf0f162c1",
+          "author": "Felixb14",
+          "date": "2026-11-26T01:25:50-05:00",
+          "message": "feat: add virtual frame try-on with face detection"
+        },
+        {
+          "sha": "1391ce123249c9f29bd9555403cef3ca353be63c",
+          "author": "Felixb14",
+          "date": "2026-11-26T01:05:11-05:00",
+          "message": "feat: add push notifications with firebase messaging"
+        },
+        {
+          "sha": "98be27cb0ccc6999480ada7c142d196c0de854f4",
+          "author": "Felixb14",
+          "date": "2026-11-26T00:24:59-05:00",
+          "message": "fix: show patient dates in Lima time"
+        },
+        {
+          "sha": "a9ff1e60fd001174be885a5c2230527cd4e5a545",
+          "author": "Felixb14",
+          "date": "2026-11-25T17:57:00-05:00",
+          "message": "fix: load patient purchases when profile opens after login"
+        },
+        {
+          "sha": "38fc291fe47a9e2ab571fb46da8e4d12e77ac3d3",
+          "author": "Felixb14",
+          "date": "2026-11-25T17:03:34-05:00",
+          "message": "feat: add offline cache with sqflite"
+        },
+        {
+          "sha": "789c35d6966a8dc3f339497d060745ad1c26867e",
+          "author": "Felixb14",
+          "date": "2026-11-25T16:52:13-05:00",
+          "message": "feat: add staff, suppliers and schedule management"
+        },
+        {
+          "sha": "f6b2113ee4d519b39087fd424d537088c85309ec",
+          "author": "Felixb14",
+          "date": "2026-11-25T16:36:16-05:00",
+          "message": "feat: add alerts and reports design with csv export"
+        },
+        {
+          "sha": "54f0478301bd69a9f32d375a511fbaf508acd29b",
+          "author": "Felixb14",
+          "date": "2026-11-25T16:28:29-05:00",
+          "message": "feat: add inventory design and new frame form"
+        },
+        {
+          "sha": "7cbcd355079ae459f526fb6b8a63cc72af718ba9",
+          "author": "Felixb14",
+          "date": "2026-11-25T16:12:56-05:00",
+          "message": "feat: add work order tracking and production board"
+        },
+        {
+          "sha": "1fa3bd58e5af53c2951c7977fb8e46ac4e85d261",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:57:34-05:00",
+          "message": "feat: add barcode scanner with camera"
+        },
+        {
+          "sha": "9fdad11070068fe536bd756fb1b8c31a40be09c3",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:53:54-05:00",
+          "message": "feat: add quote and sale design with open sales in patient record"
+        },
+        {
+          "sha": "0d1f3cf2a9982d9d0cce5b3aaa0bfa34d0ce7d4b",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:47:45-05:00",
+          "message": "feat: add clinical care design"
+        },
+        {
+          "sha": "2fa9712a8ad489ebdcfb10a551ac8e730592c85c",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:43:21-05:00",
+          "message": "feat: add staff patients, record and new appointment design"
+        },
+        {
+          "sha": "3d0e5501a63d7950ed67ccbc3c368c94ad77670a",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:23:01-05:00",
+          "message": "feat: add staff home and agenda design"
+        },
+        {
+          "sha": "41eecff946777d8675521ce20bb01d4a09ab2041",
+          "author": "Felixb14",
+          "date": "2026-11-25T15:05:14-05:00",
+          "message": "feat: add patient profile, settings and info screens"
+        },
+        {
+          "sha": "8195721dfefb8d5655ed5f2799fc743b0f5b882a",
+          "author": "Felixb14",
+          "date": "2026-11-25T14:57:43-05:00",
+          "message": "feat: add patient orders tracking and purchases payment"
+        },
+        {
+          "sha": "7862536a556ff163a030d93c41e6607fe73933c2",
+          "author": "Felixb14",
+          "date": "2026-11-25T14:33:25-05:00",
+          "message": "feat: add patient prescriptions list and detail"
+        },
+        {
+          "sha": "c3835bffb6daf158bff11b51000c0b60e232b57c",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:53:18-05:00",
+          "message": "feat: use spanish material localizations"
+        },
+        {
+          "sha": "fbac682bf6de18a692c39f44b2079c7e0070bb56",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:50:34-05:00",
+          "message": "feat: add patient appointments flow"
+        },
+        {
+          "sha": "a72ca4c310b1539d58fcca99dc0fc0957dc17be2",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:43:02-05:00",
+          "message": "feat: add frame catalog and detail"
+        },
+        {
+          "sha": "981be2f7864aae2f10c8d30ab55d441c728006b1",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:33:51-05:00",
+          "message": "feat: add store search with map and location"
+        },
+        {
+          "sha": "01f8b3c4ec6c07afa4155eb1c7b0ccadb7234fb5",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:26:58-05:00",
+          "message": "feat: add patient home and notifications"
+        },
+        {
+          "sha": "351bd072d9e6298e824e91c456fcd60049d86e3d",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:20:48-05:00",
+          "message": "feat: add kotlin design system"
+        },
+        {
+          "sha": "3ec741d39039562ad1e2fa2efa721c024edf9f98",
+          "author": "Felixb14",
+          "date": "2026-11-25T13:04:15-05:00",
+          "message": "chore: replace demo data with api data"
+        },
+        {
+          "sha": "df92895e2b08106bd836d8d44d4b6c16caaefabd",
+          "author": "Felixb14",
+          "date": "2026-11-25T12:27:08-05:00",
+          "message": "refactor: split app state into view models"
+        },
+        {
+          "sha": "7bf319a58a7fbc857f7b36c7d8de1dd5a6b3a868",
+          "author": "Felixb14",
+          "date": "2026-11-25T12:07:53-05:00",
+          "message": "refactor: organize code by bounded context with get_it"
+        }
+      ]
+    },
+    {
+      "name": "Mobile",
+      "branch": "main",
+      "head": "a2bb0266ddd28cad9c1b74367986ca35c96504e9",
+      "commits": [
+        {
+          "sha": "fd1b144c338d0d6a49391ab5a7865167a46fdfd8",
+          "author": "Felixb14",
+          "date": "2026-11-30T02:48:46-05:00",
+          "message": "chore: bump app version to 2.0.0"
+        },
+        {
+          "sha": "b9960604af87076b6d4452a1fe166a4b0aeaad0c",
+          "author": "Felixb14",
+          "date": "2026-11-30T02:36:47-05:00",
+          "message": "test: add unit tests for network, roles and translations"
+        },
+        {
+          "sha": "77b9447bb51b291315fbb494f81dd97f3b9ede61",
+          "author": "Felixb14",
+          "date": "2026-11-29T22:25:07-05:00",
+          "message": "fix(i18n): translate production stages and appointment time range"
+        },
+        {
+          "sha": "7c4569aa4f14b8dc4b797b91cd426e77bef3d96f",
+          "author": "Felixb14",
+          "date": "2026-11-29T22:25:07-05:00",
+          "message": "feat(auth): link registration terms and privacy policy"
+        },
+        {
+          "sha": "8fc7a6243e084e04500f03c54dbbcb9651b89399",
+          "author": "Felixb14",
+          "date": "2026-11-29T22:00:02-05:00",
+          "message": "feat(i18n): add english and spanish with in-app language picker"
+        },
+        {
+          "sha": "45bc2b495aac883aed090823365324ba05f7caba",
+          "author": "Felixb14",
+          "date": "2026-11-25T00:12:04-05:00",
+          "message": "chore: bump app version to 1.1"
+        },
+        {
+          "sha": "9daeef1aeb2d758886af1e6a2f2cc22e5d31cf16",
+          "author": "Felixb14",
+          "date": "2026-11-24T23:43:38-05:00",
+          "message": "chore: remove unused resources and functions"
+        },
+        {
+          "sha": "d6a6b187aa9064707c657bc8cd49d861b16bd495",
+          "author": "Felixb14",
+          "date": "2026-11-24T23:42:44-05:00",
+          "message": "fix: open ready orders from alerts"
+        },
+        {
+          "sha": "3134da16676368414466df9b98cc3969a6ac8810",
+          "author": "Felixb14",
+          "date": "2026-11-24T23:42:44-05:00",
+          "message": "fix: align alerts screen with other staff screens"
+        },
+        {
+          "sha": "db26f2dda40eec5bf33f2650091e32b8b81307bf",
+          "author": "Felixb14",
+          "date": "2026-11-24T23:41:21-05:00",
+          "message": "fix: confirm before cancelling an appointment"
+        },
+        {
+          "sha": "ec569c77d4465f8bf71ca3a6d28c976d946b9001",
+          "author": "Felixb14",
+          "date": "2026-11-24T23:41:21-05:00",
+          "message": "fix: block reschedule when stores fail to load"
+        }
+      ]
+    },
+    {
+      "name": "Back-End",
+      "branch": "develop",
+      "head": "05e61d24d89685472d0a3e24cba293db11574ad7",
+      "commits": []
+    },
+    {
+      "name": "landing-page",
+      "branch": "main",
+      "head": "ab60d466dee48e3f34058668f61efe2256f45624",
+      "commits": [],
+      "nota": "Último commit ab60d46 del 12/11/2026, antes del periodo."
+    }
+  ]
+}
