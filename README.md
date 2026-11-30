@@ -1,67 +1,45 @@
-<div align="center">
+<p align="center"><img src="assets/UPC_logo_transparente.png" alt="Logo UPC" width="65"></p>
 
+<p align="center"><strong>Universidad Peruana de Ciencias Aplicadas</strong></p>
+<p align="center"><strong>Carrera de Ingeniería de Software</strong></p>
 
-<img src="assets/UPC_logo_transparente.png" alt="Logo-UPC" width="150">
+<br>
 
+<p align="center"><strong>1ACC0238</strong></p>
+<p align="center"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
+<p align="center">NRC</p>
+<p align="center"><strong>4951</strong></p>
 
-**Universidad Peruana de Ciencias Aplicadas**<br>
-**Carrera de Ingeniería de Software**
+<h2 align="center">Informe del Trabajo Final</h2>
 
-**1ACC0238**<br>
-**Aplicaciones para Dispositivos Móviles**<br>
+<p align="center">Docente</p>
+<p align="center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
 
-NRC<br>
-**4951**<br>
+<br>
 
-Docente<br>
-**Jorge Luis Mayta Guillermo**<br>
+<p align="center">Equipo</p>
+<p align="center"><strong>Logix</strong></p>
+<p align="center">Proyecto</p>
+<p align="center"><strong>OptiFlow</strong></p>
 
-**Informe de Trabajo Final**<br>
+<br>
 
-Equipo<br>
-**Logix**
+<p align="center"><strong>Integrantes</strong></p>
 
-Proyecto<br>
-**OptiFlow**
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr><th style="border: none;">Código</th><th style="border: none;">Apellidos y nombres</th></tr>
+  <tr><td style="border: none;">U20241d317</td><td style="border: none;">Atoche Gonzales, Nicolas Fernando</td></tr>
+  <tr><td style="border: none;">U20211b387</td><td style="border: none;">Becerra Ttito, Felix Orlando</td></tr>
+  <tr><td style="border: none;">U201911249</td><td style="border: none;">Celis Berrospi, Eslander</td></tr>
+  <tr><td style="border: none;">U202411521</td><td style="border: none;">Morocho Pinedo, Mariana</td></tr>
+  <tr><td style="border: none;">U202417405</td><td style="border: none;">Quispe Llacsahuanga, César Augusto</td></tr>
+</table>
 
-<br>**Integrantes**
+<br>
 
-<div align="center">
-    <table style="border: none; border-collapse: collapse;">
-    <tr>
-      <th style="border:none ;">Código</th>
-      <th style="border:none;">Apellidos y Nombres</th>
-    </tr>
-    <tr>
-      <td style="border: none;">U20241d317</td>
-      <td style="border: none;">Atoche Gonzales, Nicolas Fernando</td>
-    </tr>
-    <tr>
-      <td style="border: none;">U20211b387</td>
-      <td style="border: none;">Becerra Ttito, Felix Orlando</td>
-    </tr>
-    <tr>
-      <td style="border: none;">U201911249</td>
-      <td style="border: none;">Celis Berrospi, Eslander</td>
-    </tr>
-    <tr>
-      <td style="border: none;">U202411521</td>
-      <td style="border: none;">Morocho Pinedo, Mariana</td>
-    </tr>
-    <tr>
-      <td style="border: none;">U202417405</td>
-      <td style="border: none;">Quispe Llacsahuanga, César Augusto</td>
-    </tr>
-  </table>
+<p align="center"><strong>Período 202620</strong></p>
+<p align="center"><strong>Noviembre 2026</strong></p>
 
-
-</div>
-
-**Periodo 202620**
-
-**Noviembre 2026**
-</div>
-</div>
 <div class="page"></div>
 <br>
 
@@ -299,6 +277,9 @@ La Figura 8 muestra el panel de contribuciones del informe. El panel conserva el
 *Contribuciones al repositorio del informe, captura del 30/11/2026*
 
 ![GitHub Insights del informe para TB2](assets/commits/tb2-report-insights-20261130.png)
+
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 # Tabla de Contenidos
 
