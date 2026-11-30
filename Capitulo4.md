@@ -1366,7 +1366,7 @@ La disponibilidad de horarios obtenida de Render se observa en la Figura 167.
 
 <img src="assets/cap4/sprint1/deploy-mobile-availability.png" alt="Disponibilidad de horarios" width="300">
 
-Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 148](#figura-146).
+Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 148](#figura-148).
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
