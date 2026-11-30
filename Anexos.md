@@ -879,7 +879,7 @@ Las 53 pruebas de la carpeta `test` se aprobaron el 29/11/2026 sobre [231e941](h
 
 ## Anexo M: Videos de Exposiciones
 
-La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la sección del informe donde se describen. Los videos About the Product y About the Team están incrustados en la Landing Page desde el commit [ab60d46](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/commit/ab60d466dee48e3f34058668f61efe2256f45624) del 12/11/2026.
+La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la sección del informe donde se describen. Para TB2 no se requiere video de exposición: la exposición se realiza en clase, con las aplicaciones compiladas en los simuladores de Android e iOS. Los videos About the Product y About the Team están incrustados en la Landing Page desde el commit [ab60d46](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/commit/ab60d466dee48e3f34058668f61efe2256f45624) del 12/11/2026.
 
 <a id="tabla-m1"></a>
 
@@ -889,7 +889,6 @@ La Tabla M1 reúne los videos del proyecto con su duración, sus enlaces y la se
 
 | Video | Duración | Enlaces | Ubicación en el informe | Observación |
 |---|---|---|---|---|
-| Video de exposición TB2 (máximo 15 minutos) | [COMPLETAR] | OneDrive: [COMPLETAR] | — | Cada integrante se presenta ante la cámara. |
 | Video App Validation | 54 minutos en cuatro sesiones: 13, 14, 19 y 8 minutos. | Un enlace por sesión en la [Tabla 137](Capitulo4.md#tabla-137); la sesión V2-S02 ya está en OneDrive. | [Tabla 137](Capitulo4.md#tabla-137) y [Tabla CO1](Conclusiones.md#tabla-co1) | Graba a pacientes y personal de óptica usando la aplicación. Las sesiones V2-P01, V2-P02 y V2-S01 siguen en Google Drive y se pasan a OneDrive con la tarea H3. |
 | Video About the Product | 00:02:03 (123 s) | [YouTube](https://www.youtube.com/watch?v=kp8q3Ojp2LI) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-product) | [Figura 215](Conclusiones.md#figura-215) | Incrustado en la Landing Page. Dura 2 minutos y 3 segundos; el equipo decidió mantenerlo sin recortar. |
 | Video About the Team | 00:06:09 (369 s) | [YouTube](https://www.youtube.com/watch?v=_Kak03FkP5s) (no listado, publicado el 12/11/2026) y [OneDrive](Conclusiones.md#video-about-the-team) | [Figura 216](Conclusiones.md#figura-216) | Incrustado en la Landing Page. Dura 6 minutos y 9 segundos, con la portada, el testimonio de los cinco integrantes y el cierre; el equipo decidió mantenerlo así. |
