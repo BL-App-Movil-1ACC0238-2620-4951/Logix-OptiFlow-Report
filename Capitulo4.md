@@ -110,7 +110,7 @@ Ruta de referencia: https://miro.com
 
 ##### Flutter y Dart
 
-El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`.
+El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`. La rama de idiomas agrega la generación de recursos ARB y el selector de configuración regional.
 
 La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
@@ -228,7 +228,7 @@ Las convenciones de nomenclatura se detallan en la Tabla 110.
 
 Las rutas de la API REST identifican recursos y no contienen verbos. Las operaciones usan `GET` para consultar, `POST` para crear, `PUT` para reemplazar y `PATCH` para actualizar parcialmente; los cambios de estado se registran con `PATCH .../status` y los filtros se envían como parámetros de consulta (por ejemplo, `minRating` en `GET /api/v1/optical-stores`), y no forman parte de la ruta. Las respuestas usan los códigos `200`, `201` con el encabezado `Location`, `204`, `400`, `401`, `403`, `404` y `409`, y los errores se devuelven con la estructura `ApiError`. Los reportes se descargan en CSV desde la misma ruta enviando `Accept: text/csv`, y el inicio de sesión se realiza con `POST /api/v1/auth/tokens`, porque crea un token de acceso.
 
-En Flutter se emplean archivos en `snake_case`, clases en `UpperCamelCase` y miembros en `lowerCamelCase`. La revisión separa los modelos, el cliente HTTP, el controlador de estado, las pantallas y los componentes visuales. El cliente debe diferenciar datos de demostración y respuestas de servicio, comunicar errores y adjuntar el token cuando una operación lo requiere. El análisis estático se realiza con `flutter analyze` y las pruebas con `flutter test`.
+En Flutter se emplean archivos en `snake_case`, clases en `UpperCamelCase` y miembros en `lowerCamelCase`. Cada contexto separa dominio, casos de uso, APIs, repositorios y presentación. Las vistas usan los ViewModels y los componentes compartidos; las solicitudes protegidas se realizan a través del cliente HTTP con Bearer. Los textos se gestionan mediante ARB en la rama de idiomas. El análisis se ejecuta con `flutter analyze` y la regresión con `flutter test`.
 
 ##### Organización del código
 
@@ -282,7 +282,7 @@ El cliente Flutter usa por defecto `https://logix-optiflow-back-end.onrender.com
 flutter build apk --release --dart-define=API_BASE_URL=https://logix-optiflow-back-end.onrender.com/api/v1/
 ```
 
-Antes de generar el APK se ejecutan `flutter analyze` y `flutter test`. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
+Antes de generar el APK se ejecutan la generación de idiomas (`flutter gen-l10n`), `flutter analyze` y `flutter test`, y se verifica el recorrido en un dispositivo físico. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
 
 ##### Deployment Diagram
 
@@ -1621,24 +1621,24 @@ Los datos salen del historial de cada repositorio, con fechas en hora de Lima. L
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [ce31259](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/ce31259a4239e98d41087e95658eacf46fe2c69b) | `fix: let staff close sales from earlier patient records` | Permite cerrar ventas pendientes de fichas anteriores del paciente. | 11/11/2026 |
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [22bf023](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/22bf023a56300f3f66ce2ba0fdb7eb660f2f387e) | `build: sign release builds with a local keystore` | Firma la versión release con un keystore que no se guarda en el repositorio. | 11/11/2026 |
 
-La aplicación Android en Kotlin ya consume la API `/api/v1`: usa 64 de las 70 operaciones publicadas, envía el token en las llamadas protegidas y se distribuyó como versión 1.0 (4.2.2.8). El backend `71ed60c` tiene una API distinta a la que usa el cliente Flutter. El cliente Flutter `0344413` todavía usa `/login`, `/optical-stores/search` y `/availability`, y no añade el token a las solicitudes protegidas. La Tabla 130 muestra lo que falta cambiar en Flutter.
+La aplicación Android en Kotlin utiliza la API `/api/v1` y se distribuyó como versión 1.0 en AV2. La primera revisión de Flutter, `0344413`, todavía necesitaba adaptar sus rutas y sesión. La Tabla 130 compara ese antecedente con `231e941`, revisado el 29/11/2026 para TB2. En el cliente actual las rutas versionadas y Bearer ya están incorporados; las pruebas de autenticación, sesión y acceso por rol forman parte de la regresión aprobada.
 
 <a id="tabla-130"></a>
 
 **Tabla 130**
 
-*Diferencias entre el cliente Flutter y la API /api/v1*
+*Evolución del contrato del cliente Flutter entre AV2 y el corte de TB2*
 
-| Operación | Cliente Flutter publicado | Backend revisado | Resultado de la revisión |
+| Operación | Flutter `0344413`, 08/11/2026 | Flutter `231e941`, corte del 29/11/2026 | Comprobación |
 |---|---|---|---|
-| URL de servicios | Base sin prefijo y rutas relativas antiguas. | `/api/v1`. | Configurar una base versionada y comprobar todas las rutas. |
-| Inicio de sesión | `POST /login`; espera datos dentro de `patient`. | `POST /api/v1/auth/tokens`; devuelve `token`, `expiresAt`, `userId` y `role`. | Adaptar ruta y transformación de la sesión. |
-| Búsqueda filtrada | `GET /optical-stores/search`. | `GET /api/v1/optical-stores`, con parámetros. | Unificar listado y búsqueda en el cliente. |
-| Disponibilidad | `GET /optical-stores/{id}/availability`. | `GET /api/v1/optical-stores/{id}/time-slots`. | Cambiar la subruta y comprobar la lista de horarios. |
-| Recursos protegidos | Las llamadas HTTP no adjuntan el token. | Requiere `Authorization: Bearer <token>`. | Añadir el encabezado a las operaciones autenticadas. |
-| Operación de personal y catálogo | Parte de las vistas utiliza `DemoData` y cambios en memoria. | El backend incorpora inventario, checkout, notificaciones y reportes; sus endpoints deben relacionarse con cada vista del cliente. | Identificar el modo de demostración y no contabilizarlo como integración terminada. |
+| URL de servicios | Base sin prefijo y rutas antiguas. | Base normalizada con `/api/v1/`. | El cliente conserva una sola base y las pruebas comprueban las rutas enviadas. |
+| Inicio de sesión | `POST /login`, con datos dentro de `patient`. | `POST /api/v1/auth/tokens`, con `token`, `expiresAt`, `userId` y `role`. | Las pruebas de sesión y autenticación revisan identidad, token, rol y vencimiento. |
+| Búsqueda | `GET /optical-stores/search`. | `GET /api/v1/optical-stores` con filtros. | La API de Search & Booking centraliza las consultas y el caso de uso de cercanía. |
+| Disponibilidad | Subruta `/availability`. | Subruta `/time-slots`. | La reserva usa el horario seleccionado y trata los conflictos 409. |
+| Recursos protegidos | Llamadas sin token. | `Authorization: Bearer <token>` cuando la operación lo requiere. | Las pruebas revisan autorización y el cierre de sesión ante 401. |
+| Personal y catálogo | Vistas con `DemoData` y cambios en memoria. | APIs, repositorios y casos de uso por contexto; ViewModels para clínica, venta, stock, producción y reportes. | La revisión de código y las pruebas distinguen cada operación; la matriz final se comprueba en ambos clientes. |
 
-Archivos revisados: [cliente HTTP Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/data/optiflow_api.dart), [controlador de estado](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/state/optiflow_controller.dart) y controladores del backend de la misma versión.
+Fuentes del cliente actual: [HTTP compartido](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/core/network/api_client.dart), [API de autenticación](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/infrastructure/auth_api.dart), [sesión](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/presentation/session_view_model.dart) y [Search & Booking](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/searchbooking/infrastructure/search_booking_api.dart).
 
 **Seguimiento para TB2.** Las diferencias de la Tabla 130 se corrigieron en el cliente Flutter a partir del commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) del 11/11/2026. La correspondencia entre cada fila y el código actual se registra en la [Tabla L1](Anexos.md#tabla-l1).
 
@@ -2009,9 +2009,11 @@ Las Figuras 186 a 196 se tomaron el mismo día con la cuenta de administrador, q
 
 ![Landing Page del Sprint 2 abierta localmente en ancho de celular](assets/cap4/sprint2/landing-mobile.png)
 
-**Aplicación Flutter.** El repositorio contiene las rutas y pantallas de paciente y personal. El controlador mezcla respuestas de servicios con datos de demostración para catálogo, operación clínica y estados locales. El equipo termina de conectar esas vistas con la API `/api/v1` para la entrega.
+**Aplicación Flutter.** La revisión `231e941` de `develop`, del 29/11/2026, corresponde al cliente `1.1.0+2`. Utiliza las rutas `/api/v1`, obtiene la identidad y el rol desde la sesión y añade Bearer en las solicitudes protegidas. La aplicación se organiza por contexto con APIs, repositorios, casos de uso y ViewModels; incluye atención clínica, ventas, inventario, pedidos, avisos, reportes y consulta de datos descargados. Esta revisión aprobó sus 53 pruebas automatizadas. La Tabla 130 conserva la comparación con el primer cliente `0344413`.
 
-**Capturas de Flutter:** ____________________
+Para TB2, la rama de idiomas [a0c610d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36) incorpora inglés de Estados Unidos y español latinoamericano. `flutter gen-l10n` terminó correctamente, el análisis no reportó observaciones y las 61 pruebas se aprobaron, incluidos ocho casos de internacionalización. Los [resultados del corte](assets/cap4/tb2/i18n/flutter-checks-20261129.json) distinguen esta revisión de la versión usada en las entrevistas de AV2.
+
+**Capturas de Flutter:** [acceso en inglés](assets/cap4/tb2/i18n/flutter-access-en.png) y [acceso en español latinoamericano](assets/cap4/tb2/i18n/flutter-access-es-419.png), obtenidos en las pruebas de interfaz del 29/11/2026. La prueba cambia el idioma sin borrar el correo ingresado; estas imágenes corresponden a Flutter Test.
 
 **Video de ejecución del Sprint 2:** ____________________
 
@@ -2112,7 +2114,7 @@ La Tabla 135 muestra la versión de cada producto y dónde está publicada.
 | Landing Page | `main`, `ef1c032`; enlace de descarga en `6258035`. | [Workflow completado correctamente](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) y página pública en línea el 08/11/2026. La [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746) publicó `6258035` el 11/11/2026. | Publicada; capturas en las Figuras 199 y 200. El botón de descarga enlaza el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) de la versión 1.0 desde el commit `6258035`, del 11/11/2026. |
 | Backend | `develop`, `71ed60c`. | 133 pruebas aprobadas, [CI exitosa](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) y 70 operaciones documentadas. | `71ed60c` activo en Render desde el 11/11/2026; Swagger publicado en la Figura 173. |
 | Android/Kotlin | `develop`, `22bf023`, versión 1.0 (1). | APK release firmado, instalado y probado contra Render. | Distribuida el 11/11/2026 por Firebase App Distribution al grupo `optiflow-testers`; [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
-| Flutter | `main`, `0344413`, versión `1.0.0+1`. | Código publicado y definición de pantallas, cliente HTTP y prueba de estados. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
+| Flutter | AV2: `0344413`; corte de TB2: `develop`, `231e941`, versión `1.1.0+2`. | Cliente versionado y regresión de 53 pruebas; rama de idiomas `a0c610d` con 61 pruebas aprobadas. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
 
 ##### Publicación de la Landing Page
 
@@ -2177,7 +2179,7 @@ flutter test
 flutter build apk --release --dart-define="API_BASE_URL=<URL-compatible-del-backend>"
 ```
 
-Además de la URL base, se ajustan las subrutas y el formato de autenticación de la Tabla 130.
+La Tabla 130 identifica el contrato que ya utiliza el cliente actual. La comprobación de distribución relaciona ese código con la versión instalada.
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
