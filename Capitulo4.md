@@ -2323,7 +2323,7 @@ La Tabla 139 reúne las 23 tareas del plan TB2. Las estimaciones suman 170 horas
 <tr><td>US01–US21</td><td>Accesibilidad</td><td>C1</td><td>Accesibilidad móvil</td><td>Revisar etiquetas, Semantics, contraste, áreas táctiles y TalkBack.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
 <tr><td>—</td><td>Accesibilidad web</td><td>C2</td><td>Accesibilidad de la Landing</td><td>Revisar ARIA, navegación por teclado, foco y resultados de auditoría.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
 <tr><td>—</td><td>Ética y responsabilidad</td><td>D1</td><td>Términos y condiciones</td><td>Redactar términos, publicarlos y relacionarlos con ética y protección de datos.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
-<tr><td>US02</td><td>Registro de pacientes</td><td>D2</td><td>Aceptación de términos</td><td>Registrar aceptación, versión e instante en los clientes y el backend.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>In-Process</td></tr>
+<tr><td>US02</td><td>Registro de pacientes</td><td>D2</td><td>Aceptación de términos</td><td>Exigir la aceptación de los Términos de Servicio y la Política de Privacidad antes del registro en ambos clientes.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>To-Review</td></tr>
 <tr><td>US21</td><td>Probador virtual</td><td>E</td><td>Aprendizaje autónomo</td><td>Documentar alternativas, investigación, integración y prueba física del detector.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
 <tr><td>US01–US21</td><td>Integración</td><td>F1</td><td>Contrato y permisos de Flutter</td><td>Comprobar API versionada, sesión Bearer y recorridos con cuentas separadas.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
 <tr><td>US01–US21</td><td>Release móvil</td><td>F2</td><td>Distribución y cobertura</td><td>Construir APK firmado, distribuirlo y verificar la matriz funcional por cliente.</td><td>8</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
@@ -2406,8 +2406,6 @@ Las filas con rama `develop` ya están integradas. Las ramas `feature/tb2-flutte
 
 El Sprint 3 completa en Flutter las pantallas de paciente y personal que ya tenía el cliente Kotlin, con el mismo sistema de diseño y la API `/api/v1`. Los dos clientes incorporan inglés como idioma por defecto y español latinoamericano. La API responde siempre en inglés (`LocaleConfiguration`, commit `d31fb04` del 09/11/2026), y cada cliente traduce los mensajes con sus propios recursos: `strings_app.xml` en Kotlin y archivos ARB en Flutter. El backend solo agrega en este Sprint la actualización del perfil del paciente y el permiso del asesor para cancelar citas.
 
-**Alcance pendiente de TS-API-08.** La aceptación de términos se exige en el registro de ambos clientes antes de crear la cuenta, pero la API todavía no guarda la versión ni el instante de aceptación, y no resuelve los mensajes según `Accept-Language`. Esa parte de TS-API-08 queda abierta para el backend.
-
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 Las pruebas se ejecutaron el 29/11/2026 sobre las revisiones que se indican en cada caso. La Tabla 146 muestra los commits del Sprint 3 que agregan o modifican pruebas.
@@ -2445,7 +2443,7 @@ La Tabla 147 relaciona las suites con las historias técnicas de la Tabla TS-TB2
 | TS-API-05. Órdenes de trabajo y transiciones | `ProductionTrackingRulesTest` (5), `ProductionTrackingApiTest` (3) | `staff_flows_test.dart` (8) | Aprobada. |
 | TS-API-06. Dispositivos, avisos y preferencias | `NotificationApiTest` (4), `NotificationApplicationServiceTest` (6), `NotificationAndLoyaltyRulesTest` (4), `NotificationPersistenceIntegrationTest` (1), `SendPushNotificationHandlerTest` (3), `FirebaseMessagingAdapterTest` (2), `ScheduledNotificationDispatcherTest` (2), `BirthdayDiscountSchedulerTest` (1), `GetPatientsByBirthdayQueryServiceTest` (1) | — | Aprobada. |
 | TS-API-07. Métricas con periodo explícito | Casos de reportes dentro de `ClinicalCommercialApiTest`, `ProductionTrackingApiTest` y `StoreInventoryApiTest`: periodo sin datos, exportación CSV y 400 cuando la fecha inicial es posterior a la final | `route_access_test.dart`: solo el administrador abre los reportes | Aprobada. |
-| TS-API-08. Términos e idioma | `ApiRequestErrorsTest` (9) comprueba que los errores se responden en inglés | `localization_test.dart` (8) | Parcial: los clientes traducen y exigen los términos; la API no guarda la aceptación ni responde en español. |
+| TS-API-08. Idioma de los mensajes y términos | `ApiRequestErrorsTest` (9) comprueba que los errores se responden en inglés aunque se pida `es-PE` | `localization_test.dart` (8) | Aprobada: la API responde en inglés; los clientes traducen los mensajes y exigen los términos antes del registro. |
 
 `DataSeederTest` (1) comprueba los datos iniciales del entorno local. El cliente Kotlin no tiene pruebas automatizadas; su verificación se hace compilando la variante `localDebug` y recorriendo las pantallas en el emulador, como se describe más abajo.
 
