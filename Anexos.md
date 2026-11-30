@@ -825,8 +825,56 @@ La Tabla K4 permite dejar constancia del cierre o de la persistencia de cada obs
 
 | Referencia | Qué debe comprobarse | Versión / fecha | Resultado de la repetición | Evidencia y responsable |
 |---|---|---|---|---|
-| Hallazgos de la Landing Page | CTA, accesibilidad, navegación y lectura en móvil. | `main`, `6258035`, 11/11/2026. | Página pública en línea. Los botones de descarga llevan al vínculo de invitación de la versión 1.0 de Firebase App Distribution. | Tabla 135, Figuras 199 y 200, [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746). Becerra Ttito, Felix Orlando. |
-| Hallazgos de la aplicación anterior | Repetir las tareas en el cliente que se entregará, sin trasladar automáticamente el resultado entre tecnologías. | Kotlin 1.0 (1), `22bf023`, 11/11/2026; ajustes del 12/11/2026. | Se repitieron contra Render el inicio de sesión, la búsqueda y reserva de citas, la ficha clínica, la cotización y el cierre de la venta. El 12/11/2026 el personal puede cancelar citas desde la ficha del paciente, la receta ya no muestra una DP sin dato y se quitó el recordatorio que no enviaba avisos. | Capturas de 4.2.2.6 y Tabla 135. Becerra Ttito, Felix Orlando. |
-| Compatibilidad del contrato | Rutas `/api/v1`, respuesta de autenticación y encabezado Bearer del cliente Flutter. | Kotlin `22bf023` y Flutter `0344413`, 11/11/2026. | Kotlin: cumple; usa 64 de las 70 operaciones de `/api/v1`, inicia sesión con `POST /api/v1/auth/tokens` y envía el token Bearer. Flutter `0344413`: pendiente; mantiene `/login` y rutas antiguas y no envía el token. | Tablas 129 y 130. Kotlin: Becerra Ttito, Felix Orlando. Flutter: Atoche Gonzales, Nicolas Fernando (S2-T04). |
-| Datos de demostración | Mostrar qué pantallas usan datos locales y cuáles confirman información persistida. | Kotlin `d6a6439`, 11/11/2026. | Kotlin: las pantallas de paciente y personal leen y guardan en el backend; Room solo conserva los últimos datos descargados para consultarlos sin conexión. Flutter: parte de las vistas usa `DemoData` y no se cuenta como integración terminada. | Tablas 129 y 130. Becerra Ttito, Felix Orlando. |
-| Instalación y acceso | APK distribuido, dispositivo de prueba y conexión con la revisión del backend. | Kotlin 1.0 (1) y backend `71ed60c`, 11/11/2026. | APK release firmado, distribuido al grupo `optiflow-testers`, instalado en un celular Android y probado contra el backend `71ed60c` en Render. | Tabla 135 y Figuras 201 a 203. Becerra Ttito, Felix Orlando. |
+| Hallazgos de la Landing Page | CTA, accesibilidad, navegación y lectura en móvil. | `main`, `6258035`, 11/11/2026. | Página pública en línea. Los botones de descarga llevan al vínculo de invitación de la versión 1.0 de Firebase App Distribution. | Tabla 137, Figuras 204 y 205, [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746). Becerra Ttito, Felix Orlando. |
+| Hallazgos de la aplicación anterior | Repetir las tareas en el cliente que se entregará, sin trasladar automáticamente el resultado entre tecnologías. | Kotlin 1.0 (1), `22bf023`, 11/11/2026; ajustes del 12/11/2026. | Se repitieron contra Render el inicio de sesión, la búsqueda y reserva de citas, la ficha clínica, la cotización y el cierre de la venta. El 12/11/2026 el personal puede cancelar citas desde la ficha del paciente, la receta ya no muestra una DP sin dato y se quitó el recordatorio que no enviaba avisos. | Capturas de 4.2.2.6 y Tabla 137. Becerra Ttito, Felix Orlando. |
+| Compatibilidad del contrato | Rutas `/api/v1`, respuesta de autenticación y encabezado Bearer del cliente Flutter. | Kotlin `22bf023` y Flutter `0344413`, 11/11/2026. | Kotlin: cumple; usa 64 de las 70 operaciones de `/api/v1`, inicia sesión con `POST /api/v1/auth/tokens` y envía el token Bearer. Flutter `0344413`: pendiente; mantiene `/login` y rutas antiguas y no envía el token. | Tablas 131 y 132. Kotlin: Becerra Ttito, Felix Orlando. Flutter: Atoche Gonzales, Nicolas Fernando (S2-T04). |
+| Datos de demostración | Mostrar qué pantallas usan datos locales y cuáles confirman información persistida. | Kotlin `d6a6439`, 11/11/2026. | Kotlin: las pantallas de paciente y personal leen y guardan en el backend; Room solo conserva los últimos datos descargados para consultarlos sin conexión. Flutter: parte de las vistas usa `DemoData` y no se cuenta como integración terminada. | Tablas 131 y 132. Becerra Ttito, Felix Orlando. |
+| Instalación y acceso | APK distribuido, dispositivo de prueba y conexión con la revisión del backend. | Kotlin 1.0 (1) y backend `71ed60c`, 11/11/2026. | APK release firmado, distribuido al grupo `optiflow-testers`, instalado en un celular Android y probado contra el backend `71ed60c` en Render. | Tabla 137 y Figuras 206 a 208. Becerra Ttito, Felix Orlando. |
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+## Anexo L: Términos y condiciones de OptiFlow
+
+Este anexo contiene el texto de los términos y condiciones que acepta cada persona al crear su cuenta en OptiFlow. Es la versión que se enlaza desde la sección "Legal" del pie de página de la Landing Page y desde la opción "Términos y privacidad" del perfil en la aplicación. Su fundamento ético y legal se explica en [4.4. Ética y responsabilidad profesional](Capitulo4.md#44-ética-y-responsabilidad-profesional).
+
+**Versión 1.0, vigente desde el 29 de noviembre de 2026**
+
+**1. Quiénes somos y alcance**
+
+OptiFlow es una plataforma desarrollada por el equipo Logix que conecta a pacientes con ópticas. Los pacientes la usan para buscar ópticas, reservar citas de evaluación visual, consultar sus recetas, pagar y seguir sus pedidos de lentes. El personal de cada óptica la usa para gestionar su agenda, las historias clínicas, las cotizaciones, las órdenes de trabajo y el inventario. Estos términos se aplican a la aplicación móvil, a la Landing Page y a los servicios web de OptiFlow.
+
+**2. Cuenta y registro**
+
+Para usar OptiFlow como paciente debes crear una cuenta con tu nombre, correo, teléfono y una contraseña. El registro solo se completa si marcas la casilla de aceptación de estos términos y de la política de privacidad. Eres responsable de que tus datos sean correctos y de no compartir tu contraseña. Las cuentas del personal las crea el administrador de cada óptica y cada una recibe un rol (optómetra, asesor comercial, técnico o administrador) que define qué información puede ver.
+
+**3. Datos personales**
+
+OptiFlow trata tus datos conforme a la Ley N.° 29733, Ley de Protección de Datos Personales, y a su reglamento aprobado por el Decreto Supremo N.° 016-2024-JUS. Usamos tu nombre, correo, teléfono, citas, recetas, compras y el token de notificaciones de tu celular solo para reservar y recordarte tus citas, mostrarte tu información clínica, procesar tus pagos y avisarte del estado de tus pedidos. No vendemos tu información ni la usamos para publicidad de terceros.
+
+La óptica en la que te atiendes es responsable de la información clínica que registra su personal, y OptiFlow la almacena y la procesa por encargo de ella. Para prestar el servicio compartimos lo estrictamente necesario con proveedores que trabajan para nosotros, como Mercado Pago para procesar pagos, Firebase para enviar notificaciones y Render para alojar los servidores. Algunos de estos proveedores pueden alojar los datos fuera del Perú, por lo que al aceptar estos términos autorizas esa transferencia con la única finalidad descrita.
+
+Puedes ejercer en cualquier momento tus derechos de información, acceso, rectificación, cancelación y oposición. Tu nombre y teléfono se corrigen desde Mi Perfil, y las demás solicitudes se presentan en tu óptica o por el formulario de contacto de la Landing Page. Si consideras que no atendimos tu solicitud, puedes acudir a la Autoridad Nacional de Protección de Datos Personales. Los datos de tu cuenta se conservan mientras la cuenta esté activa, y la historia clínica se conserva el tiempo que exige la normativa de salud aunque cierres tu cuenta.
+
+**4. Datos de salud visual**
+
+Tu historia clínica, tus recetas y los resultados de tus evaluaciones son datos sensibles. Por ese motivo solo pueden verlos tú y el personal de tu óptica con un rol autorizado. Un paciente nunca puede consultar la información de otro, y el técnico de laboratorio solo ve los datos de la orden de trabajo que necesita para fabricar tus lentes. Al registrarte das tu consentimiento expreso para que tu óptica registre y consulte esta información en OptiFlow.
+
+**5. Uso aceptable**
+
+Te comprometes a usar OptiFlow solo para gestionar tu propia atención visual. No está permitido reservar citas con datos de otra persona sin su autorización, reservar horarios que no piensas usar, intentar acceder a cuentas o datos ajenos, ni alterar el funcionamiento de la aplicación o de sus servicios. El personal de la óptica solo puede consultar la información de los pacientes que atiende y para fines de su atención.
+
+**6. Responsabilidades**
+
+El paciente es responsable de la veracidad de sus datos y de cancelar desde la aplicación las citas a las que no asistirá, para que el horario quede libre para otra persona. La óptica es responsable de la evaluación visual, de la receta y de la calidad de los lentes que entrega, ya que estas decisiones corresponden al optómetra y no a OptiFlow. OptiFlow es responsable de mantener la plataforma disponible, proteger la información con acceso por rol y conexiones cifradas, y avisar a los usuarios afectados si ocurre un incidente de seguridad. El probador virtual es una referencia y la montura puede verse distinta en persona.
+
+**7. Pagos y cancelaciones**
+
+Los precios se muestran en soles y los fija cada óptica en su cotización. Los pagos en línea se procesan mediante Mercado Pago, por lo que OptiFlow no almacena los datos de tu tarjeta. También puedes pagar en efectivo en la óptica. La reserva de una cita no tiene costo y puedes cancelarla desde la aplicación antes de la hora programada. Las devoluciones de un pedido ya pagado se rigen por la política de la óptica que lo vendió.
+
+**8. Cambios a los términos**
+
+Cuando estos términos cambien, publicaremos la nueva versión con su número y fecha, y te la mostraremos en la aplicación antes de que sigas usándola. Si el cambio afecta el uso de tus datos, te pediremos que la aceptes de nuevo.
+
+**9. Contacto**
+
+Para consultas sobre estos términos o sobre tus datos puedes escribir mediante el formulario de contacto de la Landing Page de OptiFlow o acercarte a la óptica donde te atiendes.
