@@ -10,7 +10,7 @@
 <p align="center">NRC</p>
 <p align="center"><strong>4951</strong></p>
 
-<h2 align="center">Informe del Trabajo Final</h2>
+<h3 align="center">Informe del Trabajo Final</h3>
 
 <p align="center">Docente</p>
 <p align="center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
