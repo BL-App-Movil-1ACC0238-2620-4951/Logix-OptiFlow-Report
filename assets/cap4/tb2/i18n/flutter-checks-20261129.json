@@ -1,0 +1,26 @@
+{
+  "fecha": "2026-11-29",
+  "rama": "feature/tb2-flutter-i18n",
+  "commit": "a0c610d55db4d857463d23c06e2fc0b3a4a18c36",
+  "base_commit": "231e941c4936a82e6d0024809948073fd75d549e",
+  "flutter": "3.47.9",
+  "dart": "3.13.7",
+  "plataforma_de_pruebas": "Windows; pruebas unitarias e interfaz con Flutter Test",
+  "resultados": {
+    "flutter gen-l10n": "correcto",
+    "flutter analyze": "No issues found!",
+    "flutter test": {
+      "aprobadas": 61,
+      "fallidas": 0,
+      "casos_de_internacionalizacion": 8
+    },
+    "suite_original": 53
+  },
+  "catalogos": [
+    "app_en.arb",
+    "app_es.arb",
+    "app_es_419.arb"
+  ],
+  "mensajes_por_catalogo": 915,
+  "capturas": "interfaz de acceso renderizada durante las pruebas Widget; no corresponden a una grabación de un dispositivo físico"
+}
