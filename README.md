@@ -274,11 +274,11 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
 
 ## TB2 – Semana 15
 
-El corte del 29/11/2026 identifica `develop` del informe en `6e2d04a`, con 216 commits sin merge en su historial. Entre el 13/11/2026 y el 29/11/2026 se registran seis commits en esa rama: tres de `Patto04`, dos de `THECOMAX` y uno de `user20-bit`, relacionados con las entrevistas y las evidencias de AV2.
+Para el corte técnico del 29/11/2026 se consultó el informe en la revisión `6e2d04a` de `develop`, con 216 commits sin merge en su historial. En esa revisión, el intervalo del 13/11/2026 al 29/11/2026 contiene seis commits: tres de `Patto04`, dos de `THECOMAX` y uno de `user20-bit`, relacionados con las entrevistas y las evidencias de AV2.
 
 En el mismo intervalo, Flutter `develop`, revisión `231e941`, registra 33 commits sin merge: 31 de `Felixb14` y dos de `user20-bit`. El backend y la Landing no registran nuevos commits en las ramas consultadas dentro de ese intervalo. Este recuento corresponde al historial, no a las horas de dedicación ni a la aceptación de historias.
 
-Los cambios de las tareas de Celis se conservan en sus ramas de trabajo: [planificación del Sprint 3](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/9256c253cdf3b63e138a25ceb246aa0d36862774), [Spike y Technical Stories](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/4407e2b416b8776aaeaebbd127b0802c3b18eab7), [conclusiones y resultados](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/124134cdb417c28404dce07a1d62b29409f3494b) e [idiomas de Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36). La actualización de versiones y Student Outcome se registra en `docs/tb2-versions-outcome`. Estos cambios no se incluyen en el recuento del `develop` del corte.
+Las tareas de Celis se identifican en los commits de [planificación del Sprint 3](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/9256c253cdf3b63e138a25ceb246aa0d36862774), [Spike y Technical Stories](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/4407e2b416b8776aaeaebbd127b0802c3b18eab7), [conclusiones y resultados](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/124134cdb417c28404dce07a1d62b29409f3494b) e [idiomas de Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36). El backlog, la planificación y las conclusiones se integraron en el informe mediante los PR [#63](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/63), [#64](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/64) y [#65](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/65); los idiomas de Flutter, mediante el [PR #18](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/pull/18). La actualización de versiones y Student Outcome forma parte de esta revisión. Estas integraciones posteriores no se incluyen en el recuento del corte técnico.
 
 La Figura 8 muestra el panel público del informe. El panel conserva el periodo de tres meses seleccionado en GitHub, que es distinto del intervalo posterior a AV2 utilizado en el recuento anterior. El [registro de actividad](assets/commits/tb2-activity-20261129.json) conserva las revisiones y los commits consultados.
 
@@ -335,6 +335,8 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
   - [2.4.1. User Stories](Capitulo2.md#241-user-stories)
   - [2.4.2. Impact Mapping](Capitulo2.md#242-impact-mapping)
   - [2.4.3. Product Backlog](Capitulo2.md#243-product-backlog)
+  - [2.4.4. Spike Stories](Capitulo2.md#244-spike-stories)
+  - [2.4.5. Technical Stories](Capitulo2.md#245-technical-stories)
 
 - [2.5. Strategic-Level Domain-Driven Design](Capitulo2.md#25-strategic-level-domain-driven-design)
   - [2.5.1. EventStorming](Capitulo2.md#251-eventstorming)
@@ -403,6 +405,8 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
 - [3.1. Product design](Capitulo3.md#31-product-design)
   - [3.1.1. Style Guidelines](Capitulo3.md#311-style-guidelines)
     - [3.1.1.1. General Style Guidelines](Capitulo3.md#3111-general-style-guidelines)
+    - [3.1.1.2. Web Style Guidelines](Capitulo3.md#3112-web-style-guidelines)
+    - [3.1.1.3. Mobile Style Guidelines](Capitulo3.md#3113-mobile-style-guidelines)
   - [3.1.2. Information Architecture](Capitulo3.md#312-information-architecture)
     - [3.1.2.1. Organization Systems](Capitulo3.md#3121-organization-systems)
     - [3.1.2.2. Labeling Systems](Capitulo3.md#3122-labeling-systems)
@@ -427,7 +431,7 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
   - [4.1.2. Source Code Management](Capitulo4.md#412-source-code-management)
   - [4.1.3. Source Code Style Guide & Conventions](Capitulo4.md#413-source-code-style-guide--conventions)
   - [4.1.4. Software Deployment Configuration](Capitulo4.md#414-software-deployment-configuration)
-- [4.2. Landing Page & Mobile Application Implementation](Capitulo4.md#42-landing-page--mobile-application-implementation)
+- [4.2. Landing Page, Services & Applications Implementation](Capitulo4.md#42-landing-page-services--applications-implementation)
   - [4.2.1. Sprint 1](Capitulo4.md#421-sprint-1)
     - [4.2.1.1. Sprint Planning 1](Capitulo4.md#4211-sprint-planning-1)
     - [4.2.1.2. Aspect Leaders and Collaborators](Capitulo4.md#4212-aspect-leaders-and-collaborators)
@@ -452,6 +456,8 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
     - [4.2.3.1. Sprint Planning 3](Capitulo4.md#4231-sprint-planning-3)
     - [4.2.3.2. Aspect Leaders and Collaborators](Capitulo4.md#4232-aspect-leaders-and-collaborators)
     - [4.2.3.3. Sprint Backlog 3](Capitulo4.md#4233-sprint-backlog-3)
+    - [4.2.3.6. Execution Evidence for Sprint Review](Capitulo4.md#4236-execution-evidence-for-sprint-review)
+    - [4.2.3.8. Software Deployment Evidence for Sprint Review](Capitulo4.md#4238-software-deployment-evidence-for-sprint-review)
     - [4.2.3.9. Team Collaboration Insights during Sprint](Capitulo4.md#4239-team-collaboration-insights-during-sprint)
 - [4.3. Validation Interviews](Capitulo4.md#43-validation-interviews)
   - [4.3.1. Diseño de entrevistas](Capitulo4.md#431-diseño-de-entrevistas)
@@ -462,6 +468,7 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
   - [4.4.2. Spike Story](Capitulo4.md#442-spike-story)
   - [4.4.3. Proceso de aprendizaje y hallazgos](Capitulo4.md#443-proceso-de-aprendizaje-y-hallazgos)
   - [4.4.4. Integración y pruebas](Capitulo4.md#444-integración-y-pruebas)
+- [4.5. Ética y responsabilidad profesional](Capitulo4.md#45-ética-y-responsabilidad-profesional)
 
 
 ## [Conclusiones](Conclusiones.md)

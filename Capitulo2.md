@@ -509,12 +509,12 @@ A partir de las entrevistas y del análisis del servicio óptico se construyeron
 
 **1. Segmento 1: Staff de la Óptica (Administrador y Optómetra)**
 
-Para este segmento se elaboró el User Persona Marcelo Ruiz. Se consideraron factores representativos como su experiencia gestionando la atención en ópticas independientes y medianas, su rol activo realizando evaluaciones refractivas y su responsabilidad directa sobre el inventario y las órdenes de laboratorio. Sus principales frustraciones giran en torno a la dispersión de información en formatos manuales (papel, Excel, chats informales), los descuadres de stock y la falta de trazabilidad cuando los pacientes consultan por el estado de fabricación de sus monturas. Asimismo, se integró su familiaridad con dispositivos móviles para cobranzas y su necesidad crítica de contar con una plataforma *mobile-first* que automatice recordatorios, centralice historias clínicas electrónicas (EHR) y organice el flujo del taller mediante un tablero visual Kanban, sin perder la cercanía ni la calidad del trato humano (ver Figura 9).
+Para este segmento se elaboró el User Persona Marcelo Ruiz. Se consideraron factores representativos como su experiencia gestionando la atención en ópticas independientes y medianas, su rol activo realizando evaluaciones refractivas y su responsabilidad directa sobre el inventario y las órdenes de laboratorio. Sus principales frustraciones giran en torno a la dispersión de información en formatos manuales (papel, Excel, chats informales), los descuadres de stock y la falta de trazabilidad cuando los pacientes consultan por el estado de fabricación de sus monturas. Asimismo, se integró su familiaridad con dispositivos móviles para cobranzas y su necesidad crítica de contar con una plataforma *mobile-first* que automatice recordatorios, centralice historias clínicas electrónicas (EHR) y organice el flujo del taller mediante un tablero visual Kanban, sin perder la cercanía ni la calidad del trato humano (ver Figura 10).
 
 
-<a id="figura-9"></a>
+<a id="figura-10"></a>
 
-**Figura 9**
+**Figura 10**
 
 *User Persona Marcelo Ruiz del segmento staff de la óptica*
 
@@ -527,12 +527,12 @@ Para este segmento se elaboró el User Persona Marcelo Ruiz. Se consideraron fac
 
 **2. Segmento 2: Clientes de la Óptica (Paciente Frecuente)**
 
-Para este segmento se elaboró el User Persona Valeria Morales. Se consideraron aspectos como su estilo de vida digital acelerado, su alta exposición diaria a pantallas de trabajo y estudio (entre 6 y 9 horas) y su necesidad periódica de renovar lentes o mitigar la fatiga visual. Sus motivaciones se orientan a optimizar su tiempo y tener control autónomo sobre su salud visual. Entre sus frustraciones destacan el olvido recurrente de las especificaciones técnicas de compras anteriores (fórmulas, tipos de lunas y tratamientos), la incertidumbre respecto a las fechas reales de entrega de sus pedidos y la falta de cumplimiento en los tiempos pactados por el establecimiento. Su perfil refleja una necesidad esencial de disponer de un carné o receta clínica accesible desde el smartphone, así como de recibir notificaciones oportunas vía WhatsApp y herramientas de rastreo en tiempo real para el recojo de sus lentes (ver Figura 10).
+Para este segmento se elaboró el User Persona Valeria Morales. Se consideraron aspectos como su estilo de vida digital acelerado, su alta exposición diaria a pantallas de trabajo y estudio (entre 6 y 9 horas) y su necesidad periódica de renovar lentes o mitigar la fatiga visual. Sus motivaciones se orientan a optimizar su tiempo y tener control autónomo sobre su salud visual. Entre sus frustraciones destacan el olvido recurrente de las especificaciones técnicas de compras anteriores (fórmulas, tipos de lunas y tratamientos), la incertidumbre respecto a las fechas reales de entrega de sus pedidos y la falta de cumplimiento en los tiempos pactados por el establecimiento. Su perfil refleja una necesidad esencial de disponer de un carné o receta clínica accesible desde el smartphone, así como de recibir notificaciones oportunas vía WhatsApp y herramientas de rastreo en tiempo real para el recojo de sus lentes (ver Figura 11).
 
 
-<a id="figura-10"></a>
+<a id="figura-11"></a>
 
-**Figura 10**
+**Figura 11**
 
 *User Persona Valeria Morales del segmento clientes de la óptica*
 
@@ -626,12 +626,12 @@ El User Journey Mapping representa las etapas del servicio óptico y las expecta
 
 **1. Segmento 1: Staff de la Óptica (Marcelo Ruiz)**
 
-A continuación, se detalla el recorrido operativo de Marcelo Ruiz, reflejando las dificultades asociadas a la gestión manual de historiales, la verificación física de inventario y la falta de trazabilidad con el laboratorio, junto con las oportunidades de automatización que ofrece la plataforma móvil (ver Figura 11).
+A continuación, se detalla el recorrido operativo de Marcelo Ruiz, reflejando las dificultades asociadas a la gestión manual de historiales, la verificación física de inventario y la falta de trazabilidad con el laboratorio, junto con las oportunidades de automatización que ofrece la plataforma móvil (ver Figura 12).
 
 
-<a id="figura-11"></a>
+<a id="figura-12"></a>
 
-**Figura 11**
+**Figura 12**
 
 *User Journey Map del segmento staff de la óptica*
 
@@ -644,12 +644,12 @@ A continuación, se detalla el recorrido operativo de Marcelo Ruiz, reflejando l
 
 **2. Segmento 2: Clientes de la Óptica (Valeria Morales)**
 
-El recorrido de Valeria Morales abarca desde la necesidad de atención visual hasta el recojo y uso de sus lentes. El mapa identifica la incertidumbre sobre los plazos y el acceso a la información clínica, y propone notificaciones y seguimiento del pedido como oportunidades para mejorar esa experiencia (ver Figura 12).
+El recorrido de Valeria Morales abarca desde la necesidad de atención visual hasta el recojo y uso de sus lentes. El mapa identifica la incertidumbre sobre los plazos y el acceso a la información clínica, y propone notificaciones y seguimiento del pedido como oportunidades para mejorar esa experiencia (ver Figura 13).
 
 
-<a id="figura-12"></a>
+<a id="figura-13"></a>
 
-**Figura 12**
+**Figura 13**
 
 *User Journey Map del segmento clientes de la óptica*
 
@@ -666,12 +666,12 @@ El Empathy Mapping es una herramienta de diseño centrada en el usuario que perm
 
 **1. Segmento 1: Staff de la Óptica (Marcelo Ruiz)**
 
-A continuación, se presenta el mapa de empatía de Marcelo Ruiz, sintetizando su perspectiva operativa como optómetra y administrador frente a las limitaciones de los registros manuales y su necesidad de trazabilidad clínica y logística (ver Figura 13).
+A continuación, se presenta el mapa de empatía de Marcelo Ruiz, sintetizando su perspectiva operativa como optómetra y administrador frente a las limitaciones de los registros manuales y su necesidad de trazabilidad clínica y logística (ver Figura 14).
 
 
-<a id="figura-13"></a>
+<a id="figura-14"></a>
 
-**Figura 13**
+**Figura 14**
 
 *Empathy Map del segmento staff de la óptica*
 
@@ -684,12 +684,12 @@ A continuación, se presenta el mapa de empatía de Marcelo Ruiz, sintetizando s
 
 **2. Segmento 2: Clientes de la Óptica (Valeria Morales)**
 
-Se detalla el mapa de empatía de Valeria Morales, reflejando su experiencia como paciente digital, su frustración ante la incertidumbre en los plazos de entrega y su expectativa de autonomía sobre su historial médico visual (ver Figura 14).
+Se detalla el mapa de empatía de Valeria Morales, reflejando su experiencia como paciente digital, su frustración ante la incertidumbre en los plazos de entrega y su expectativa de autonomía sobre su historial médico visual (ver Figura 15).
 
 
-<a id="figura-14"></a>
+<a id="figura-15"></a>
 
-**Figura 14**
+**Figura 15**
 
 *Empathy Map del segmento clientes de la óptica*
 
@@ -714,11 +714,11 @@ El desarrollo del taller se estructuró en fases iterativas orientadas a constru
 A continuación, la primera vista del tablero expone la recolección exhaustiva de los veintiocho eventos de dominio ordenados cronológicamente a lo largo de la línea temporal:
 
 
-La Recolección y orden cronológico de eventos de dominio en el Big Picture EventStorming se presenta en la Figura 15.
+La Recolección y orden cronológico de eventos de dominio en el Big Picture EventStorming se presenta en la Figura 16.
 
-<a id="figura-15"></a>
+<a id="figura-16"></a>
 
-**Figura 15**
+**Figura 16**
 
 *Recolección y orden cronológico de eventos de dominio en el Big Picture EventStorming*
 
@@ -732,11 +732,11 @@ La Recolección y orden cronológico de eventos de dominio en el Big Picture Eve
 Complementariamente, la segunda vista del tablero detalla la distribución de los eventos a lo largo de los carriles funcionales de actores, dividiendo el flujo en tres macro-etapas operativas y explicitando los cuatro puntos críticos descubiertos durante el taller:
 
 
-Los Carriles de actores, etapas del proceso y puntos críticos en el Big Picture EventStorming se observan en la Figura 16.
+Los Carriles de actores, etapas del proceso y puntos críticos en el Big Picture EventStorming se observan en la Figura 17.
 
-<a id="figura-16"></a>
+<a id="figura-17"></a>
 
-**Figura 16**
+**Figura 17**
 
 *Carriles de actores, etapas del proceso y puntos críticos en el Big Picture EventStorming*
 
@@ -908,11 +908,11 @@ El Impact Mapping es una herramienta que nos permitió estructurar y visualizar 
 ***IMPACT MAPPING 1***
 
 
-El Impact Map del segmento staff de la óptica se muestra en la Figura 17.
+El Impact Map del segmento staff de la óptica se muestra en la Figura 18.
 
-<a id="figura-17"></a>
+<a id="figura-18"></a>
 
-**Figura 17**
+**Figura 18**
 
 *Impact Map del segmento staff de la óptica*
 
@@ -923,11 +923,11 @@ El Impact Map del segmento staff de la óptica se muestra en la Figura 17.
 ***IMPACT MAPPING 2***
 
 
-El Impact Map del segmento clientes de la óptica se presenta en la Figura 18.
+El Impact Map del segmento clientes de la óptica se presenta en la Figura 19.
 
-<a id="figura-18"></a>
+<a id="figura-19"></a>
 
-**Figura 18**
+**Figura 19**
 
 *Impact Map del segmento clientes de la óptica*
 
@@ -1038,23 +1038,23 @@ El proceso se documenta a partir de los tableros existentes y de las necesidades
 5. **Analizar puntos de fricción.** Se relacionan los problemas de inasistencia, dispersión de la información clínica, diferencias de inventario e incertidumbre de entrega con la etapa afectada. Los problemas detectados orientan requisitos e hipótesis.
 6. **Proponer fronteras y validar vocabulario.** Se agrupan reglas e información que cambian por motivos similares, obteniendo los cinco contextos candidatos. Los mensajes que cruzan estas fronteras se especifican en 2.5.1.2 y las responsabilidades, supuestos y reglas de cada contexto se amplían en 2.5.1.3. El Context Map documenta las relaciones entre esos módulos.
 
-El [Anexo A](Anexos.md#anexo-a-eventstorming-del-dominio-de-optiflow) conserva la evidencia del tablero; el [Anexo B](Anexos.md#anexo-b-bounded-contexts-identificados) resume los contextos resultantes. Las cuatro zonas de fricción descritas en 2.3.5 sirven como referencia para revisar la relación entre entrevistas, eventos y requisitos (ver Figura 19).
+El [Anexo A](Anexos.md#anexo-a-eventstorming-del-dominio-de-optiflow) conserva la evidencia del tablero; el [Anexo B](Anexos.md#anexo-b-bounded-contexts-identificados) resume los contextos resultantes. Las cuatro zonas de fricción descritas en 2.3.5 sirven como referencia para revisar la relación entre entrevistas, eventos y requisitos (ver Figura 20).
 
 
-<a id="figura-19"></a>
+<a id="figura-20"></a>
 
-**Figura 19**
+**Figura 20**
 
 *Recolección y orden de eventos del EventStorming en los pasos 1 a 3*
 
 ![Event-Storming pasos 1-3.jpg](assets/cap2/DDD/Event-Storming%20pasos%201-3.jpg)
 
 
-El resultado final del EventStorming con los contextos candidatos se observa en la Figura 20.
+El resultado final del EventStorming con los contextos candidatos se observa en la Figura 21.
 
-<a id="figura-20"></a>
+<a id="figura-21"></a>
 
-**Figura 20**
+**Figura 21**
 
 *Resultado final del EventStorming con los contextos candidatos*
 
@@ -1111,11 +1111,11 @@ La tabla solo incluye eventos. Los dos sistemas externos participan en los escen
 
 **Escenario 1: Búsqueda y reserva de cita**
 
-El paciente busca una óptica desde App OptiFlow y consulta sus horarios disponibles mediante las consultas `SearchOpticalStores` y `GetAvailableTimeSlots`, cuyas notas muestran los datos enviados (Req) y recibidos (Res). Al elegir un horario, la aplicación envía el comando `BookAppointment` a Search & Booking, que registra la cita y publica el evento `AppointmentBooked` hacia Clinical & Commercial y Notification & Loyalty, como se muestra en la Figura 21. Al recibirlo, Clinical & Commercial abre el expediente clínico de la atención (`ExaminePatient`) y Notification & Loyalty programa el recordatorio de la cita (`ScheduleAppointmentReminder`), que se envía como notificación push antes de la atención.
+El paciente busca una óptica desde App OptiFlow y consulta sus horarios disponibles mediante las consultas `SearchOpticalStores` y `GetAvailableTimeSlots`, cuyas notas muestran los datos enviados (Req) y recibidos (Res). Al elegir un horario, la aplicación envía el comando `BookAppointment` a Search & Booking, que registra la cita y publica el evento `AppointmentBooked` hacia Clinical & Commercial y Notification & Loyalty, como se muestra en la Figura 22. Al recibirlo, Clinical & Commercial abre el expediente clínico de la atención (`ExaminePatient`) y Notification & Loyalty programa el recordatorio de la cita (`ScheduleAppointmentReminder`), que se envía como notificación push antes de la atención.
 
-<a id="figura-21"></a>
+<a id="figura-22"></a>
 
-**Figura 21**
+**Figura 22**
 
 *Domain Message Flow del escenario de búsqueda y reserva de cita*
 
@@ -1125,11 +1125,11 @@ El paciente busca una óptica desde App OptiFlow y consulta sus horarios disponi
 
 **Escenario 2: Atención clínica del paciente**
 
-El optómetra consulta los registros clínicos previos del paciente (`GetClinicalRecordsByPatientId`) y registra la atención (`RegisterClinicalRecord`). Para hacerlo, Clinical & Commercial consulta a Search & Booking la cita reservada (`GetAppointment`) y confirma a qué paciente pertenece y que no fue cancelada. Luego, el optómetra registra la historia médica y la receta óptica (`RecordMedicalHistory` y `GenerateOpticalPrescription`), como se muestra en la Figura 22.
+El optómetra consulta los registros clínicos previos del paciente (`GetClinicalRecordsByPatientId`) y registra la atención (`RegisterClinicalRecord`). Para hacerlo, Clinical & Commercial consulta a Search & Booking la cita reservada (`GetAppointment`) y confirma a qué paciente pertenece y que no fue cancelada. Luego, el optómetra registra la historia médica y la receta óptica (`RecordMedicalHistory` y `GenerateOpticalPrescription`), como se muestra en la Figura 23.
 
-<a id="figura-22"></a>
+<a id="figura-23"></a>
 
-**Figura 22**
+**Figura 23**
 
 *Domain Message Flow del escenario de atención clínica del paciente*
 
@@ -1139,11 +1139,11 @@ El optómetra consulta los registros clínicos previos del paciente (`GetClinica
 
 **Escenario 3: Cotización y venta**
 
-El asesor comercial genera la cotización a partir de la receta, la aprueba con el paciente y registra la venta (`GenerateQuotation`, `ApproveQuotation` y `RegisterSale`), que queda pendiente de pago. El paciente paga desde App OptiFlow: la aplicación solicita la preferencia de pago (`CreatePaymentPreference`), Clinical & Commercial la crea en la Pasarela de Pagos y devuelve el enlace de pago, y el paciente paga con tarjeta o Yape en la página de la pasarela. La pasarela notifica el resultado al backend (`PaymentNotification`); si el pago fue aprobado, Clinical & Commercial lo registra (`RecordPayment`) y publica `PaymentRecorded`. Luego, el asesor cierra la venta (`CloseSale`); solo una venta pagada puede cerrarse. El cierre publica el evento `SaleWasClosed` hacia Production & Tracking y Store Management & Inventory, como se muestra en la Figura 23. Al recibirlo, Production & Tracking genera la orden de trabajo de los lentes (`GenerateWorkOrder`) y Store Management & Inventory descuenta del stock los productos vendidos (`UpdateInventory`). Para preparar la orden, Production & Tracking consulta a Clinical & Commercial la venta cerrada (`GetClosedSale`) y obtiene las especificaciones de las lunas.
+El asesor comercial genera la cotización a partir de la receta, la aprueba con el paciente y registra la venta (`GenerateQuotation`, `ApproveQuotation` y `RegisterSale`), que queda pendiente de pago. El paciente paga desde App OptiFlow: la aplicación solicita la preferencia de pago (`CreatePaymentPreference`), Clinical & Commercial la crea en la Pasarela de Pagos y devuelve el enlace de pago, y el paciente paga con tarjeta o Yape en la página de la pasarela. La pasarela notifica el resultado al backend (`PaymentNotification`); si el pago fue aprobado, Clinical & Commercial lo registra (`RecordPayment`) y publica `PaymentRecorded`. Luego, el asesor cierra la venta (`CloseSale`); solo una venta pagada puede cerrarse. El cierre publica el evento `SaleWasClosed` hacia Production & Tracking y Store Management & Inventory, como se muestra en la Figura 24. Al recibirlo, Production & Tracking genera la orden de trabajo de los lentes (`GenerateWorkOrder`) y Store Management & Inventory descuenta del stock los productos vendidos (`UpdateInventory`). Para preparar la orden, Production & Tracking consulta a Clinical & Commercial la venta cerrada (`GetClosedSale`) y obtiene las especificaciones de las lunas.
 
-<a id="figura-23"></a>
+<a id="figura-24"></a>
 
-**Figura 23**
+**Figura 24**
 
 *Domain Message Flow del escenario de cotización y venta*
 
@@ -1154,11 +1154,11 @@ El asesor comercial genera la cotización a partir de la receta, la aprueba con 
 
 **Escenario 4: Avance de la producción**
 
-El técnico de laboratorio asigna la orden de trabajo, la envía al laboratorio y actualiza su estado a medida que avanza la fabricación (`AssignWorkOrderToTechnician`, `SendWorkOrderToLaboratory` y `UpdateWorkOrderStatus`). Cada cambio de estado publica el evento `WorkOrderStatusUpdated` hacia Notification & Loyalty, que registra el aviso de avance (`NotifyLensOrderProgress`) y lo envía como notificación push al dispositivo del paciente mediante Firebase Cloud Messaging (`SendPushNotification`). Luego, el paciente revisa sus avisos desde App OptiFlow mediante la consulta `GetNotificationsByPatient`, como se muestra en la Figura 24.
+El técnico de laboratorio asigna la orden de trabajo, la envía al laboratorio y actualiza su estado a medida que avanza la fabricación (`AssignWorkOrderToTechnician`, `SendWorkOrderToLaboratory` y `UpdateWorkOrderStatus`). Cada cambio de estado publica el evento `WorkOrderStatusUpdated` hacia Notification & Loyalty, que registra el aviso de avance (`NotifyLensOrderProgress`) y lo envía como notificación push al dispositivo del paciente mediante Firebase Cloud Messaging (`SendPushNotification`). Luego, el paciente revisa sus avisos desde App OptiFlow mediante la consulta `GetNotificationsByPatient`, como se muestra en la Figura 25.
 
-<a id="figura-24"></a>
+<a id="figura-25"></a>
 
-**Figura 24**
+**Figura 25**
 
 *Domain Message Flow del escenario de avance de la producción*
 
@@ -1169,11 +1169,11 @@ El técnico de laboratorio asigna la orden de trabajo, la envía al laboratorio 
 
 **Escenario 5: Demora en la entrega**
 
-Si la fabricación se retrasa, el técnico registra la demora con su motivo y la nueva fecha estimada de entrega (`NotifyDeliveryDelay`). Production & Tracking publica el evento `DeliveryDelayNotified` hacia Notification & Loyalty, que registra el aviso de demora (`SendDeliveryDelayNotification`) y lo envía como notificación push mediante Firebase Cloud Messaging (`SendPushNotification`). El paciente consulta ese aviso desde App OptiFlow mediante `GetNotificationsByPatient`, como se muestra en la Figura 25.
+Si la fabricación se retrasa, el técnico registra la demora con su motivo y la nueva fecha estimada de entrega (`NotifyDeliveryDelay`). Production & Tracking publica el evento `DeliveryDelayNotified` hacia Notification & Loyalty, que registra el aviso de demora (`SendDeliveryDelayNotification`) y lo envía como notificación push mediante Firebase Cloud Messaging (`SendPushNotification`). El paciente consulta ese aviso desde App OptiFlow mediante `GetNotificationsByPatient`, como se muestra en la Figura 26.
 
-<a id="figura-25"></a>
+<a id="figura-26"></a>
 
-**Figura 25**
+**Figura 26**
 
 *Domain Message Flow del escenario de demora en la entrega*
 
@@ -1184,11 +1184,11 @@ Si la fabricación se retrasa, el técnico registra la demora con su motivo y la
 
 **Escenario 6: Entrega del pedido y encuesta de satisfacción**
 
-Cuando el paciente recoge sus lentes, el técnico marca la orden de trabajo como entregada (`MarkOrderAsDelivered`). Production & Tracking publica el evento `OrderWasMarkedAsDelivered` hacia Notification & Loyalty, que registra la encuesta de satisfacción (`SendSatisfactionSurvey`) y la envía como notificación push mediante Firebase Cloud Messaging (`SendPushNotification`). El paciente consulta la encuesta desde App OptiFlow mediante `GetNotificationsByPatient` y la responde con una calificación de 1 a 5 y un comentario opcional (`AnswerSatisfactionSurvey`), como se muestra en la Figura 26.
+Cuando el paciente recoge sus lentes, el técnico marca la orden de trabajo como entregada (`MarkOrderAsDelivered`). Production & Tracking publica el evento `OrderWasMarkedAsDelivered` hacia Notification & Loyalty, que registra la encuesta de satisfacción (`SendSatisfactionSurvey`) y la envía como notificación push mediante Firebase Cloud Messaging (`SendPushNotification`). El paciente consulta la encuesta desde App OptiFlow mediante `GetNotificationsByPatient` y la responde con una calificación de 1 a 5 y un comentario opcional (`AnswerSatisfactionSurvey`), como se muestra en la Figura 27.
 
-<a id="figura-26"></a>
+<a id="figura-27"></a>
 
-**Figura 26**
+**Figura 27**
 
 *Domain Message Flow del escenario de entrega del pedido y encuesta de satisfacción*
 
@@ -1312,55 +1312,55 @@ Los canvases muestran el diseño integral del dominio. Para el modelo físico vi
 
 Los siguientes canvases complementan las tablas anteriores con propósito, reglas de negocio, supuestos, criterios de verificación y decisiones pendientes. Se basan en [DDD Crew: Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas) (DDD Crew, s. f.-a). La comunicación se clasifica como consulta, comando o evento según su efecto. En particular, buscar, filtrar y explorar son consultas; no requieren publicar eventos de negocio solo por recuperar información.
 
-**Search & Booking.** Facilitar que el paciente encuentre una óptica y reserve un horario disponible. Regla destacada: No duplicar reservas sobre la misma disponibilidad. Exigir datos válidos del paciente, sucursal y horario. Una consulta no crea una reserva (ver Figura 27).
-
-
-<a id="figura-27"></a>
-
-**Figura 27**
-
-*Bounded Context Canvas del Search & Booking Context*
-![canvas-search-booking.png](assets/cap2/bounded-context-canvases/canvas-search-booking.png)
-
-**Clinical & Commercial.** Organizar la evaluación visual y transformar una cotización aprobada en una venta trazable. Regla destacada: Solo una cotización aprobada genera una venta; máximo una venta por cotización. Registrar pago antes del cierre. Cada venta tiene como máximo un comprobante (ver Figura 28).
+**Search & Booking.** Facilitar que el paciente encuentre una óptica y reserve un horario disponible. Regla destacada: No duplicar reservas sobre la misma disponibilidad. Exigir datos válidos del paciente, sucursal y horario. Una consulta no crea una reserva (ver Figura 28).
 
 
 <a id="figura-28"></a>
 
 **Figura 28**
 
-*Bounded Context Canvas del Clinical & Commercial Context*
-![canvas-clinical-commercial.png](assets/cap2/bounded-context-canvases/canvas-clinical-commercial.png)
+*Bounded Context Canvas del Search & Booking Context*
+![canvas-search-booking.png](assets/cap2/bounded-context-canvases/canvas-search-booking.png)
 
-
-**Production & Tracking.** Coordinar la fabricación y facilitar el seguimiento de cada orden hasta su entrega. Regla destacada: Vincular la orden con una venta cerrada. Respetar las transiciones válidas. Comunicar cambios sin delegar a notificaciones la decisión del estado (ver Figura 29).
+**Clinical & Commercial.** Organizar la evaluación visual y transformar una cotización aprobada en una venta trazable. Regla destacada: Solo una cotización aprobada genera una venta; máximo una venta por cotización. Registrar pago antes del cierre. Cada venta tiene como máximo un comprobante (ver Figura 29).
 
 
 <a id="figura-29"></a>
 
 **Figura 29**
 
-*Bounded Context Canvas del Production & Tracking Context*
-![canvas-production-tracking.png](assets/cap2/bounded-context-canvases/canvas-production-tracking.png)
+*Bounded Context Canvas del Clinical & Commercial Context*
+![canvas-clinical-commercial.png](assets/cap2/bounded-context-canvases/canvas-clinical-commercial.png)
 
 
-**Notification & Loyalty.** Comunicar hitos relevantes al paciente y apoyar el seguimiento posterior a la atención. Regla destacada: Respetar el permiso de notificaciones del dispositivo. Evitar duplicados. El estado de fabricación pertenece a producción; este contexto lo comunica (ver Figura 30).
+**Production & Tracking.** Coordinar la fabricación y facilitar el seguimiento de cada orden hasta su entrega. Regla destacada: Vincular la orden con una venta cerrada. Respetar las transiciones válidas. Comunicar cambios sin delegar a notificaciones la decisión del estado (ver Figura 30).
 
 
 <a id="figura-30"></a>
 
 **Figura 30**
 
-*Bounded Context Canvas del Notification & Loyalty Context*
-![canvas-notification-loyalty.png](assets/cap2/bounded-context-canvases/canvas-notification-loyalty.png)
+*Bounded Context Canvas del Production & Tracking Context*
+![canvas-production-tracking.png](assets/cap2/bounded-context-canvases/canvas-production-tracking.png)
 
 
-**Store Management & Inventory.** Mantener el catálogo, las existencias y la información operativa de la óptica. Regla destacada: Consultar stock no lo modifica. Registrar movimientos con producto y cantidad. Evitar existencias negativas y movimientos duplicados (ver Figura 31).
+**Notification & Loyalty.** Comunicar hitos relevantes al paciente y apoyar el seguimiento posterior a la atención. Regla destacada: Respetar el permiso de notificaciones del dispositivo. Evitar duplicados. El estado de fabricación pertenece a producción; este contexto lo comunica (ver Figura 31).
 
 
 <a id="figura-31"></a>
 
 **Figura 31**
+
+*Bounded Context Canvas del Notification & Loyalty Context*
+![canvas-notification-loyalty.png](assets/cap2/bounded-context-canvases/canvas-notification-loyalty.png)
+
+
+**Store Management & Inventory.** Mantener el catálogo, las existencias y la información operativa de la óptica. Regla destacada: Consultar stock no lo modifica. Registrar movimientos con producto y cantidad. Evitar existencias negativas y movimientos duplicados (ver Figura 32).
+
+
+<a id="figura-32"></a>
+
+**Figura 32**
 
 *Bounded Context Canvas del Store Management & Inventory Context*
 ![canvas-store-inventory.png](assets/cap2/bounded-context-canvases/canvas-store-inventory.png)
@@ -1404,11 +1404,11 @@ El primer diseño candidato incluía los cinco Bounded Contexts y dos sistemas e
 
 ##### Context map final
 
-Como resultado del análisis, el context map final conserva los cinco Bounded Contexts y dos sistemas externos, la Pasarela de Pagos y Firebase Cloud Messaging, con siete relaciones: cinco basadas en eventos de dominio entre contextos y dos con los sistemas externos, como se muestra en la Figura 32. Los contextos core aparecen en azul, los contextos supporting en naranja y los sistemas externos en gris; en cada extremo de una relación se indica el rol upstream (U) o downstream (D) y los patrones que aplica.
+Como resultado del análisis, el context map final conserva los cinco Bounded Contexts y dos sistemas externos, la Pasarela de Pagos y Firebase Cloud Messaging, con siete relaciones: cinco basadas en eventos de dominio entre contextos y dos con los sistemas externos, como se muestra en la Figura 33. Los contextos core aparecen en azul, los contextos supporting en naranja y los sistemas externos en gris; en cada extremo de una relación se indica el rol upstream (U) o downstream (D) y los patrones que aplica.
 
-<a id="figura-32"></a>
+<a id="figura-33"></a>
 
-**Figura 32**
+**Figura 33**
 
 *Context map final de OptiFlow*
 
@@ -1438,11 +1438,11 @@ A continuación se detalla cada relación del mapa final.
 
 ##### Search & Booking → Clinical & Commercial
 
-La relación entre Search & Booking y Clinical & Commercial se muestra en la Figura 33.
+La relación entre Search & Booking y Clinical & Commercial se muestra en la Figura 34.
 
-<a id="figura-33"></a>
+<a id="figura-34"></a>
 
-**Figura 33**
+**Figura 34**
 
 *Context map entre Search & Booking y Clinical & Commercial*
 
@@ -1457,11 +1457,11 @@ La relación entre Search & Booking y Clinical & Commercial se muestra en la Fig
 
 ##### Search & Booking → Notification & Loyalty
 
-La relación entre Search & Booking y Notification & Loyalty se muestra en la Figura 34.
+La relación entre Search & Booking y Notification & Loyalty se muestra en la Figura 35.
 
-<a id="figura-34"></a>
+<a id="figura-35"></a>
 
-**Figura 34**
+**Figura 35**
 
 *Context map entre Search & Booking y Notification & Loyalty*
 
@@ -1476,11 +1476,11 @@ La relación entre Search & Booking y Notification & Loyalty se muestra en la Fi
 
 ##### Clinical & Commercial → Production & Tracking
 
-La relación entre Clinical & Commercial y Production & Tracking se muestra en la Figura 35.
+La relación entre Clinical & Commercial y Production & Tracking se muestra en la Figura 36.
 
-<a id="figura-35"></a>
+<a id="figura-36"></a>
 
-**Figura 35**
+**Figura 36**
 
 *Context map entre Clinical & Commercial y Production & Tracking*
 
@@ -1495,11 +1495,11 @@ La relación entre Clinical & Commercial y Production & Tracking se muestra en l
 
 ##### Clinical & Commercial → Store Management & Inventory
 
-La relación entre Clinical & Commercial y Store Management & Inventory se muestra en la Figura 36.
+La relación entre Clinical & Commercial y Store Management & Inventory se muestra en la Figura 37.
 
-<a id="figura-36"></a>
+<a id="figura-37"></a>
 
-**Figura 36**
+**Figura 37**
 
 *Context map entre Clinical & Commercial y Store Management & Inventory*
 
@@ -1514,11 +1514,11 @@ La relación entre Clinical & Commercial y Store Management & Inventory se muest
 
 ##### Production & Tracking → Notification & Loyalty
 
-La relación entre Production & Tracking y Notification & Loyalty se muestra en la Figura 37.
+La relación entre Production & Tracking y Notification & Loyalty se muestra en la Figura 38.
 
-<a id="figura-37"></a>
+<a id="figura-38"></a>
 
-**Figura 37**
+**Figura 38**
 
 *Context map entre Production & Tracking y Notification & Loyalty*
 
@@ -1533,11 +1533,11 @@ La relación entre Production & Tracking y Notification & Loyalty se muestra en 
 
 ##### Pasarela de Pagos → Clinical & Commercial
 
-La relación entre la Pasarela de Pagos y Clinical & Commercial se muestra en la Figura 38.
+La relación entre la Pasarela de Pagos y Clinical & Commercial se muestra en la Figura 39.
 
-<a id="figura-38"></a>
+<a id="figura-39"></a>
 
-**Figura 38**
+**Figura 39**
 
 *Context map entre la Pasarela de Pagos y Clinical & Commercial*
 
@@ -1552,11 +1552,11 @@ La relación entre la Pasarela de Pagos y Clinical & Commercial se muestra en la
 
 ##### Firebase Cloud Messaging → Notification & Loyalty
 
-La relación entre Firebase Cloud Messaging y Notification & Loyalty se muestra en la Figura 39.
+La relación entre Firebase Cloud Messaging y Notification & Loyalty se muestra en la Figura 40.
 
-<a id="figura-39"></a>
+<a id="figura-40"></a>
 
-**Figura 39**
+**Figura 40**
 
 *Context map entre Firebase Cloud Messaging y Notification & Loyalty*
 
@@ -1575,12 +1575,12 @@ La relación entre Firebase Cloud Messaging y Notification & Loyalty se muestra 
 
 #### 2.5.3.1. Software Architecture Context Level Diagrams
 
-El diagrama de contexto, elaborado con Structurizr, ubica a OptiFlow frente a sus usuarios y a los tres sistemas externos con los que se integra: la **Pasarela de Pagos** (Mercado Pago Checkout Pro), en la que el paciente paga con tarjeta o Yape; **Firebase Cloud Messaging**, que entrega las notificaciones push al paciente; y **OpenStreetMap**, que entrega el mapa de las ópticas cercanas. El escáner y el probador virtual no dependen de un servicio externo: usan ML Kit dentro del propio dispositivo. El [Anexo E](Anexos.md#anexo-e-arquitectura-de-software) reúne las vistas complementarias (ver Figura 40).
+El diagrama de contexto, elaborado con Structurizr, ubica a OptiFlow frente a sus usuarios y a los tres sistemas externos con los que se integra: la **Pasarela de Pagos** (Mercado Pago Checkout Pro), en la que el paciente paga con tarjeta o Yape; **Firebase Cloud Messaging**, que entrega las notificaciones push al paciente; y **OpenStreetMap**, que entrega el mapa de las ópticas cercanas. El escáner y el probador virtual no dependen de un servicio externo: usan ML Kit dentro del propio dispositivo. El [Anexo E](Anexos.md#anexo-e-arquitectura-de-software) reúne las vistas complementarias (ver Figura 41).
 
 
-<a id="figura-40"></a>
+<a id="figura-41"></a>
 
-**Figura 40**
+**Figura 41**
 
 *Diagrama de contexto C4 de OptiFlow*
 
@@ -1590,7 +1590,7 @@ El diagrama de contexto, elaborado con Structurizr, ubica a OptiFlow frente a su
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
-El diagrama de contenedores, elaborado con Structurizr, muestra el backend como **un único contenedor de aplicación Spring Boot**, coherente con el código del repositorio: una aplicación, módulos por contexto y adaptadores de persistencia JPA. Los límites de DDD no equivalen a límites de despliegue. La aplicación móvil, su base de datos local, la Landing Page y la base de datos del backend se representan como contenedores distintos por sus responsabilidades y tecnologías, siguiendo el alcance del [diagrama de contenedores C4](https://c4model.com/diagrams/container) (Brown, s. f.) (ver Figura 41).
+El diagrama de contenedores, elaborado con Structurizr, muestra el backend como **un único contenedor de aplicación Spring Boot**, coherente con el código del repositorio: una aplicación, módulos por contexto y adaptadores de persistencia JPA. Los límites de DDD no equivalen a límites de despliegue. La aplicación móvil, su base de datos local, la Landing Page y la base de datos del backend se representan como contenedores distintos por sus responsabilidades y tecnologías, siguiendo el alcance del [diagrama de contenedores C4](https://c4model.com/diagrams/container) (Brown, s. f.) (ver Figura 42).
 
 - **Aplicación móvil (Kotlin, Jetpack Compose):** consume la API REST del backend, guarda en la base de datos local la última información consultada para mostrarla sin conexión, usa la cámara del dispositivo (CameraX) en el escáner de monturas y en el probador virtual, lee los códigos de barras y detecta el rostro con ML Kit en el propio dispositivo, muestra las ópticas cercanas en un mapa de OpenStreetMap (osmdroid) y recibe las notificaciones push de Firebase Cloud Messaging.
 - **Base de datos local (Room, SQLite):** almacena en el dispositivo una copia de solo lectura de la última información consultada (citas, pedidos, avisos, recetas, catálogo, ópticas y tablero de producción) y la reemplaza con la respuesta del backend en cada consulta con conexión; las operaciones que modifican datos requieren conexión.
@@ -1599,9 +1599,9 @@ El diagrama de contenedores, elaborado con Structurizr, muestra el backend como 
 - **Landing Page (HTML5, CSS3, JavaScript):** presenta la propuesta de valor e incluye el enlace de descarga de la aplicación desde Firebase App Distribution.
 
 
-<a id="figura-41"></a>
+<a id="figura-42"></a>
 
-**Figura 41**
+**Figura 42**
 
 *Diagrama de contenedores C4 con un único backend*
 
@@ -1618,12 +1618,12 @@ El Deployment Diagram, elaborado con Structurizr, muestra dónde se ejecuta cada
 - **Dispositivo Android de prueba:** dentro del entorno de ejecución de la aplicación Kotlin se encuentran la aplicación Android, la base de datos local (SQLite/Room, caché de solo lectura) la cámara del dispositivo (CameraX) y ML Kit, que lee los códigos de barras y detecta el rostro para el probador virtual. La aplicación obtiene de OpenStreetMap el mapa de ópticas.
 - **Render:** ejecuta el backend en un contenedor Docker (Java 21), que accede a la base de datos **Render PostgreSQL** mediante JPA. El backend crea las preferencias de pago en la **Pasarela de Pagos** (Mercado Pago), que le notifica el resultado de cada pago en un webhook público, y envía las notificaciones push mediante **Firebase Cloud Messaging**, que las entrega al dispositivo Android.
 
-La configuración de cada entorno se detalla en la sección 4.1.4 (ver Figura 42).
+La configuración de cada entorno se detalla en la sección 4.1.4 (ver Figura 43).
 
 
-<a id="figura-42"></a>
+<a id="figura-43"></a>
 
-**Figura 42**
+**Figura 43**
 
 *Deployment Diagram de OptiFlow*
 
@@ -1644,7 +1644,7 @@ El modelo de datos se basa en las migraciones `V1__search_booking_schema.sql`, `
 
 Las relaciones físicas del modelo corresponden a las claves foráneas declaradas en las migraciones. Los identificadores que no tienen una restricción `FOREIGN KEY` se documentan como referencias lógicas. Los objetos de valor y las claves compuestas de JPA no implican que la información se almacene como documentos MongoDB.
 
-Los diagramas de base de datos de las Figuras 45, 48, 51 y 57 se elaboraron directamente a partir de las migraciones V1–V9: muestran cada tabla con sus columnas, tipos, nulabilidad, claves primarias, claves foráneas y restricciones `UNIQUE`; los `CHECK` y los índices se describen en el texto de cada contexto. Los identificadores sin `FOREIGN KEY` no se dibujan como relaciones. La Figura 54 corresponde a Store Management & Inventory (migración V6).
+Los diagramas de base de datos de las Figuras 46, 49, 52 y 58 se elaboraron directamente a partir de las migraciones V1–V9: muestran cada tabla con sus columnas, tipos, nulabilidad, claves primarias, claves foráneas y restricciones `UNIQUE`; los `CHECK` y los índices se describen en el texto de cada contexto. Los identificadores sin `FOREIGN KEY` no se dibujan como relaciones. La Figura 55 corresponde a Store Management & Inventory (migración V6).
 
 <a id="2.6.1. Bounded Context: Search & Booking Context"></a>
 <div style="break-before: page; page-break-before: always;"></div>
@@ -2261,11 +2261,11 @@ El siguiente Component Diagram (C4 Model - Component Level) descompone el módul
 * **Infrastructure Layer:** Proporciona las implementaciones técnicas concretas, incluyendo los repositorios sobre PostgreSQL/JPA (`AppointmentRepositoryImpl`, `PatientRepositoryImpl`, etc.), las entidades de persistencia (`AppointmentEntity`, etc.), los Mappers, el `EventPublisherAdapter` para publicar eventos internos mediante `ApplicationEventPublisher` de Spring, y los adaptadores de integración externa (`AuthenticationAdapter`, `NotificationIntegrationAdapter`).
 
 
-El diagrama de componentes del Search & Booking Context en Spring Boot se observa en la Figura 43.
+El diagrama de componentes del Search & Booking Context en Spring Boot se observa en la Figura 44.
 
-<a id="figura-43"></a>
+<a id="figura-44"></a>
 
-**Figura 43**
+**Figura 44**
 
 *Diagrama de componentes del Search & Booking Context en Spring Boot*
 
@@ -2286,12 +2286,12 @@ El siguiente UML Class Diagram representa la estructura del **Domain Layer** cor
 
 El modelo tiene como elemento principal al Aggregate Root `Appointment`, encargado de representar el proceso de reserva de una cita. Este se relaciona con las Entities `Patient`, `OpticalStore` y `TimeSlot`, las cuales representan respectivamente al paciente que realiza la reserva, la óptica seleccionada y el horario disponible para la atención.
 
-El diagrama también incorpora los **Domain Services** relacionados con la disponibilidad de horarios, búsqueda de ópticas y valoración de establecimientos. Asimismo, se incluyen las **Repository Interfaces**, que abstraen las operaciones de persistencia de los principales elementos del dominio, y las **Factories**, responsables de centralizar la creación de objetos del dominio cuando corresponde (ver Figura 44).
+El diagrama también incorpora los **Domain Services** relacionados con la disponibilidad de horarios, búsqueda de ópticas y valoración de establecimientos. Asimismo, se incluyen las **Repository Interfaces**, que abstraen las operaciones de persistencia de los principales elementos del dominio, y las **Factories**, responsables de centralizar la creación de objetos del dominio cuando corresponde (ver Figura 45).
 
 
-<a id="figura-44"></a>
+<a id="figura-45"></a>
 
-**Figura 44**
+**Figura 45**
 
 *Diagrama de clases del Domain Layer del Search & Booking Context*
 
@@ -2312,11 +2312,11 @@ El diagrama también incorpora los **Domain Services** relacionados con la dispo
 
 `favorite_stores` utiliza la PK compuesta (`patient_id`, `optical_store_id`), ambas columnas también FKs, y registra `saved_at`. `store_ratings` utiliza la misma combinación como PK y FKs, y contiene `score NUMERIC(3,2)`, `comment VARCHAR(280)` y `created_at`; su `CHECK` limita `score` al intervalo de 1 a 5.
 
-Las fechas y horas de V1 se representan como `TIMESTAMP WITH TIME ZONE`. Los estados y sus valores admitidos, la obligatoriedad, los índices y las restricciones se consultan íntegramente en la migración V1. **La Figura 45 representa las siete tablas de V1, V5 y V8 con todos sus campos, tipos, nulabilidad, PK, FK y `UNIQUE`, tal como están declarados en las migraciones.**
+Las fechas y horas de V1 se representan como `TIMESTAMP WITH TIME ZONE`. Los estados y sus valores admitidos, la obligatoriedad, los índices y las restricciones se consultan íntegramente en la migración V1. **La Figura 46 representa las siete tablas de V1, V5 y V8 con todos sus campos, tipos, nulabilidad, PK, FK y `UNIQUE`, tal como están declarados en las migraciones.**
 
-<a id="figura-45"></a>
+<a id="figura-46"></a>
 
-**Figura 45**
+**Figura 46**
 
 *Diagrama de base de datos del Search & Booking Context*
 
@@ -2456,11 +2456,11 @@ El siguiente Component Diagram (C4 Model - Component Level) descompone el módul
 * **Infrastructure Layer:** Resuelve la persistencia de datos mediante `ClinicalRecordRepositoryImpl`, `QuotationRepositoryImpl` y `SaleRepositoryImpl` sobre PostgreSQL utilizando JPA/Hibernate, publica eventos internos de Spring mediante `DomainEventPublisher`, y provee el `PaymentGatewayAdapter` (Anti-Corruption Layer) para crear las preferencias de pago en la Pasarela de Pagos (Mercado Pago) y procesar sus notificaciones.
 
 
-El diagrama de componentes del Clinical & Commercial Context en Spring Boot se muestra en la Figura 46.
+El diagrama de componentes del Clinical & Commercial Context en Spring Boot se muestra en la Figura 47.
 
-<a id="figura-46"></a>
+<a id="figura-47"></a>
 
-**Figura 46**
+**Figura 47**
 
 *Diagrama de componentes del Clinical & Commercial Context en Spring Boot*
 
@@ -2478,12 +2478,12 @@ La estructura modular permite que el registro clínico, la prescripción optomé
 <a id="2.6.2.6.1. Bounded Context Domain Layer Class Diagrams"></a>
 ##### 2.6.2.6.1. Bounded Context Domain Layer Class Diagrams
 
-El siguiente Class Diagram detalla las clases del Domain Layer descritas en 2.6.2.1, incluyendo atributos, métodos, visibilidad y multiplicidad de las relaciones (ver Figura 47).
+El siguiente Class Diagram detalla las clases del Domain Layer descritas en 2.6.2.1, incluyendo atributos, métodos, visibilidad y multiplicidad de las relaciones (ver Figura 48).
 
 
-<a id="figura-47"></a>
+<a id="figura-48"></a>
 
-**Figura 47**
+**Figura 48**
 
 *Diagrama de clases del Domain Layer del Clinical & Commercial Context*
 
@@ -2504,11 +2504,11 @@ El siguiente Class Diagram detalla las clases del Domain Layer descritas en 2.6.
 
 Una cotización puede generar **cero o una venta**, y cada venta pertenece a exactamente una cotización: `sales.quotation_id` es `NOT NULL UNIQUE` y FK hacia `quotations.id`. `RegisterSaleHandler` exige una cotización aprobada y rechaza una venta duplicada con HTTP 409. Los datos de pago se almacenan en columnas de `sales`; no existe una tabla adicional de pagos. Los estados `PENDING_PAYMENT`, `PAID` y `CLOSED` existen desde V2. La migración V9 ajusta las columnas de pago a Checkout Pro: `payment_method` admite `CARD`, `YAPE` y `CASH` (quita `PLIN`; las ventas que se pagaron con Plin pasan a `YAPE`); agrega `payment_preference_id`, `payment_status` (`APPROVED` o `REJECTED`) y `payment_status_detail` (motivo del rechazo que da la pasarela, que la aplicación muestra al paciente); y `transaction_reference`, única cuando no es nula, guarda el id del pago en la pasarela para ignorar notificaciones repetidas. `sales.patient_id` es una referencia lógica sin FK declarada.
 
-Una venta puede tener cero o un comprobante: `electronic_receipts.sale_id` es `NOT NULL UNIQUE` y FK hacia `sales.id`. El número de comprobante también es único. **La Figura 48 representa las siete tablas de V2 y V9 con todas sus columnas, tipos, nulabilidad, PK, FK y `UNIQUE`. Las referencias lógicas sin FK (`patient_id` y `appointment_id` en `clinical_records`, `patient_id` en `sales`) no se dibujan como relaciones.**
+Una venta puede tener cero o un comprobante: `electronic_receipts.sale_id` es `NOT NULL UNIQUE` y FK hacia `sales.id`. El número de comprobante también es único. **La Figura 49 representa las siete tablas de V2 y V9 con todas sus columnas, tipos, nulabilidad, PK, FK y `UNIQUE`. Las referencias lógicas sin FK (`patient_id` y `appointment_id` en `clinical_records`, `patient_id` en `sales`) no se dibujan como relaciones.**
 
-<a id="figura-48"></a>
+<a id="figura-49"></a>
 
-**Figura 48**
+**Figura 49**
 
 *Diagrama de base de datos del Clinical & Commercial Context*
 
@@ -2884,11 +2884,11 @@ El siguiente Component Diagram (C4 Model - Component Level) descompone el módul
 * **Infrastructure Layer:** Implementa la persistencia relacional de Production & Tracking con JPA/PostgreSQL. `WorkOrderRepositoryImpl` coordina la orden, sus lentes y su historial; `TechnicianRepositoryImpl` y `LaboratoryRepositoryImpl` acceden a los catálogos. Los mappers reconstruyen el agregado desde las filas SQL. Los eventos se comunican mediante el publicador de Spring y manejadores internos; no se requiere un broker externo para esta implementación.
 
 
-El diagrama de componentes del Production & Tracking Context en Spring Boot se presenta en la Figura 49.
+El diagrama de componentes del Production & Tracking Context en Spring Boot se presenta en la Figura 50.
 
-<a id="figura-49"></a>
+<a id="figura-50"></a>
 
-**Figura 49**
+**Figura 50**
 
 *Diagrama de componentes del Production & Tracking Context en Spring Boot*
 
@@ -2912,12 +2912,12 @@ El modelo se organiza alrededor de `WorkOrder`, que representa el Aggregate Root
 
 El estado actual de la orden es representado mediante `WorkOrderStatus`, el cual permite identificar las diferentes etapas del flujo de producción: pendiente, en taller, control de calidad, listo para entrega y entregado. Asimismo, `DeliveryDate` representa la fecha estimada de entrega del pedido, mientras que `DeliveryDelay` permite representar situaciones relacionadas con retrasos durante el proceso de fabricación.
 
-El Domain Layer también incluye `WorkOrderRepository`, que abstrae la persistencia del agregado, y los Domain Events generados durante las distintas operaciones realizadas sobre la orden de trabajo (ver Figura 50).
+El Domain Layer también incluye `WorkOrderRepository`, que abstrae la persistencia del agregado, y los Domain Events generados durante las distintas operaciones realizadas sobre la orden de trabajo (ver Figura 51).
 
 
-<a id="figura-50"></a>
+<a id="figura-51"></a>
 
-**Figura 50**
+**Figura 51**
 
 *Diagrama de clases del Domain Layer del Production & Tracking Context*
 
@@ -2938,11 +2938,11 @@ El Domain Layer también incluye `WorkOrderRepository`, que abstrae la persisten
 
 Las fechas estimadas usan `DATE`, mientras que los momentos de creación, cambio, demora y entrega usan `TIMESTAMP WITH TIME ZONE`. La demora se almacena en las columnas `delay_reason`, `delay_reported_at` y `delay_new_estimated_date`; no es un documento ni una tabla separada. `WorkOrderRepositoryImpl` reconstruye el agregado a partir de las filas de orden, lentes e historial.
 
-**La Figura 51 representa las cinco tablas relacionales de V3. Los identificadores `sale_id`, `patient_id`, `optical_store_id`, `technician_id` y `laboratory_id` de `work_orders` se marcan como `REF` (referencias lógicas sin FK); `technicians` y `laboratories` aparecen sin relación física con la orden.**
+**La Figura 52 representa las cinco tablas relacionales de V3. Los identificadores `sale_id`, `patient_id`, `optical_store_id`, `technician_id` y `laboratory_id` de `work_orders` se marcan como `REF` (referencias lógicas sin FK); `technicians` y `laboratories` aparecen sin relación física con la orden.**
 
-<a id="figura-51"></a>
+<a id="figura-52"></a>
 
-**Figura 51**
+**Figura 52**
 
 *Diagrama de base de datos del Production & Tracking Context*
 
@@ -3302,11 +3302,11 @@ El siguiente Component Diagram (C4 Model - Component Level) descompone el módul
 * **Infrastructure Layer:** Implementa los repositorios de inventario, monturas, proveedores y movimientos de stock con JPA sobre la base PostgreSQL compartida, a partir de la migración V6.
 
 
-El diagrama de componentes del Store Management & Inventory Context en Spring Boot se presenta en la Figura 52.
+El diagrama de componentes del Store Management & Inventory Context en Spring Boot se presenta en la Figura 53.
 
-<a id="figura-52"></a>
+<a id="figura-53"></a>
 
-**Figura 52**
+**Figura 53**
 
 *Diagrama de componentes del Store Management & Inventory Context en Spring Boot*
 
@@ -3332,12 +3332,12 @@ El modelo se organiza principalmente alrededor de `FrameModel` e `Inventory`. `F
 
 El proceso de abastecimiento se representa mediante `Replenishment`, el cual relaciona el inventario, el producto y el `Supplier` responsable del suministro. Cada reposición y cada salida por venta se registran como un `StockMovement`, que conserva el tipo, el motivo, la cantidad, la fecha y el usuario, y forma el historial de movimientos. Asimismo, `LowStockAlert` representa la información generada cuando la cantidad disponible de un producto alcanza o se encuentra por debajo del nivel mínimo establecido.
 
-El Domain Layer también incluye las interfaces `FrameModelRepository`, `InventoryRepository`, `SupplierRepository` y `StockMovementRepository`, responsables de abstraer la persistencia de los principales elementos del dominio. Finalmente, los Domain Events representan los acontecimientos relevantes producidos durante la gestión del catálogo, inventario, stock y proveedores (ver Figura 53).
+El Domain Layer también incluye las interfaces `FrameModelRepository`, `InventoryRepository`, `SupplierRepository` y `StockMovementRepository`, responsables de abstraer la persistencia de los principales elementos del dominio. Finalmente, los Domain Events representan los acontecimientos relevantes producidos durante la gestión del catálogo, inventario, stock y proveedores (ver Figura 54).
 
 
-<a id="figura-53"></a>
+<a id="figura-54"></a>
 
-**Figura 53**
+**Figura 54**
 
 *Diagrama de clases del Domain Layer del Store Management & Inventory Context*
 
@@ -3353,11 +3353,11 @@ El Domain Layer también incluye las interfaces `FrameModelRepository`, `Invento
 Las tablas son `frame_models`, `inventories`, `inventory_stocks`, `suppliers` y `stock_movements`, que organizan el catálogo, las existencias y su historial. `frame_models` contiene `id`, `sku` (único; corresponde al código de barras que lee el escáner), `name`, `material`, `shape`, `color`, `price_amount NUMERIC(10,2)`, `price_currency` y `try_on_model_url` (referencia opcional al modelo del probador virtual). `inventories` contiene `id` y `optical_store_id` (FK hacia `optical_stores.id`, único), de modo que cada óptica tiene un inventario. `suppliers` contiene `id`, `name` y `contact`. `inventory_stocks` usa una clave compuesta por `inventory_id` y `frame_model_id` (FK hacia sus tablas) y guarda `quantity` y `minimum_stock`, ambos mayores o iguales a cero. `stock_movements` contiene `id`, `inventory_id` y `frame_model_id` (FK) y registra cada entrada o salida con `type` (`IN` u `OUT`), `reason` (`REPLENISHMENT`, `SALE` o `ADJUSTMENT`), cantidad, `sale_id` o `supplier_id` según el motivo, el usuario que lo registró (`performed_by`, vacío en las salidas por venta, que provienen del evento `SaleWasClosed`) y `created_at`.
 
 
-**La Figura 54 representa las cinco tablas de la migración V6 con sus columnas, tipos, PK y FK.**
+**La Figura 55 representa las cinco tablas de la migración V6 con sus columnas, tipos, PK y FK.**
 
-<a id="figura-54"></a>
+<a id="figura-55"></a>
 
-**Figura 54**
+**Figura 55**
 
 *Diagrama de base de datos del Store Management & Inventory Context*
 
@@ -3684,11 +3684,11 @@ El siguiente Component Diagram representa el módulo **Notification & Loyalty** 
 * **Infrastructure Layer:** Implementa los repositorios sobre JPA/PostgreSQL mediante `NotificationEntity`, `LoyaltyAccountEntity`, `DeviceTokenEntity` y sus mappers, consulta los cumpleaños mediante `PatientDirectoryAdapter` y envía las notificaciones push mediante `FirebaseMessagingAdapter`, protegido por la `MessagingAntiCorruptionLayer`.
 
 
-El diagrama de componentes del Notification & Loyalty Context en Spring Boot se muestra en la Figura 55.
+El diagrama de componentes del Notification & Loyalty Context en Spring Boot se muestra en la Figura 56.
 
-<a id="figura-55"></a>
+<a id="figura-56"></a>
 
-**Figura 55**
+**Figura 56**
 
 *Diagrama de componentes del Notification & Loyalty Context en Spring Boot*
 
@@ -3712,12 +3712,12 @@ El modelo se organiza alrededor de dos agregados. `Notification` representa cada
 
 `LoyaltyAccount` representa la cuenta de fidelización del paciente y conserva su saldo (`LoyaltyPoints`) y el año del último beneficio de cumpleaños; `grantBirthdayDiscount` rechaza un segundo beneficio en el mismo año. `DeviceToken` registra los dispositivos del paciente que reciben las notificaciones push.
 
-El Domain Layer incluye también las interfaces `NotificationRepository`, `LoyaltyAccountRepository` y `DeviceTokenRepository`, que abstraen la persistencia de avisos, cuentas y tokens. Finalmente, los Domain Events representan los acontecimientos relevantes producidos durante las operaciones de notificación y fidelización (ver Figura 56).
+El Domain Layer incluye también las interfaces `NotificationRepository`, `LoyaltyAccountRepository` y `DeviceTokenRepository`, que abstraen la persistencia de avisos, cuentas y tokens. Finalmente, los Domain Events representan los acontecimientos relevantes producidos durante las operaciones de notificación y fidelización (ver Figura 57).
 
 
-<a id="figura-56"></a>
+<a id="figura-57"></a>
 
-**Figura 56**
+**Figura 57**
 
 *Diagrama de clases del Domain Layer del Notification & Loyalty Context*
 
@@ -3738,11 +3738,11 @@ El Domain Layer incluye también las interfaces `NotificationRepository`, `Loyal
 
 Los tipos permitidos son `APPOINTMENT_REMINDER`, `ANNUAL_CHECKUP_REMINDER`, `LENS_ORDER_PROGRESS`, `BIRTHDAY_DISCOUNT`, `DELIVERY_DELAY` y `SATISFACTION_SURVEY` (V7 amplía el `CHECK` de V4); los estados admitidos son `UNREAD` y `READ`. V7 reemplaza el índice único parcial de V4 por uno sobre (`patient_id`, `appointment_id`, `type`) cuando `appointment_id IS NOT NULL`, para que una cita tenga un solo recordatorio de cada tipo, y crea un índice sobre (`push_status`, `scheduled_at`) para la búsqueda de avisos pendientes. Esta regla se documenta junto al diagrama, aunque el importador gráfico no represente índices parciales.
 
-`NotificationEntity`, `LoyaltyAccountEntity` y `DeviceTokenEntity` son las entidades JPA de estas tablas; sus repositorios y mappers convierten filas relacionales en objetos del dominio. **La Figura 57 muestra las tres tablas y sus FKs hacia `patients`, tabla de V1 que se incluye como referencia. `appointment_id` y `work_order_id` de `notifications` son referencias lógicas sin FK y no se dibujan como relaciones.**
+`NotificationEntity`, `LoyaltyAccountEntity` y `DeviceTokenEntity` son las entidades JPA de estas tablas; sus repositorios y mappers convierten filas relacionales en objetos del dominio. **La Figura 58 muestra las tres tablas y sus FKs hacia `patients`, tabla de V1 que se incluye como referencia. `appointment_id` y `work_order_id` de `notifications` son referencias lógicas sin FK y no se dibujan como relaciones.**
 
-<a id="figura-57"></a>
+<a id="figura-58"></a>
 
-**Figura 57**
+**Figura 58**
 
 *Diagrama de base de datos del Notification & Loyalty Context*
 

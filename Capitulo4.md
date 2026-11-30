@@ -21,11 +21,11 @@ Esta sección describe las herramientas del entorno de trabajo y su función en 
 ##### Figma
 
 
-El logo de Figma se presenta en la Figura 117.
+El logo de Figma se presenta en la Figura 122.
 
-<a id="figura-117"></a>
+<a id="figura-122"></a>
 
-**Figura 117**
+**Figura 122**
 
 *Logo de Figma*
 
@@ -39,11 +39,11 @@ Ruta de referencia: https://www.figma.com
 ##### Android Studio
 
 
-El logo de Android Studio se observa en la Figura 118.
+El logo de Android Studio se observa en la Figura 123.
 
-<a id="figura-118"></a>
+<a id="figura-123"></a>
 
-**Figura 118**
+**Figura 123**
 
 *Logo de Android Studio*
 
@@ -57,11 +57,11 @@ Ruta de descarga: https://developer.android.com/studio
 ##### Docker
 
 
-El logo de Docker se muestra en la Figura 119.
+El logo de Docker se muestra en la Figura 124.
 
-<a id="figura-119"></a>
+<a id="figura-124"></a>
 
-**Figura 119**
+**Figura 124**
 
 *Logo de Docker*
 
@@ -75,11 +75,11 @@ Ruta de descarga: https://www.docker.com/products/docker-desktop
 ##### Structurizr
 
 
-El logo de Structurizr se presenta en la Figura 120.
+El logo de Structurizr se presenta en la Figura 125.
 
-<a id="figura-120"></a>
+<a id="figura-125"></a>
 
-**Figura 120**
+**Figura 125**
 
 *Logo de Structurizr*
 
@@ -93,11 +93,11 @@ Ruta de referencia: https://structurizr.com
 ##### Miro
 
 
-El logo de Miro se observa en la Figura 121.
+El logo de Miro se observa en la Figura 126.
 
-<a id="figura-121"></a>
+<a id="figura-126"></a>
 
-**Figura 121**
+**Figura 126**
 
 *Logo de Miro*
 
@@ -110,17 +110,17 @@ Ruta de referencia: https://miro.com
 
 ##### Flutter y Dart
 
-El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`. La rama de idiomas agrega la generación de recursos ARB y el selector de configuración regional.
+El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`. La internacionalización se incorporó mediante el [PR #18](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/pull/18), con catálogos ARB, generación de localizaciones y selector persistente de inglés y español latinoamericano.
 
-La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
+La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) (Flutter, s. f.-a) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) (Flutter, s. f.-b) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
 ##### Desarrollo y pruebas de servicios
 
-El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/).
+El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/) (Apache Software Foundation, s. f.).
 
-PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) y [Flyway](https://documentation.red-gate.com/fd).
+PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) (PostgreSQL Global Development Group, s. f.) y [Flyway](https://documentation.red-gate.com/fd) (Redgate, s. f.).
 
-Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/).
+Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin (Cucumber, s. f.) con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/) (JUnit Team, s. f.), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html) (Spring, s. f.), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/) (springdoc, s. f.).
 
 ##### Colaboración y publicación
 
@@ -133,11 +133,11 @@ El equipo utiliza **Git** para el control de versiones y **GitHub** para alojar 
 ##### Repositorios del proyecto
 
 
-Los repositorios del proyecto se detallan en la Tabla 107.
+Los repositorios del proyecto se detallan en la Tabla 109.
 
-<a id="tabla-107"></a>
+<a id="tabla-109"></a>
 
-**Tabla 107**
+**Tabla 109**
 
 *Repositorios del proyecto*
 
@@ -154,14 +154,14 @@ El informe utiliza ramas por alcance y Pull Requests hacia `develop`. La revisi�
 
 ##### Flujo de trabajo con GitFlow
 
-Se establece **GitFlow** como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 108 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
+Se establece **GitFlow** (Driessen, 2010) como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 110 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
 
 
-Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 108.
+Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 110.
 
-<a id="tabla-108"></a>
+<a id="tabla-110"></a>
 
-**Tabla 108**
+**Tabla 110**
 
 *Ramas del flujo de trabajo GitFlow*
 
@@ -176,9 +176,9 @@ Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 108.
 
 La política de trabajo establece Pull Requests hacia `develop` para integrar funcionalidades, con revisión de otro integrante antes de incorporarlas. Flutter y la Landing Page mantienen sus historiales publicados en `main`.
 
-Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
+Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) (Conventional Commits, s. f.): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
 
-Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
+Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) (Preston-Werner, s. f.), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
 
 #### 4.1.3. Source Code Style Guide & Conventions
 
@@ -187,19 +187,19 @@ Las guías de estilo buscan mantener el código legible y consistente entre los 
 ##### Guías de estilo por lenguaje
 
 
-Las guías de estilo por lenguaje se resumen en la Tabla 109.
+Las guías de estilo por lenguaje se resumen en la Tabla 111.
 
-<a id="tabla-109"></a>
+<a id="tabla-111"></a>
 
-**Tabla 109**
+**Tabla 111**
 
 *Guías de estilo por lenguaje*
 
 
 | Lenguaje | Producto | Guía adoptada |
 |---|---|---|
-| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) |
-| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) |
+| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) (Dart, s. f.) |
+| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) (JetBrains, s. f.) |
 | Java | Web Services | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) |
 | HTML, CSS y JavaScript | Landing Page | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) |
 | Gherkin | Archivos `.feature` de pruebas de aceptación | [Gherkin Conventions for Readable Specifications](https://specflow.org/gherkin/gherkin-conventions-for-readablespecifications/) |
@@ -207,11 +207,11 @@ Las guías de estilo por lenguaje se resumen en la Tabla 109.
 ##### Convenciones de nomenclatura
 
 
-Las convenciones de nomenclatura se detallan en la Tabla 110.
+Las convenciones de nomenclatura se detallan en la Tabla 112.
 
-<a id="tabla-110"></a>
+<a id="tabla-112"></a>
 
-**Tabla 110**
+**Tabla 112**
 
 *Convenciones de nomenclatura*
 
@@ -282,16 +282,16 @@ El cliente Flutter usa por defecto `https://logix-optiflow-back-end.onrender.com
 flutter build apk --release --dart-define=API_BASE_URL=https://logix-optiflow-back-end.onrender.com/api/v1/
 ```
 
-Antes de generar el APK se ejecutan la generación de idiomas (`flutter gen-l10n`), `flutter analyze` y `flutter test`, y se verifica el recorrido en un dispositivo físico. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
+Antes de generar el APK se ejecutan `flutter gen-l10n`, `flutter analyze` y `flutter test`. El recorrido de acceso, búsqueda y reserva se comprueba en un dispositivo antes de distribuir la versión. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
 
 ##### Deployment Diagram
 
-El Deployment Diagram muestra los nodos de publicación y ejecución de OptiFlow: GitHub Pages para la Landing Page, Render para el backend y su base de datos PostgreSQL, Firebase App Distribution para distribuir la aplicación a los dispositivos Android, y los servicios externos con los que se integran el backend (Pasarela de Pagos y Firebase Cloud Messaging) y la aplicación móvil (OpenStreetMap). Es el mismo diagrama de la sección 2.5.3.3. La evidencia de los entornos utilizados se presenta en la sección 4.2.1.8 (ver Figura 122).
+El Deployment Diagram muestra los nodos de publicación y ejecución de OptiFlow: GitHub Pages para la Landing Page, Render para el backend y su base de datos PostgreSQL, Firebase App Distribution para distribuir la aplicación a los dispositivos Android, y los servicios externos con los que se integran el backend (Pasarela de Pagos y Firebase Cloud Messaging) y la aplicación móvil (OpenStreetMap). Es el mismo diagrama de la sección 2.5.3.3. La evidencia de los entornos utilizados se presenta en la sección 4.2.1.8 (ver Figura 127).
 
 
-<a id="figura-122"></a>
+<a id="figura-127"></a>
 
-**Figura 122**
+**Figura 127**
 
 *Deployment Diagram de OptiFlow*
 
@@ -312,12 +312,12 @@ El alcance funcional comprometido en el Sprint 1 se concentra en las User Storie
 #### 4.2.1.1. Sprint Planning 1
 El Sprint Planning 1 tuvo como finalidad establecer el objetivo de la primera iteración, seleccionar las User Stories que contribuyen directamente a dicho objetivo, determinar la capacidad inicial del equipo y distribuir las principales responsabilidades de implementación.
 
-La reunión se realizó de manera virtual mediante Discord y fue preparada por Celis Berrospi, Eslander. Debido a que Sprint 1 representa la primera iteración de implementación de la solución, no existe un Sprint anterior sobre el cual realizar un Sprint Review o Sprint Retrospective formal (ver Tabla 111).
+La reunión se realizó de manera virtual mediante Discord y fue preparada por Celis Berrospi, Eslander. Debido a que Sprint 1 representa la primera iteración de implementación de la solución, no existe un Sprint anterior sobre el cual realizar un Sprint Review o Sprint Retrospective formal (ver Tabla 113).
 
 
-<a id="tabla-111"></a>
+<a id="tabla-113"></a>
 
-**Tabla 111**
+**Tabla 113**
 
 *Sprint Planning 1*
 
@@ -345,12 +345,12 @@ El alcance estimado en Story Points corresponde a US05 y US06. Las actividades d
 #### 4.2.1.2. Aspect Leaders and Collaborators
 Para organizar las responsabilidades del Sprint se establece una Leadership-and-Collaboration Matrix (LACX). La matriz identifica al integrante responsable de liderar cada aspecto y a los integrantes que participan como colaboradores.
 
-Los principales aspectos considerados durante Sprint 1 son la implementación del Landing Page, la experiencia móvil de búsqueda de ópticas, el flujo móvil de reserva de citas, los servicios asociados a Search & Booking y la integración y coordinación general del Sprint (ver Tabla 112).
+Los principales aspectos considerados durante Sprint 1 son la implementación del Landing Page, la experiencia móvil de búsqueda de ópticas, el flujo móvil de reserva de citas, los servicios asociados a Search & Booking y la integración y coordinación general del Sprint (ver Tabla 114).
 
 
-<a id="tabla-112"></a>
+<a id="tabla-114"></a>
 
-**Tabla 112**
+**Tabla 114**
 
 *Aspect leaders y colaboradores del Sprint 1*
 
@@ -372,23 +372,23 @@ Cada aspecto cuenta con un líder y colaboradores. La matriz expresa la distribu
 
 El Sprint Backlog reúne las tareas de búsqueda de ópticas y reserva de citas correspondientes a US05 y US06, junto con las actividades adicionales de la Landing Page. La tabla conserva las estimaciones y responsabilidades del registro de planificación. Las 13 tareas se encuentran en estado Done, ya que la Landing Page está publicada y la búsqueda de ópticas y la reserva de citas funcionan en la aplicación móvil y en los Web Services, como se evidencia en las secciones 4.2.1.6 a 4.2.1.8.
 
-**Board del Sprint:** [Tablero del Sprint 1 en GitHub](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/blob/develop/assets/cap4/sprint1/sprint-board.md) · [Vista del tablero local](assets/cap4/sprint1/sprint-board.html). El tablero adjunto se elaboró para esta revisión a partir de las tareas del informe y sus evidencias (ver Figura 123).
+**Board del Sprint:** [Tablero del Sprint 1 en GitHub](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/blob/develop/assets/cap4/sprint1/sprint-board.md) · [Vista del tablero local](assets/cap4/sprint1/sprint-board.html). El tablero adjunto se elaboró para esta revisión a partir de las tareas del informe y sus evidencias (ver Figura 128).
 
 
-<a id="figura-123"></a>
+<a id="figura-128"></a>
 
-**Figura 123**
+**Figura 128**
 
 *Tablero de revisión del Sprint 1*
 
 ![Tablero de revisión del Sprint 1](assets/cap4/sprint1/sprint-board.png)
 
 
-El Sprint Backlog 1 se presenta en la Tabla 113.
+El Sprint Backlog 1 se presenta en la Tabla 115.
 
-<a id="tabla-113"></a>
+<a id="tabla-115"></a>
 
-**Tabla 113**
+**Tabla 115**
 
 *Sprint Backlog 1*
 
@@ -420,12 +420,12 @@ El Sprint Backlog 1 se presenta en la Tabla 113.
 
 Durante el Sprint 1 se registraron avances en los tres productos principales de OptiFlow. La Landing Page incorpora secciones informativas, ajustes visuales, navegación y validaciones del formulario. El backend incluye operaciones de búsqueda de ópticas, disponibilidad y reserva de citas, además de validaciones de entrada y manejo de errores. La aplicación móvil incorpora el cliente de comunicación con el backend, el registro e inicio de sesión del paciente, la consulta de establecimientos y la selección de horarios para realizar reservas.
 
-La siguiente tabla presenta commits representativos del alcance documentado, obtenidos de los historiales de las clonaciones locales revisadas el 2026-10-07 (ver Tabla 114).
+La siguiente tabla presenta commits representativos del alcance documentado, obtenidos de los historiales de las clonaciones locales revisadas el 2026-10-07 (ver Tabla 116).
 
 
-<a id="tabla-114"></a>
+<a id="tabla-116"></a>
 
-**Tabla 114**
+**Tabla 116**
 
 *Commits de desarrollo del Sprint 1*
 
@@ -463,11 +463,11 @@ La siguiente tabla presenta commits representativos del alcance documentado, obt
 
 #### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
-La verificación de Web Services comprende pruebas unitarias, de integración y de aceptación automatizadas bajo BDD, relacionadas con US05, US06 y el soporte al registro del paciente. La Tabla 115 presenta los commits de testing con la estructura del enunciado: repositorio, rama, identificador, mensaje, cuerpo explicativo y fecha.
+La verificación de Web Services comprende pruebas unitarias, de integración y de aceptación automatizadas bajo BDD, relacionadas con US05, US06 y el soporte al registro del paciente. La Tabla 117 presenta los commits de testing con la estructura del enunciado: repositorio, rama, identificador, mensaje, cuerpo explicativo y fecha.
 
-<a id="tabla-115"></a>
+<a id="tabla-117"></a>
 
-**Tabla 115**
+**Tabla 117**
 
 *Commits de la suite de pruebas*
 
@@ -484,12 +484,12 @@ La columna Commit Message Body explica en español el alcance del cambio. Branch
 
 ##### Relación complementaria de pruebas diseñadas
 
-JUnit valida las reglas del dominio; Spring Boot Test y MockMvc comprueban las operaciones de la API; Cucumber ejecuta los escenarios Gherkin mediante Steps en Java. La Tabla 116 detalla las suites, sus clases y los comportamientos relacionados.
+JUnit valida las reglas del dominio; Spring Boot Test y MockMvc comprueban las operaciones de la API; Cucumber ejecuta los escenarios Gherkin mediante Steps en Java. La Tabla 118 detalla las suites, sus clases y los comportamientos relacionados.
 
 
-<a id="tabla-116"></a>
+<a id="tabla-118"></a>
 
-**Tabla 116**
+**Tabla 118**
 
 *Escenarios de prueba del Sprint 1*
 
@@ -504,12 +504,12 @@ JUnit valida las reglas del dominio; Spring Boot Test y MockMvc comprueban las o
 
 ##### Resultados complementarios de ejecución
 
-El 2026-10-07 a las 23:09:57 (America/Lima) se ejecutó `mvn test` sobre el backend con la suite BDD incorporada localmente. Maven finalizó con **BUILD SUCCESS: 53 tests, 0 failures, 0 errors y 0 skipped**. Las suites relacionadas con Search & Booking y soporte suman 38 ejecuciones, incluidos cuatro escenarios de aceptación. Las 15 ejecuciones restantes corresponden a Clinical & Commercial y Production & Tracking (ver Tabla 117).
+El 2026-10-07 a las 23:09:57 (America/Lima) se ejecutó `mvn test` sobre el backend con la suite BDD incorporada localmente. Maven finalizó con **BUILD SUCCESS: 53 tests, 0 failures, 0 errors y 0 skipped**. Las suites relacionadas con Search & Booking y soporte suman 38 ejecuciones, incluidos cuatro escenarios de aceptación. Las 15 ejecuciones restantes corresponden a Clinical & Commercial y Production & Tracking (ver Tabla 119).
 
 
-<a id="tabla-117"></a>
+<a id="tabla-119"></a>
 
-**Tabla 117**
+**Tabla 119**
 
 *Resultados de ejecución de la suite de pruebas*
 
@@ -527,12 +527,12 @@ El 2026-10-07 a las 23:09:57 (America/Lima) se ejecutó `mvn test` sobre el back
 
 Los casos parametrizados se contabilizan como ejecuciones individuales. La ejecución utilizó Java 25.0.3 con release 21 configurado en Maven. Las pruebas BDD emplean una base H2 independiente (`optiflow_bdd`), pacientes con correos únicos y horarios nuevos para los escenarios de reserva, sin acceder a datos de producción.
 
-**Evidencias:** [resumen de Maven Surefire](assets/cap4/sprint1/test-results.txt), [reporte HTML de Cucumber](assets/cap4/sprint1/testing/cucumber.html) y [resultados JSON](assets/cap4/sprint1/testing/cucumber.json) (ver Figura 124).
+**Evidencias:** [resumen de Maven Surefire](assets/cap4/sprint1/test-results.txt), [reporte HTML de Cucumber](assets/cap4/sprint1/testing/cucumber.html) y [resultados JSON](assets/cap4/sprint1/testing/cucumber.json) (ver Figura 129).
 
 
-<a id="figura-124"></a>
+<a id="figura-129"></a>
 
-**Figura 124**
+**Figura 129**
 
 *Resultado de los escenarios de aceptación en Cucumber*
 
@@ -555,11 +555,11 @@ La suite BDD se encuentra registrada en el commit [706ada9](https://github.com/B
 ##### Archivos de pruebas de aceptación
 
 
-Los archivos de pruebas de aceptación se detallan en la Tabla 118.
+Los archivos de pruebas de aceptación se detallan en la Tabla 120.
 
-<a id="tabla-118"></a>
+<a id="tabla-120"></a>
 
-**Tabla 118**
+**Tabla 120**
 
 *Archivos de pruebas de aceptación*
 
@@ -637,47 +637,47 @@ La ejecución del incremento permitió visualizar la Landing Page en escritorio 
 
 La Landing Page presenta la propuesta de valor de OptiFlow y permite navegar entre sus secciones informativas. Las capturas se obtuvieron desde la clonación local en Chrome, con viewports de 1440 × 1000 píxeles para escritorio y 390 × 844 píxeles para móvil. Se utilizó el control Saltar para finalizar la introducción y acceder a la vista principal.
 
-**Landing Page en escritorio.** Se visualizan la identidad de OptiFlow, la propuesta de valor y los accesos de navegación (ver Figura 125).
+**Landing Page en escritorio.** Se visualizan la identidad de OptiFlow, la propuesta de valor y los accesos de navegación (ver Figura 130).
 
 
-<a id="figura-125"></a>
+<a id="figura-130"></a>
 
-**Figura 125**
+**Figura 130**
 
 *Landing Page en escritorio*
 
 ![Landing Page en escritorio](assets/cap4/sprint1/landing-desktop.png)
 
 
-**Landing Page en móvil.** La presentación se adapta a una distribución vertical y la navegación utiliza un menú compacto (ver Figura 126).
+**Landing Page en móvil.** La presentación se adapta a una distribución vertical y la navegación utiliza un menú compacto (ver Figura 131).
 
 
-<a id="figura-126"></a>
+<a id="figura-131"></a>
 
-**Figura 126**
+**Figura 131**
 
 *Landing Page en móvil*
 
 <img src="assets/cap4/sprint1/landing-mobile.png" alt="Landing Page en móvil" width="390">
 
 
-**Menú y navegación móvil.** Se abrió el menú y se seleccionó Beneficios para comprobar el acceso a la sección correspondiente (ver Figura 127).
+**Menú y navegación móvil.** Se abrió el menú y se seleccionó Beneficios para comprobar el acceso a la sección correspondiente (ver Figura 132).
 
 
-<a id="figura-127"></a>
+<a id="figura-132"></a>
 
-**Figura 127**
+**Figura 132**
 
 *Menú móvil de la Landing Page*
 
 <img src="assets/cap4/sprint1/landing-mobile-menu.png" alt="Menú móvil de la Landing Page" width="390">
 
 
-El navegación móvil a Beneficios se presenta en la Figura 128.
+El navegación móvil a Beneficios se presenta en la Figura 133.
 
-<a id="figura-128"></a>
+<a id="figura-133"></a>
 
-**Figura 128**
+**Figura 133**
 
 *Navegación móvil a Beneficios*
 
@@ -688,48 +688,48 @@ El navegación móvil a Beneficios se presenta en la Figura 128.
 
 Los Web Services se ejecutaron en `http://127.0.0.1:8080` con el perfil local. La documentación OpenAPI se visualizó en [Swagger UI local](http://localhost:8080/swagger-ui/index.html), que permitió ejecutar consultas y solicitudes con datos de demostración. El README de la aplicación también referencia [Swagger del backend desplegado](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html); las evidencias de esta revisión corresponden al entorno local.
 
-**Vista general de Swagger.** La documentación organiza las operaciones de pacientes, ópticas, disponibilidad y citas dentro de Search & Booking (ver Figura 129).
+**Vista general de Swagger.** La documentación organiza las operaciones de pacientes, ópticas, disponibilidad y citas dentro de Search & Booking (ver Figura 134).
 
 
-<a id="figura-129"></a>
+<a id="figura-134"></a>
 
-**Figura 129**
+**Figura 134**
 
 *Swagger UI de OptiFlow*
 
 ![Swagger UI de OptiFlow](assets/cap4/sprint1/swagger-overview.png)
 
 
-**Consulta de ópticas.** La ejecución de GET /api/v1/optical-stores devuelve HTTP 200 y la información de las sucursales de Miraflores y San Isidro, incluyendo dirección, teléfono, valoración y estado (ver Figura 130).
+**Consulta de ópticas.** La ejecución de GET /api/v1/optical-stores devuelve HTTP 200 y la información de las sucursales de Miraflores y San Isidro, incluyendo dirección, teléfono, valoración y estado (ver Figura 135).
 
 
-<a id="figura-130"></a>
+<a id="figura-135"></a>
 
-**Figura 130**
+**Figura 135**
 
 *Consulta de ópticas en Swagger*
 
 ![Consulta de ópticas en Swagger](assets/cap4/sprint1/swagger-optical-stores.png)
 
 
-**Reserva confirmada.** POST /api/v1/appointments registra una cita con datos de prueba y devuelve HTTP 201 con estado CONFIRMED (ver Figura 131).
+**Reserva confirmada.** POST /api/v1/appointments registra una cita con datos de prueba y devuelve HTTP 201 con estado CONFIRMED (ver Figura 136).
 
 
-<a id="figura-131"></a>
+<a id="figura-136"></a>
 
-**Figura 131**
+**Figura 136**
 
 *Reserva confirmada en Swagger*
 
 ![Reserva confirmada en Swagger](assets/cap4/sprint1/swagger-booking-confirmed.png)
 
 
-**Prevención de doble reserva.** Al repetir la solicitud sobre el mismo horario, el servicio devuelve HTTP 409 e informa que el horario seleccionado ya no está disponible (ver Figura 132).
+**Prevención de doble reserva.** Al repetir la solicitud sobre el mismo horario, el servicio devuelve HTTP 409 e informa que el horario seleccionado ya no está disponible (ver Figura 137).
 
 
-<a id="figura-132"></a>
+<a id="figura-137"></a>
 
-**Figura 132**
+**Figura 137**
 
 *Rechazo de doble reserva en Swagger*
 
@@ -742,60 +742,60 @@ La aplicación se compiló desde la rama develop mediante assembleLocalDebug y G
 
 El recorrido utilizó el paciente ficticio Paciente Demo Informe. Tras el inicio de sesión se consultaron las ópticas disponibles, se abrió la sucursal de Miraflores, se solicitaron sus horarios y se confirmó una reserva. Las fechas y horas visibles corresponden a la zona horaria del emulador, configurado en UTC durante esta demostración.
 
-**Acceso del paciente.** Inicio de sesión con una cuenta ficticia del backend local (ver Figura 133).
+**Acceso del paciente.** Inicio de sesión con una cuenta ficticia del backend local (ver Figura 138).
 
 
-<a id="figura-133"></a>
+<a id="figura-138"></a>
 
-**Figura 133**
+**Figura 138**
 
 *Acceso del paciente de demostración*
 
 <img src="assets/cap4/sprint1/mobile-access.png" alt="Acceso del paciente de demostración" width="390">
 
 
-**Búsqueda de ópticas (US05).** La app muestra establecimientos obtenidos del backend, con sus direcciones, teléfonos, valoraciones y controles de búsqueda (ver Figura 134).
+**Búsqueda de ópticas (US05).** La app muestra establecimientos obtenidos del backend, con sus direcciones, teléfonos, valoraciones y controles de búsqueda (ver Figura 139).
 
 
-<a id="figura-134"></a>
+<a id="figura-139"></a>
 
-**Figura 134**
+**Figura 139**
 
 *Búsqueda de ópticas en la aplicación*
 
 <img src="assets/cap4/sprint1/mobile-search.png" alt="Búsqueda de ópticas en la aplicación" width="390">
 
 
-**Disponibilidad de atención.** Se consultan los horarios disponibles de la sucursal de Miraflores antes de solicitar la reserva (ver Figura 135).
+**Disponibilidad de atención.** Se consultan los horarios disponibles de la sucursal de Miraflores antes de solicitar la reserva (ver Figura 140).
 
 
-<a id="figura-135"></a>
+<a id="figura-140"></a>
 
-**Figura 135**
+**Figura 140**
 
 *Disponibilidad de horarios en la aplicación*
 
 <img src="assets/cap4/sprint1/mobile-availability.png" alt="Disponibilidad de horarios en la aplicación" width="390">
 
 
-**Reserva confirmada (US06).** La app muestra el identificador de la cita creada y su estado CONFIRMED (ver Figura 136).
+**Reserva confirmada (US06).** La app muestra el identificador de la cita creada y su estado CONFIRMED (ver Figura 141).
 
 
-<a id="figura-136"></a>
+<a id="figura-141"></a>
 
-**Figura 136**
+**Figura 141**
 
 *Confirmación de la reserva desde la aplicación*
 
 <img src="assets/cap4/sprint1/mobile-booking-confirmed.png" alt="Confirmación de la reserva desde la aplicación" width="390">
 
 
-**Verificación de la cita móvil en el backend.** GET /api/v1/appointments/{id} devuelve HTTP 200 para el mismo identificador mostrado en la app, confirmando que la operación se registró en el backend (ver Figura 137).
+**Verificación de la cita móvil en el backend.** GET /api/v1/appointments/{id} devuelve HTTP 200 para el mismo identificador mostrado en la app, confirmando que la operación se registró en el backend (ver Figura 142).
 
 
-<a id="figura-137"></a>
+<a id="figura-142"></a>
 
-**Figura 137**
+**Figura 142**
 
 *Consulta en Swagger de la cita creada desde la app*
 
@@ -813,11 +813,11 @@ La documentación cubre los tres bounded contexts del **Core Domain** definidos 
 **Datos generales de la documentación**
 
 
-Los datos generales de la documentación de los Web Services se resumen en la Tabla 119.
+Los datos generales de la documentación de los Web Services se resumen en la Tabla 121.
 
-<a id="tabla-119"></a>
+<a id="tabla-121"></a>
 
-**Tabla 119**
+**Tabla 121**
 
 *Datos generales de la documentación de los Web Services*
 
@@ -839,11 +839,11 @@ Las respuestas siguen los códigos de estado HTTP estándar: `200 OK` (consulta 
 ##### Search & Booking Context
 
 
-Los Endpoints del Search & Booking Context se detallan en la Tabla 120.
+Los Endpoints del Search & Booking Context se detallan en la Tabla 122.
 
-<a id="tabla-120"></a>
+<a id="tabla-122"></a>
 
-**Tabla 120**
+**Tabla 122**
 
 *Endpoints del Search & Booking Context*
 
@@ -895,11 +895,11 @@ La respuesta confirma la creación de la reserva y devuelve su identificador. El
 ##### Clinical & Commercial Context
 
 
-Los Endpoints del Clinical & Commercial Context se presentan en la Tabla 121.
+Los Endpoints del Clinical & Commercial Context se presentan en la Tabla 123.
 
-<a id="tabla-121"></a>
+<a id="tabla-123"></a>
 
-**Tabla 121**
+**Tabla 123**
 
 *Endpoints del Clinical & Commercial Context*
 
@@ -942,11 +942,11 @@ La respuesta devuelve la cotización con el subtotal de cada ítem y el total ca
 ##### Production & Tracking Context
 
 
-Los Endpoints del Production & Tracking Context se resumen en la Tabla 122.
+Los Endpoints del Production & Tracking Context se resumen en la Tabla 124.
 
-<a id="tabla-122"></a>
+<a id="tabla-124"></a>
 
-**Tabla 122**
+**Tabla 124**
 
 *Endpoints del Production & Tracking Context*
 
@@ -970,84 +970,84 @@ Los Endpoints del Production & Tracking Context se resumen en la Tabla 122.
 
 Las capturas del 2026-10-08 registran la documentación publicada en Render. Se presentan primero las operaciones agrupadas por contexto y, después, las respuestas de consultas ejecutadas sobre datos de demostración. Estas evidencias muestran la disponibilidad de la documentación y el resultado de las operaciones consultadas; la cobertura automatizada se detalla en la sección 4.2.1.5.
 
-**Endpoints de Search & Booking: pacientes y ópticas.** Swagger UI desplegado en Render con las operaciones de registro, inicio de sesión, citas del paciente y búsqueda de ópticas (ver Figura 138).
-
-
-<a id="figura-138"></a>
-
-**Figura 138**
-
-*Endpoints de pacientes y ópticas en Swagger*
-
-![Endpoints de pacientes y ópticas en Swagger](assets/cap4/sprint1/swagger-render-search-booking-1.png)
-
-
-**Endpoints de Search & Booking**: Disponibilidad, citas, favoritos y calificaciones (ver Figura 139).
-
-
-<a id="figura-139"></a>
-
-**Figura 139**
-
-*Endpoints de disponibilidad y citas en Swagger*
-
-![Endpoints de disponibilidad y citas en Swagger](assets/cap4/sprint1/swagger-render-search-booking-2.png)
-
-
-**Endpoints de Clinical & Commercial.** Operaciones de expediente clínico, receta, cotizaciones y ventas (ver Figura 140).
-
-
-<a id="figura-140"></a>
-
-**Figura 140**
-
-*Endpoints de Clinical & Commercial en Swagger*
-
-![Endpoints de Clinical & Commercial en Swagger](assets/cap4/sprint1/swagger-render-clinical-commercial.png)
-
-
-**Endpoints de Production & Tracking.** Operaciones de órdenes de trabajo, técnicos y laboratorios (ver Figura 141).
-
-
-<a id="figura-141"></a>
-
-**Figura 141**
-
-*Endpoints de Production & Tracking en Swagger*
-
-![Endpoints de Production & Tracking en Swagger](assets/cap4/sprint1/swagger-render-production-tracking.png)
-
-
-**Consulta de ópticas en el entorno desplegado.** GET /api/v1/optical-stores devuelve HTTP 200 con las sucursales de Miraflores y San Isidro (ver Figura 142).
-
-
-<a id="figura-142"></a>
-
-**Figura 142**
-
-*Consulta de ópticas en Render*
-
-![Consulta de ópticas en Render](assets/cap4/sprint1/swagger-render-optical-stores.png)
-
-
-**Consulta de disponibilidad.** GET /api/v1/optical-stores/{id}/time-slots devuelve HTTP 200 con los horarios disponibles de la sucursal de Miraflores (ver Figura 143).
+**Endpoints de Search & Booking: pacientes y ópticas.** Swagger UI desplegado en Render con las operaciones de registro, inicio de sesión, citas del paciente y búsqueda de ópticas (ver Figura 143).
 
 
 <a id="figura-143"></a>
 
 **Figura 143**
 
-*Disponibilidad de horarios en Render*
+*Endpoints de pacientes y ópticas en Swagger*
 
-![Disponibilidad de horarios en Render](assets/cap4/sprint1/swagger-render-availability.png)
+![Endpoints de pacientes y ópticas en Swagger](assets/cap4/sprint1/swagger-render-search-booking-1.png)
 
 
-**Consulta de técnicos de Production & Tracking.** GET /api/v1/technicians devuelve HTTP 200 con los técnicos registrados para asignar órdenes de trabajo (ver Figura 144).
+**Endpoints de Search & Booking**: Disponibilidad, citas, favoritos y calificaciones (ver Figura 144).
 
 
 <a id="figura-144"></a>
 
 **Figura 144**
+
+*Endpoints de disponibilidad y citas en Swagger*
+
+![Endpoints de disponibilidad y citas en Swagger](assets/cap4/sprint1/swagger-render-search-booking-2.png)
+
+
+**Endpoints de Clinical & Commercial.** Operaciones de expediente clínico, receta, cotizaciones y ventas (ver Figura 145).
+
+
+<a id="figura-145"></a>
+
+**Figura 145**
+
+*Endpoints de Clinical & Commercial en Swagger*
+
+![Endpoints de Clinical & Commercial en Swagger](assets/cap4/sprint1/swagger-render-clinical-commercial.png)
+
+
+**Endpoints de Production & Tracking.** Operaciones de órdenes de trabajo, técnicos y laboratorios (ver Figura 146).
+
+
+<a id="figura-146"></a>
+
+**Figura 146**
+
+*Endpoints de Production & Tracking en Swagger*
+
+![Endpoints de Production & Tracking en Swagger](assets/cap4/sprint1/swagger-render-production-tracking.png)
+
+
+**Consulta de ópticas en el entorno desplegado.** GET /api/v1/optical-stores devuelve HTTP 200 con las sucursales de Miraflores y San Isidro (ver Figura 147).
+
+
+<a id="figura-147"></a>
+
+**Figura 147**
+
+*Consulta de ópticas en Render*
+
+![Consulta de ópticas en Render](assets/cap4/sprint1/swagger-render-optical-stores.png)
+
+
+**Consulta de disponibilidad.** GET /api/v1/optical-stores/{id}/time-slots devuelve HTTP 200 con los horarios disponibles de la sucursal de Miraflores (ver Figura 148).
+
+
+<a id="figura-148"></a>
+
+**Figura 148**
+
+*Disponibilidad de horarios en Render*
+
+![Disponibilidad de horarios en Render](assets/cap4/sprint1/swagger-render-availability.png)
+
+
+**Consulta de técnicos de Production & Tracking.** GET /api/v1/technicians devuelve HTTP 200 con los técnicos registrados para asignar órdenes de trabajo (ver Figura 149).
+
+
+<a id="figura-149"></a>
+
+**Figura 149**
 
 *Técnicos en Swagger desplegado*
 
@@ -1056,11 +1056,11 @@ Las capturas del 2026-10-08 registran la documentación publicada en Render. Se 
 
 ##### Commits relacionados con la documentación
 
-Los commits del repositorio de Web Services que incorporan o modifican la documentación OpenAPI durante el Sprint 1 se detallan en la Tabla 123.
+Los commits del repositorio de Web Services que incorporan o modifican la documentación OpenAPI durante el Sprint 1 se detallan en la Tabla 125.
 
-<a id="tabla-123"></a>
+<a id="tabla-125"></a>
 
-**Tabla 123**
+**Tabla 125**
 
 *Commits relacionados con la documentación de los Web Services*
 
@@ -1073,12 +1073,12 @@ Los commits del repositorio de Web Services que incorporan o modifican la docume
 
 #### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
-La evidencia de despliegue del Sprint 1 comprende la **Landing Page en GitHub Pages**, los **Web Services en Render mediante Docker** y la distribución de la **aplicación móvil mediante Firebase App Distribution**. Cada producto tiene un mecanismo de publicación distinto. La sección identifica los entornos utilizados y debe interpretarse junto con las evidencias de ejecución y pruebas, sin equiparar la publicación con la validación de todas las funciones del producto (ver Tabla 124).
+La evidencia de despliegue del Sprint 1 comprende la **Landing Page en GitHub Pages**, los **Web Services en Render mediante Docker** y la distribución de la **aplicación móvil mediante Firebase App Distribution**. Cada producto tiene un mecanismo de publicación distinto. La sección identifica los entornos utilizados y debe interpretarse junto con las evidencias de ejecución y pruebas, sin equiparar la publicación con la validación de todas las funciones del producto (ver Tabla 126).
 
 
-<a id="tabla-124"></a>
+<a id="tabla-126"></a>
 
-**Tabla 124**
+**Tabla 126**
 
 *Productos desplegados en el Sprint 1*
 
@@ -1099,12 +1099,12 @@ Desde el repositorio de la Landing Page en la organización de GitHub se ingres�
 
 **Paso 2: Configuración de la fuente de publicación.**
 
-Se seleccionó *Deploy from a branch* como fuente, la rama `main` y la carpeta raíz (`/root`). Con esta configuración GitHub Pages publica el sitio en la URL de la organización y fuerza el uso de HTTPS (ver Figura 145).
+Se seleccionó *Deploy from a branch* como fuente, la rama `main` y la carpeta raíz (`/root`). Con esta configuración GitHub Pages publica el sitio en la URL de la organización y fuerza el uso de HTTPS (ver Figura 150).
 
 
-<a id="figura-145"></a>
+<a id="figura-150"></a>
 
-**Figura 145**
+**Figura 150**
 
 *Configuración de GitHub Pages del repositorio de la Landing Page*
 
@@ -1112,12 +1112,12 @@ Se seleccionó *Deploy from a branch* como fuente, la rama `main` y la carpeta r
 
 **Paso 3: Verificación del workflow de despliegue.**
 
-Cada integración en `main` ejecuta el workflow `pages build and deployment`. La ejecución #10, lanzada por `Patto04` con el commit `54caeae`, terminó con estado *Success* en 45 segundos tras completar los jobs `build`, `report-build-status` y `deploy` (ver Figura 146).
+Cada integración en `main` ejecuta el workflow `pages build and deployment`. La ejecución #10, lanzada por `Patto04` con el commit `54caeae`, terminó con estado *Success* en 45 segundos tras completar los jobs `build`, `report-build-status` y `deploy` (ver Figura 151).
 
 
-<a id="figura-146"></a>
+<a id="figura-151"></a>
 
-**Figura 146**
+**Figura 151**
 
 *Ejecución del workflow pages build and deployment*
 
@@ -1125,12 +1125,12 @@ Cada integración en `main` ejecuta el workflow `pages build and deployment`. La
 
 **Paso 4: Verificación del sitio publicado.**
 
-Se ingresó a la URL pública generada por GitHub Pages y se comprobó que la Landing Page carga correctamente (ver Figura 147).
+Se ingresó a la URL pública generada por GitHub Pages y se comprobó que la Landing Page carga correctamente (ver Figura 152).
 
 
-<a id="figura-147"></a>
+<a id="figura-152"></a>
 
-**Figura 147**
+**Figura 152**
 
 *Landing Page publicada en GitHub Pages*
 
@@ -1142,12 +1142,12 @@ El código del backend se encuentra en el repositorio [Logix-OptiFlow-Back-End](
 
 **Paso 1: Creación del proyecto y sus recursos.**
 
-En Render se creó el proyecto **OptiFlow-Back-end** con un entorno *Production* que agrupa dos recursos en la región Frankfurt: el Web Service `Logix-OptiFlow-Back-End`, con runtime Docker, y la base de datos `Postgres Backend`, con PostgreSQL 16 (ver Figura 148).
+En Render se creó el proyecto **OptiFlow-Back-end** con un entorno *Production* que agrupa dos recursos en la región Frankfurt: el Web Service `Logix-OptiFlow-Back-End`, con runtime Docker, y la base de datos `Postgres Backend`, con PostgreSQL 16 (ver Figura 153).
 
 
-<a id="figura-148"></a>
+<a id="figura-153"></a>
 
-**Figura 148**
+**Figura 153**
 
 *Recursos del proyecto OptiFlow-Back-end en Render*
 
@@ -1177,12 +1177,12 @@ El backend define dos perfiles de Spring: `local`, con base de datos H2 en memor
 
 **Paso 4: Verificación del despliegue.**
 
-Render vuelve a desplegar el servicio cada vez que se actualiza `develop`. El último despliegue corresponde al commit `6c388bc` y se encuentra en estado *Live* en [https://logix-optiflow-back-end.onrender.com](https://logix-optiflow-back-end.onrender.com). Como el servicio utiliza el plan gratuito, se suspende tras un periodo sin tráfico y la primera solicitud posterior puede demorar alrededor de un minuto. Swagger UI responde en la URL pública con los endpoints de los tres bounded contexts (ver sección 4.2.1.7) (ver Figura 149).
+Render vuelve a desplegar el servicio cada vez que se actualiza `develop`. El último despliegue corresponde al commit `6c388bc` y se encuentra en estado *Live* en [https://logix-optiflow-back-end.onrender.com](https://logix-optiflow-back-end.onrender.com). Como el servicio utiliza el plan gratuito, se suspende tras un periodo sin tráfico y la primera solicitud posterior puede demorar alrededor de un minuto. Swagger UI responde en la URL pública con los endpoints de los tres bounded contexts (ver sección 4.2.1.7) (ver Figura 154).
 
 
-<a id="figura-149"></a>
+<a id="figura-154"></a>
 
-**Figura 149**
+**Figura 154**
 
 *Web Service en estado Live y su historial de despliegues*
 
@@ -1194,12 +1194,12 @@ La aplicación móvil se desarrolla en **Kotlin con Jetpack Compose** en el repo
 
 **Paso 1: Creación del proyecto en Firebase.**
 
-Se creó el proyecto **Optiflow** en la consola de Firebase, con el plan Spark sin costo (ver Figura 150).
+Se creó el proyecto **Optiflow** en la consola de Firebase, con el plan Spark sin costo (ver Figura 155).
 
 
-<a id="figura-150"></a>
+<a id="figura-155"></a>
 
-**Figura 150**
+**Figura 155**
 
 *Proyecto Optiflow en la consola de Firebase*
 
@@ -1215,11 +1215,11 @@ Nombre del paquete: com.logix.optiflow
 ```
 
 
-El aplicación Android registrada en Firebase se muestra en la Figura 151.
+El aplicación Android registrada en Firebase se muestra en la Figura 156.
 
-<a id="figura-151"></a>
+<a id="figura-156"></a>
 
-**Figura 151**
+**Figura 156**
 
 *Aplicación Android registrada en Firebase*
 
@@ -1227,23 +1227,23 @@ El aplicación Android registrada en Firebase se muestra en la Figura 151.
 
 **Paso 3: Generación del APK desde Android Studio.**
 
-En Android Studio se seleccionó la variante `prodDebug` en **Build Variants** y se generó el APK desde el menú **Build → Generate App Bundles or APKs → Generate APKs** (ver Figura 152).
+En Android Studio se seleccionó la variante `prodDebug` en **Build Variants** y se generó el APK desde el menú **Build → Generate App Bundles or APKs → Generate APKs** (ver Figura 157).
 
 
-<a id="figura-152"></a>
+<a id="figura-157"></a>
 
-**Figura 152**
+**Figura 157**
 
 *Variante prodDebug seleccionada en Build Variants*
 
 <img src="assets/cap4/sprint1/deploy-mobile-build-variants.png" alt="Build Variants" width="420">
 
 
-La generación del APK en Android Studio se presenta en la Figura 153.
+La generación del APK en Android Studio se presenta en la Figura 158.
 
-<a id="figura-153"></a>
+<a id="figura-158"></a>
 
-**Figura 153**
+**Figura 158**
 
 *Generación del APK en Android Studio*
 
@@ -1258,11 +1258,11 @@ app/build/outputs/apk/prod/debug/app-prod-debug.apk
 ```
 
 
-El APK generado en la carpeta de salida del proyecto se observa en la Figura 154.
+El APK generado en la carpeta de salida del proyecto se observa en la Figura 159.
 
-<a id="figura-154"></a>
+<a id="figura-159"></a>
 
-**Figura 154**
+**Figura 159**
 
 *APK generado en la carpeta de salida del proyecto*
 
@@ -1270,12 +1270,12 @@ El APK generado en la carpeta de salida del proyecto se observa en la Figura 154
 
 **Paso 5: Carga del APK en Firebase App Distribution.**
 
-Se ingresó al módulo **App Distribution** y se cargó el APK, que se registró como la versión **1.0 (1)** (ver Figura 155).
+Se ingresó al módulo **App Distribution** y se cargó el APK, que se registró como la versión **1.0 (1)** (ver Figura 160).
 
 
-<a id="figura-155"></a>
+<a id="figura-160"></a>
 
-**Figura 155**
+**Figura 160**
 
 *Versión 1.0 (1) cargada en Firebase App Distribution*
 
@@ -1283,12 +1283,12 @@ Se ingresó al módulo **App Distribution** y se cargó el APK, que se registró
 
 **Paso 6: Registro de evaluadores.**
 
-Se creó el grupo `optiflow-testers` con seis evaluadores y se le distribuyó la versión 1.0 (1) con la nota "Sprint 1 – versión inicial de OptiFlow" (ver Figura 156).
+Se creó el grupo `optiflow-testers` con seis evaluadores y se le distribuyó la versión 1.0 (1) con la nota "Sprint 1 – versión inicial de OptiFlow" (ver Figura 161).
 
 
-<a id="figura-156"></a>
+<a id="figura-161"></a>
 
-**Figura 156**
+**Figura 161**
 
 *Grupo de evaluadores optiflow-testers*
 
@@ -1296,12 +1296,12 @@ Se creó el grupo `optiflow-testers` con seis evaluadores y se le distribuyó la
 
 **Paso 7: Creación del vínculo de invitación.**
 
-Se generó un vínculo de invitación asociado al grupo `optiflow-testers`. Cualquier persona que lo abra desde un dispositivo Android puede iniciar sesión con su cuenta de Google, unirse al grupo y descargar la aplicación: [https://appdistribution.firebase.dev/i/69aa930a1cd1ad63](https://appdistribution.firebase.dev/i/69aa930a1cd1ad63) (ver Figura 157).
+Se generó un vínculo de invitación asociado al grupo `optiflow-testers`. Cualquier persona que lo abra desde un dispositivo Android puede iniciar sesión con su cuenta de Google, unirse al grupo y descargar la aplicación: [https://appdistribution.firebase.dev/i/69aa930a1cd1ad63](https://appdistribution.firebase.dev/i/69aa930a1cd1ad63) (ver Figura 162).
 
 
-<a id="figura-157"></a>
+<a id="figura-162"></a>
 
-**Figura 157**
+**Figura 162**
 
 *Vínculo de invitación de Firebase App Distribution*
 
@@ -1309,12 +1309,12 @@ Se generó un vínculo de invitación asociado al grupo `optiflow-testers`. Cual
 
 **Paso 8: Instalación en un dispositivo.**
 
-Desde un dispositivo Android se abrió el vínculo de invitación y se instaló la versión 1.0 (1) mediante Firebase App Tester (ver Figura 158).
+Desde un dispositivo Android se abrió el vínculo de invitación y se instaló la versión 1.0 (1) mediante Firebase App Tester (ver Figura 163).
 
 
-<a id="figura-158"></a>
+<a id="figura-163"></a>
 
-**Figura 158**
+**Figura 163**
 
 *Versión 1.0 (1) instalada desde Firebase App Tester*
 
@@ -1322,60 +1322,60 @@ Desde un dispositivo Android se abrió el vínculo de invitación y se instaló 
 
 **Paso 9: Verificación de la aplicación contra el backend desplegado.**
 
-Se comprobó que la aplicación instalada se comunica con el backend desplegado en Render: el registro e inicio de sesión del paciente, la búsqueda de ópticas y la consulta de disponibilidad devolvieron los mismos datos que Swagger UI (ver Figura 159).
+Se comprobó que la aplicación instalada se comunica con el backend desplegado en Render: el registro e inicio de sesión del paciente, la búsqueda de ópticas y la consulta de disponibilidad devolvieron los mismos datos que Swagger UI (ver Figura 164).
 
 
-<a id="figura-159"></a>
+<a id="figura-164"></a>
 
-**Figura 159**
+**Figura 164**
 
 *Pantalla de inicio del paciente en el dispositivo*
 
 <img src="assets/cap4/sprint1/deploy-mobile-home-device.png" alt="Inicio del paciente" width="300">
 
 
-El inicio de sesión del paciente contra el backend desplegado se muestra en la Figura 160.
+El inicio de sesión del paciente contra el backend desplegado se muestra en la Figura 165.
 
-<a id="figura-160"></a>
+<a id="figura-165"></a>
 
-**Figura 160**
+**Figura 165**
 
 *Inicio de sesión del paciente contra el backend desplegado*
 
 <img src="assets/cap4/sprint1/deploy-mobile-login.png" alt="Inicio de sesión" width="300">
 
 
-La búsqueda de ópticas obtenida de Render se presenta en la Figura 161.
+La búsqueda de ópticas obtenida de Render se presenta en la Figura 166.
 
-<a id="figura-161"></a>
+<a id="figura-166"></a>
 
-**Figura 161**
+**Figura 166**
 
 *Búsqueda de ópticas obtenida de Render*
 
 <img src="assets/cap4/sprint1/deploy-mobile-search.png" alt="Búsqueda de ópticas" width="300">
 
 
-La disponibilidad de horarios obtenida de Render se observa en la Figura 162.
+La disponibilidad de horarios obtenida de Render se observa en la Figura 167.
 
-<a id="figura-162"></a>
+<a id="figura-167"></a>
 
-**Figura 162**
+**Figura 167**
 
 *Disponibilidad de horarios obtenida de Render*
 
 <img src="assets/cap4/sprint1/deploy-mobile-availability.png" alt="Disponibilidad de horarios" width="300">
 
-Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 143](#figura-141).
+Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 148](#figura-146).
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
-Durante el Sprint 1, las tareas de implementación de la Landing Page, los Web Services y la aplicación móvil se distribuyeron entre los integrantes según la matriz de líderes y colaboradores de la sección 4.2.1.2. El trabajo siguió **GitFlow** y **Conventional Commits**: cada integrante trabajó en ramas `feature/*` creadas desde `develop` y los cambios se integraron mediante *pull requests*. En la Landing Page, la publicación se realiza desde `main`, que dispara el workflow de GitHub Pages (ver Tabla 125).
+Durante el Sprint 1, las tareas de implementación de la Landing Page, los Web Services y la aplicación móvil se distribuyeron entre los integrantes según la matriz de líderes y colaboradores de la sección 4.2.1.2. El trabajo siguió **GitFlow** y **Conventional Commits**: cada integrante trabajó en ramas `feature/*` creadas desde `develop` y los cambios se integraron mediante *pull requests*. En la Landing Page, la publicación se realiza desde `main`, que dispara el workflow de GitHub Pages (ver Tabla 127).
 
 
-<a id="tabla-125"></a>
+<a id="tabla-127"></a>
 
-**Tabla 125**
+**Tabla 127**
 
 *Integrantes del equipo y sus usuarios de GitHub*
 
@@ -1392,23 +1392,23 @@ Las siguientes figuras muestran la actividad de cada repositorio según **GitHub
 
 ##### Landing Page
 
-En la rama `main` del repositorio de la Landing Page se registran contribuciones de los cinco integrantes: `Patto04` (8 commits), `user20-bit` (3), `Felixb14` (3), `Eslander-Celis` (3) y `THECOMAX` (2) (ver Figura 163).
+En la rama `main` del repositorio de la Landing Page se registran contribuciones de los cinco integrantes: `Patto04` (8 commits), `user20-bit` (3), `Felixb14` (3), `Eslander-Celis` (3) y `THECOMAX` (2) (ver Figura 168).
 
 
-<a id="figura-163"></a>
+<a id="figura-168"></a>
 
-**Figura 163**
+**Figura 168**
 
 *Contribuidores del repositorio de la Landing Page*
 
 ![Contributors de la Landing Page](assets/cap4/sprint1/insights-contributors-landing.png)
 
 
-Los commits por semana del repositorio de la Landing Page se muestran en la Figura 164.
+Los commits por semana del repositorio de la Landing Page se muestran en la Figura 169.
 
-<a id="figura-164"></a>
+<a id="figura-169"></a>
 
-**Figura 164**
+**Figura 169**
 
 *Commits por semana del repositorio de la Landing Page*
 
@@ -1416,23 +1416,23 @@ Los commits por semana del repositorio de la Landing Page se muestran en la Figu
 
 ##### Web Services
 
-En la rama `develop` del backend se registran 14 commits de `Felixb14`, 5 de `user20-bit` y 3 de `Eslander-Celis`, correspondientes a la implementación de los bounded contexts, los perfiles de base de datos y la configuración del despliegue (ver Figura 165).
+En la rama `develop` del backend se registran 14 commits de `Felixb14`, 5 de `user20-bit` y 3 de `Eslander-Celis`, correspondientes a la implementación de los bounded contexts, los perfiles de base de datos y la configuración del despliegue (ver Figura 170).
 
 
-<a id="figura-165"></a>
+<a id="figura-170"></a>
 
-**Figura 165**
+**Figura 170**
 
 *Contribuidores del repositorio de los Web Services*
 
 ![Contributors del backend](assets/cap4/sprint1/insights-contributors-backend.png)
 
 
-Los commits por semana del repositorio de los Web Services se presentan en la Figura 166.
+Los commits por semana del repositorio de los Web Services se presentan en la Figura 171.
 
-<a id="figura-166"></a>
+<a id="figura-171"></a>
 
-**Figura 166**
+**Figura 171**
 
 *Commits por semana del repositorio de los Web Services*
 
@@ -1440,23 +1440,23 @@ Los commits por semana del repositorio de los Web Services se presentan en la Fi
 
 ##### Aplicación móvil
 
-En la rama `develop` de la aplicación móvil se registran 15 commits de `user20-bit` y 5 de `Felixb14`, correspondientes a la estructura base del proyecto, la integración con los Web Services y las pantallas de los roles de paciente y personal clínico (ver Figura 167).
+En la rama `develop` de la aplicación móvil se registran 15 commits de `user20-bit` y 5 de `Felixb14`, correspondientes a la estructura base del proyecto, la integración con los Web Services y las pantallas de los roles de paciente y personal clínico (ver Figura 172).
 
 
-<a id="figura-167"></a>
+<a id="figura-172"></a>
 
-**Figura 167**
+**Figura 172**
 
 *Contribuidores del repositorio de la aplicación móvil*
 
 ![Contributors de la app móvil](assets/cap4/sprint1/insights-contributors-mobile.png)
 
 
-Los commits por semana del repositorio de la aplicación móvil se observan en la Figura 168.
+Los commits por semana del repositorio de la aplicación móvil se observan en la Figura 173.
 
-<a id="figura-168"></a>
+<a id="figura-173"></a>
 
-**Figura 168**
+**Figura 173**
 
 *Commits por semana del repositorio de la aplicación móvil*
 
@@ -1472,11 +1472,11 @@ El Sprint 2 amplía el trabajo del primer incremento con la versión `/api/v1` d
 
 En el Sprint 2 se planificó la integración del cliente Flutter, la seguridad de los servicios y la consulta de información del paciente. El Sprint incluye las historias US01, US04, US11 y US16. La búsqueda y la reserva de US05 y US06 siguen como regresión del primer incremento.
 
-La Tabla 126 muestra el objetivo del Sprint 2, la capacidad de trabajo y las historias seleccionadas. El equipo se coordina por Discord y sigue el avance con las tareas del Sprint Backlog.
+La Tabla 128 muestra el objetivo del Sprint 2, la capacidad de trabajo y las historias seleccionadas. El equipo se coordina por Discord y sigue el avance con las tareas del Sprint Backlog.
 
-<a id="tabla-126"></a>
+<a id="tabla-128"></a>
 
-**Tabla 126**
+**Tabla 128**
 
 *Sprint Planning 2*
 
@@ -1502,13 +1502,13 @@ Los Story Points son de las historias seleccionadas y las horas, de sus tareas. 
 
 #### 4.2.2.2. Aspect Leaders and Collaborators
 
-Los aspectos del Sprint son servicios y seguridad, cliente Flutter, Landing Page y validación, pruebas, e integración y coordinación. La Tabla 127 muestra el líder y los colaboradores de cada aspecto.
+Los aspectos del Sprint son servicios y seguridad, cliente Flutter, Landing Page y validación, pruebas, e integración y coordinación. La Tabla 129 muestra el líder y los colaboradores de cada aspecto.
 
 Nicolas coordina la integración de Flutter; Felix, las pruebas; Mariana, la Landing Page y la validación; Eslander, la coordinación y las evidencias; y César, los servicios y la seguridad. Cada líder revisa sus tareas con los colaboradores y avisa al equipo si algo bloquea la búsqueda o la reserva.
 
-<a id="tabla-127"></a>
+<a id="tabla-129"></a>
 
-**Tabla 127**
+**Tabla 129**
 
 *Aspect leaders y colaboradores del Sprint 2*
 
@@ -1524,23 +1524,23 @@ Nicolas coordina la integración de Flutter; Felix, las pruebas; Mariana, la Lan
 
 #### 4.2.2.3. Sprint Backlog 2
 
-La Tabla 128 divide las historias y las actividades adicionales en tareas, cada una con su responsable, sus horas estimadas y su estado. Antes de distribuir el APK había que tener listos los servicios, adaptar el cliente móvil y correr las pruebas.
+La Tabla 130 divide las historias y las actividades adicionales en tareas, cada una con su responsable, sus horas estimadas y su estado. Antes de distribuir el APK había que tener listos los servicios, adaptar el cliente móvil y correr las pruebas.
 
-La Figura 169 presenta el tablero del Sprint 2, con las 21 tareas de la Tabla 128 agrupadas por estado. Cada tarjeta indica la historia, la estimación y el responsable.
+La Figura 174 presenta el tablero del Sprint 2, con las 21 tareas de la Tabla 130 agrupadas por estado. Cada tarjeta indica la historia, la estimación y el responsable.
 
-<a id="figura-169"></a>
+<a id="figura-174"></a>
 
-**Figura 169**
+**Figura 174**
 
-*Tablero del Sprint 2 con el estado de las tareas de la Tabla 128*
+*Tablero del Sprint 2 con el estado de las tareas de la Tabla 130*
 
-![Tablero del Sprint 2 con el estado de las tareas de la Tabla 128](assets/cap4/sprint2/revision-20261111/sprint2-board.png)
+![Tablero del Sprint 2 con el estado de las tareas de la Tabla 130](assets/cap4/sprint2/revision-20261111/sprint2-board.png)
 
 **Done** son las tareas terminadas y con evidencia; **To-Review**, las que están en revisión; y **To-do**, las que faltan.
 
-<a id="tabla-128"></a>
+<a id="tabla-130"></a>
 
-**Tabla 128**
+**Tabla 130**
 
 *Sprint Backlog 2*
 
@@ -1579,11 +1579,11 @@ La Figura 169 presenta el tablero del Sprint 2, con las 21 tareas de la Tabla 12
 
 #### 4.2.2.4. Development Evidence for Sprint Review
 
-Los datos salen del historial de cada repositorio, con fechas en hora de Lima. Los mensajes de commit se copian tal como están y la columna Commit Message Body explica el cambio en español. La Tabla 129 muestra los avances del backend, la aplicación Kotlin, Flutter y la Landing Page.
+Los datos salen del historial de cada repositorio, con fechas en hora de Lima. Los mensajes de commit se copian tal como están y la columna Commit Message Body explica el cambio en español. La Tabla 131 muestra los avances del backend, la aplicación Kotlin, Flutter y la Landing Page.
 
-<a id="tabla-129"></a>
+<a id="tabla-131"></a>
 
-**Tabla 129**
+**Tabla 131**
 
 *Commits de desarrollo del Sprint 2*
 
@@ -1621,11 +1621,11 @@ Los datos salen del historial de cada repositorio, con fechas en hora de Lima. L
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [ce31259](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/ce31259a4239e98d41087e95658eacf46fe2c69b) | `fix: let staff close sales from earlier patient records` | Permite cerrar ventas pendientes de fichas anteriores del paciente. | 11/11/2026 |
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [22bf023](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/22bf023a56300f3f66ce2ba0fdb7eb660f2f387e) | `build: sign release builds with a local keystore` | Firma la versión release con un keystore que no se guarda en el repositorio. | 11/11/2026 |
 
-La aplicación Android en Kotlin utiliza la API `/api/v1` y se distribuyó como versión 1.0 en AV2. La primera revisión de Flutter, `0344413`, todavía necesitaba adaptar sus rutas y sesión. La Tabla 130 compara ese antecedente con `231e941`, revisado el 29/11/2026 para TB2. En el cliente actual las rutas versionadas y Bearer ya están incorporados; las pruebas de autenticación, sesión y acceso por rol forman parte de la regresión aprobada.
+La aplicación Android en Kotlin utiliza la API `/api/v1` y se distribuyó como versión 1.0 en AV2. La primera revisión de Flutter, `0344413`, todavía necesitaba adaptar sus rutas y sesión. La Tabla 132 compara ese antecedente con `231e941`, revisado el 29/11/2026 para TB2. En el cliente actual las rutas versionadas y Bearer ya están incorporados; las pruebas de autenticación, sesión y acceso por rol forman parte de la regresión aprobada.
 
-<a id="tabla-130"></a>
+<a id="tabla-132"></a>
 
-**Tabla 130**
+**Tabla 132**
 
 *Evolución del contrato del cliente Flutter entre AV2 y el corte de TB2*
 
@@ -1640,15 +1640,15 @@ La aplicación Android en Kotlin utiliza la API `/api/v1` y se distribuyó como 
 
 Fuentes del cliente actual: [HTTP compartido](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/core/network/api_client.dart), [API de autenticación](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/infrastructure/auth_api.dart), [sesión](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/presentation/session_view_model.dart) y [Search & Booking](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/searchbooking/infrastructure/search_booking_api.dart).
 
-**Seguimiento para TB2.** Las diferencias de la Tabla 130 se corrigieron en el cliente Flutter a partir del commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) del 11/11/2026. La correspondencia entre cada fila y el código actual se registra en la [Tabla L1](Anexos.md#tabla-l1).
+**Seguimiento para TB2.** Las diferencias de la Tabla 132 se corrigieron en el cliente Flutter a partir del commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) del 11/11/2026. La correspondencia entre cada fila y el código actual se registra en la [Tabla L1](Anexos.md#tabla-l1).
 
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
-Las pruebas se corrieron el 11/11/2026 sobre el backend `71ed60c`, sin cambios en el código. La Tabla 131 muestra los commits de pruebas del Sprint 2.
+Las pruebas se corrieron el 11/11/2026 sobre el backend `71ed60c`, sin cambios en el código. La Tabla 133 muestra los commits de pruebas del Sprint 2.
 
-<a id="tabla-131"></a>
+<a id="tabla-133"></a>
 
-**Tabla 131**
+**Tabla 133**
 
 *Commits relacionados con pruebas*
 
@@ -1667,11 +1667,11 @@ La columna Commit Message Body explica en español cada cambio en las pruebas.
 
 ##### Suites de pruebas del Sprint 2
 
-La Tabla 132 indica qué prueba cada suite y a qué historias pertenece.
+La Tabla 134 indica qué prueba cada suite y a qué historias pertenece.
 
-<a id="tabla-132"></a>
+<a id="tabla-134"></a>
 
-**Tabla 132**
+**Tabla 134**
 
 *Suites identificadas para el Sprint 2*
 
@@ -1693,31 +1693,31 @@ La Tabla 132 indica qué prueba cada suite y a qué historias pertenece.
 
 ##### Resultados de ejecución
 
-El 11/11/2026 se ejecutó `mvn -B test` sobre el backend `develop` en el commit `71ed60c`, el mismo que Render tiene activo (4.2.2.8). Maven terminó con **BUILD SUCCESS: 133 pruebas, 0 fallos, 0 errores y 0 omitidas**, distribuidas en 27 suites, en 50,5 segundos con Java 21. El total incluye los cuatro escenarios Cucumber de búsqueda y reserva. La Figura 170 muestra el cierre de la ejecución en la terminal.
+El 11/11/2026 se ejecutó `mvn -B test` sobre el backend `develop` en el commit `71ed60c`, el mismo que Render tiene activo (4.2.2.8). Maven terminó con **BUILD SUCCESS: 133 pruebas, 0 fallos, 0 errores y 0 omitidas**, distribuidas en 27 suites, en 50,5 segundos con Java 21. El total incluye los cuatro escenarios Cucumber de búsqueda y reserva. La Figura 175 muestra el cierre de la ejecución en la terminal.
 
-<a id="figura-170"></a>
+<a id="figura-175"></a>
 
-**Figura 170**
+**Figura 175**
 
 *Ejecución de mvn -B test sobre el backend 71ed60c, 11/11/2026*
 
 ![Ejecución de mvn -B test sobre el backend 71ed60c, 11/11/2026](assets/cap4/sprint2/revision-20261111/maven-tests.png)
 
-La [ejecución 43116369654](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) de GitHub Actions también terminó con `success` para el push de `71ed60c` a `develop`, mediante el workflow `ci.yml` y su job `test`. La Figura 171 muestra el resultado de integración continua.
+La [ejecución 43116369654](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) de GitHub Actions también terminó con `success` para el push de `71ed60c` a `develop`, mediante el workflow `ci.yml` y su job `test`. La Figura 176 muestra el resultado de integración continua.
 
-<a id="figura-171"></a>
+<a id="figura-176"></a>
 
-**Figura 171**
+**Figura 176**
 
 *Workflow de pruebas del backend 71ed60c completado correctamente*
 
 ![Workflow de pruebas del backend 71ed60c completado correctamente](assets/cap4/sprint2/revision-20261111/backend-ci.png)
 
-**Pruebas de aceptación.** La Figura 172 muestra el reporte Cucumber de la misma ejecución: cuatro escenarios aprobados. Los archivos [búsqueda](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/resources/features/optical-store-search.feature) y [reserva](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/resources/features/appointment-booking.feature) se ejecutan mediante [SearchBookingSteps](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/java/com/optiflow/platform/searchbooking/acceptance/SearchBookingSteps.java), que utiliza la API versionada y adjunta el token en las operaciones protegidas. El [reporte HTML](assets/cap4/sprint2/revision-20261111/cucumber.html) tiene el detalle de cada paso.
+**Pruebas de aceptación.** La Figura 177 muestra el reporte Cucumber de la misma ejecución: cuatro escenarios aprobados. Los archivos [búsqueda](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/resources/features/optical-store-search.feature) y [reserva](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/resources/features/appointment-booking.feature) se ejecutan mediante [SearchBookingSteps](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/blob/71ed60c117879d6ecb67c82ea8a0fca27cd5da52/src/test/java/com/optiflow/platform/searchbooking/acceptance/SearchBookingSteps.java), que utiliza la API versionada y adjunta el token en las operaciones protegidas. El [reporte HTML](assets/cap4/sprint2/revision-20261111/cucumber.html) tiene el detalle de cada paso.
 
-<a id="figura-172"></a>
+<a id="figura-177"></a>
 
-**Figura 172**
+**Figura 177**
 
 *Reporte Cucumber: cuatro escenarios de búsqueda y reserva aprobados*
 
@@ -1770,7 +1770,7 @@ Característica: Reserva de cita para atención optométrica
 
 Los escenarios son de US05 y US06 y se mantienen como regresión del primer incremento. La autenticación, los roles y la cercanía se prueban con `AuthenticationAuthorizationApiTest`, `JwtTokenServiceTest`, `GeoLocationTest` y `SearchAndBookingApiTest`, que no son escenarios Gherkin.
 
-**Comprobaciones en el servicio publicado.** Sobre Render, con `71ed60c` activo, la búsqueda de ópticas por cercanía respondió 200 y la consulta del personal sin token respondió 401 (Figuras 174 y 175, en 4.2.2.6). El mismo día se comprobó que un token emitido a un técnico deja de aceptarse, con 401, cuando el administrador lo desactiva, y que vuelve a funcionar al reactivarlo; esto lo resolvió la corrección `ddf6760`. Los casos 201, 403 y 409 de la reserva y de los permisos se prueban con `AuthenticationAuthorizationApiTest` y con los escenarios de aceptación.
+**Comprobaciones en el servicio publicado.** Sobre Render, con `71ed60c` activo, la búsqueda de ópticas por cercanía respondió 200 y la consulta del personal sin token respondió 401 (Figuras 179 y 180, en 4.2.2.6). El mismo día se comprobó que un token emitido a un técnico deja de aceptarse, con 401, cuando el administrador lo desactiva, y que vuelve a funcionar al reactivarlo; esto lo resolvió la corrección `ddf6760`. Los casos 201, 403 y 409 de la reserva y de los permisos se prueban con `AuthenticationAuthorizationApiTest` y con los escenarios de aceptación.
 
 ##### Reproducción de la ejecución actual
 
@@ -1793,231 +1793,231 @@ flutter test
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
-**Web Services.** El servicio publicado en Render ejecuta el commit `71ed60c`. La Figura 173 muestra su Swagger UI con OpenAPI 3.1. La Figura 174 registra la búsqueda de ópticas en un radio de 10 km con respuesta 200, y la Figura 175, el rechazo 401 de la consulta del personal sin token. Las capturas se tomaron el 11/11/2026.
-
-<a id="figura-173"></a>
-
-**Figura 173**
-
-*Swagger UI del backend publicado en Render, 11/11/2026*
-
-![Swagger UI del backend publicado en Render, 11/11/2026](assets/cap4/sprint2/revision-20261111/swagger-render.png)
-
-<a id="figura-174"></a>
-
-**Figura 174**
-
-*Búsqueda de ópticas por cercanía en Render: respuesta 200*
-
-![Búsqueda de ópticas por cercanía en Render: respuesta 200](assets/cap4/sprint2/revision-20261111/nearby-render.png)
-
-<a id="figura-175"></a>
-
-**Figura 175**
-
-*Consulta del personal sin token en Render: respuesta 401*
-
-![Consulta del personal sin token en Render: respuesta 401](assets/cap4/sprint2/revision-20261111/unauthorized-render.png)
-
-**Aplicación Android (Kotlin).** La versión 1.0 (1), firmada para release desde `develop` (`22bf023`), se instaló en un Samsung Galaxy A06 y se conectó al backend de Render. Las Figuras 176 a 185 se tomaron el 11/11/2026 con la cuenta de paciente de prueba, cuyos datos son ficticios. Muestran el inicio, el mapa, la reserva en pasos, las citas, el seguimiento de pedidos, el catálogo, el perfil con puntos, las compras y las notificaciones.
-
-<a id="figura-176"></a>
-
-**Figura 176**
-
-*Inicio del paciente con su próxima cita, aplicación Kotlin 1.0*
-
-![Inicio del paciente con su próxima cita, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-home.png)
-
-<a id="figura-177"></a>
-
-**Figura 177**
-
-*Mapa de ópticas sobre OpenStreetMap con la óptica seleccionada, aplicación Kotlin 1.0*
-
-![Mapa de ópticas sobre OpenStreetMap con la óptica seleccionada, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-mapa-pin.png)
+**Web Services.** El servicio publicado en Render ejecuta el commit `71ed60c`. La Figura 178 muestra su Swagger UI con OpenAPI 3.1. La Figura 179 registra la búsqueda de ópticas en un radio de 10 km con respuesta 200, y la Figura 180, el rechazo 401 de la consulta del personal sin token. Las capturas se tomaron el 11/11/2026.
 
 <a id="figura-178"></a>
 
 **Figura 178**
 
-*Reserva de cita: elección de la óptica, aplicación Kotlin 1.0*
+*Swagger UI del backend publicado en Render, 11/11/2026*
 
-![Reserva de cita: elección de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-reserva1.png)
+![Swagger UI del backend publicado en Render, 11/11/2026](assets/cap4/sprint2/revision-20261111/swagger-render.png)
 
 <a id="figura-179"></a>
 
 **Figura 179**
 
-*Reserva de cita: fecha y horarios disponibles, aplicación Kotlin 1.0*
+*Búsqueda de ópticas por cercanía en Render: respuesta 200*
 
-![Reserva de cita: fecha y horarios disponibles, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-reserva2.png)
+![Búsqueda de ópticas por cercanía en Render: respuesta 200](assets/cap4/sprint2/revision-20261111/nearby-render.png)
 
 <a id="figura-180"></a>
 
 **Figura 180**
 
-*Mis citas con las reservas confirmadas, aplicación Kotlin 1.0*
+*Consulta del personal sin token en Render: respuesta 401*
 
-![Mis citas con las reservas confirmadas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-citas.png)
+![Consulta del personal sin token en Render: respuesta 401](assets/cap4/sprint2/revision-20261111/unauthorized-render.png)
+
+**Aplicación Android (Kotlin).** La versión 1.0 (1), firmada para release desde `develop` (`22bf023`), se instaló en un Samsung Galaxy A06 y se conectó al backend de Render. Las Figuras 181 a 190 se tomaron el 11/11/2026 con la cuenta de paciente de prueba, cuyos datos son ficticios. Muestran el inicio, el mapa, la reserva en pasos, las citas, el seguimiento de pedidos, el catálogo, el perfil con puntos, las compras y las notificaciones.
 
 <a id="figura-181"></a>
 
 **Figura 181**
 
-*Seguimiento de pedidos en curso, aplicación Kotlin 1.0*
+*Inicio del paciente con su próxima cita, aplicación Kotlin 1.0*
 
-![Seguimiento de pedidos en curso, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-pedidos.png)
+![Inicio del paciente con su próxima cita, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-home.png)
 
 <a id="figura-182"></a>
 
 **Figura 182**
 
-*Detalle de una montura con su stock y el botón del probador virtual, aplicación Kotlin 1.0*
+*Mapa de ópticas sobre OpenStreetMap con la óptica seleccionada, aplicación Kotlin 1.0*
 
-![Detalle de una montura con su stock y el botón del probador virtual, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-probador.png)
+![Mapa de ópticas sobre OpenStreetMap con la óptica seleccionada, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-mapa-pin.png)
 
 <a id="figura-183"></a>
 
 **Figura 183**
 
-*Perfil con puntos OptiFlow, salud visual y compras, aplicación Kotlin 1.0*
+*Reserva de cita: elección de la óptica, aplicación Kotlin 1.0*
 
-![Perfil con puntos OptiFlow, salud visual y compras, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-perfil.png)
+![Reserva de cita: elección de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-reserva1.png)
 
 <a id="figura-184"></a>
 
 **Figura 184**
 
-*Mis compras con sus comprobantes, aplicación Kotlin 1.0*
+*Reserva de cita: fecha y horarios disponibles, aplicación Kotlin 1.0*
 
-![Mis compras con sus comprobantes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-compras.png)
+![Reserva de cita: fecha y horarios disponibles, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-reserva2.png)
 
 <a id="figura-185"></a>
 
 **Figura 185**
 
-*Notificaciones de citas, pedidos y encuesta de satisfacción, aplicación Kotlin 1.0*
+*Mis citas con las reservas confirmadas, aplicación Kotlin 1.0*
 
-![Notificaciones de citas, pedidos y encuesta de satisfacción, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-avisos.png)
-
-Las Figuras 186 a 196 se tomaron el mismo día con la cuenta de administrador, que tiene acceso a todas las funciones del personal: agenda, fichas, cotización y venta, escáner, inventario, producción, reportes y gestión del personal. Los otros roles ven solo las opciones de su rol.
+![Mis citas con las reservas confirmadas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-citas.png)
 
 <a id="figura-186"></a>
 
 **Figura 186**
 
-*Inicio del personal con la jornada, la próxima atención y las alertas, aplicación Kotlin 1.0*
+*Seguimiento de pedidos en curso, aplicación Kotlin 1.0*
 
-![Inicio del personal con la jornada, la próxima atención y las alertas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-home.png)
+![Seguimiento de pedidos en curso, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-pedidos.png)
 
 <a id="figura-187"></a>
 
 **Figura 187**
 
-*Agenda de citas de la óptica, aplicación Kotlin 1.0*
+*Detalle de una montura con su stock y el botón del probador virtual, aplicación Kotlin 1.0*
 
-![Agenda de citas de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-agenda.png)
+![Detalle de una montura con su stock y el botón del probador virtual, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-probador.png)
 
 <a id="figura-188"></a>
 
 **Figura 188**
 
-*Ficha del paciente con la última receta y la próxima cita, aplicación Kotlin 1.0*
+*Perfil con puntos OptiFlow, salud visual y compras, aplicación Kotlin 1.0*
 
-![Ficha del paciente con la última receta y la próxima cita, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-ficha.png)
+![Perfil con puntos OptiFlow, salud visual y compras, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-perfil.png)
 
 <a id="figura-189"></a>
 
 **Figura 189**
 
-*Cotización aprobada con montura y lentes, aplicación Kotlin 1.0*
+*Mis compras con sus comprobantes, aplicación Kotlin 1.0*
 
-![Cotización aprobada con montura y lentes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-cotizacion.png)
+![Mis compras con sus comprobantes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-compras.png)
 
 <a id="figura-190"></a>
 
 **Figura 190**
 
-*Venta confirmada con boleta y orden de trabajo, aplicación Kotlin 1.0*
+*Notificaciones de citas, pedidos y encuesta de satisfacción, aplicación Kotlin 1.0*
 
-![Venta confirmada con boleta y orden de trabajo, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-venta.png)
+![Notificaciones de citas, pedidos y encuesta de satisfacción, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-avisos.png)
+
+Las Figuras 191 a 201 se tomaron el mismo día con la cuenta de administrador, que tiene acceso a todas las funciones del personal: agenda, fichas, cotización y venta, escáner, inventario, producción, reportes y gestión del personal. Los otros roles ven solo las opciones de su rol.
 
 <a id="figura-191"></a>
 
 **Figura 191**
 
-*Escáner de códigos de barras de monturas, aplicación Kotlin 1.0*
+*Inicio del personal con la jornada, la próxima atención y las alertas, aplicación Kotlin 1.0*
 
-![Escáner de códigos de barras de monturas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-escaner.png)
+![Inicio del personal con la jornada, la próxima atención y las alertas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-home.png)
 
 <a id="figura-192"></a>
 
 **Figura 192**
 
-*Producto encontrado por su SKU, con stock y precio, aplicación Kotlin 1.0*
+*Agenda de citas de la óptica, aplicación Kotlin 1.0*
 
-![Producto encontrado por su SKU, con stock y precio, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-producto.png)
+![Agenda de citas de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-agenda.png)
 
 <a id="figura-193"></a>
 
 **Figura 193**
 
-*Inventario y catálogo de la óptica, aplicación Kotlin 1.0*
+*Ficha del paciente con la última receta y la próxima cita, aplicación Kotlin 1.0*
 
-![Inventario y catálogo de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-inventario.png)
+![Ficha del paciente con la última receta y la próxima cita, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-ficha.png)
 
 <a id="figura-194"></a>
 
 **Figura 194**
 
-*Órdenes de trabajo por iniciar en el tablero de producción, aplicación Kotlin 1.0*
+*Cotización aprobada con montura y lentes, aplicación Kotlin 1.0*
 
-![Órdenes de trabajo por iniciar en el tablero de producción, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-ordenes.png)
+![Cotización aprobada con montura y lentes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-cotizacion.png)
 
 <a id="figura-195"></a>
 
 **Figura 195**
 
-*Reportes del mes: ventas, cotizaciones y órdenes, aplicación Kotlin 1.0*
+*Venta confirmada con boleta y orden de trabajo, aplicación Kotlin 1.0*
 
-![Reportes del mes: ventas, cotizaciones y órdenes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-reportes.png)
+![Venta confirmada con boleta y orden de trabajo, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-venta.png)
 
 <a id="figura-196"></a>
 
 **Figura 196**
 
-*Gestión del personal: roles y desactivación, aplicación Kotlin 1.0*
+*Escáner de códigos de barras de monturas, aplicación Kotlin 1.0*
 
-![Gestión del personal: roles y desactivación, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-personal.png)
-
-**Landing Page.** Las Figuras 197 y 198 muestran la Landing Page del commit `ef1c032`, abierta localmente en escritorio y en ancho de celular.
+![Escáner de códigos de barras de monturas, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-escaner.png)
 
 <a id="figura-197"></a>
 
 **Figura 197**
 
-*Landing Page del Sprint 2 abierta localmente en escritorio*
+*Producto encontrado por su SKU, con stock y precio, aplicación Kotlin 1.0*
 
-![Landing Page del Sprint 2 abierta localmente en escritorio](assets/cap4/sprint2/landing-desktop.png)
+![Producto encontrado por su SKU, con stock y precio, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-producto.png)
 
 <a id="figura-198"></a>
 
 **Figura 198**
 
+*Inventario y catálogo de la óptica, aplicación Kotlin 1.0*
+
+![Inventario y catálogo de la óptica, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-inventario.png)
+
+<a id="figura-199"></a>
+
+**Figura 199**
+
+*Órdenes de trabajo por iniciar en el tablero de producción, aplicación Kotlin 1.0*
+
+![Órdenes de trabajo por iniciar en el tablero de producción, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-ordenes.png)
+
+<a id="figura-200"></a>
+
+**Figura 200**
+
+*Reportes del mes: ventas, cotizaciones y órdenes, aplicación Kotlin 1.0*
+
+![Reportes del mes: ventas, cotizaciones y órdenes, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-reportes.png)
+
+<a id="figura-201"></a>
+
+**Figura 201**
+
+*Gestión del personal: roles y desactivación, aplicación Kotlin 1.0*
+
+![Gestión del personal: roles y desactivación, aplicación Kotlin 1.0](assets/cap4/sprint2/revision-20261111/app-s-personal.png)
+
+**Landing Page.** Las Figuras 202 y 203 muestran la Landing Page del commit `ef1c032`, abierta localmente en escritorio y en ancho de celular.
+
+<a id="figura-202"></a>
+
+**Figura 202**
+
+*Landing Page del Sprint 2 abierta localmente en escritorio*
+
+![Landing Page del Sprint 2 abierta localmente en escritorio](assets/cap4/sprint2/landing-desktop.png)
+
+<a id="figura-203"></a>
+
+**Figura 203**
+
 *Landing Page del Sprint 2 abierta localmente en ancho de celular*
 
 ![Landing Page del Sprint 2 abierta localmente en ancho de celular](assets/cap4/sprint2/landing-mobile.png)
 
-**Aplicación Flutter.** La revisión `231e941` de `develop`, del 29/11/2026, corresponde al cliente `1.1.0+2`. Utiliza las rutas `/api/v1`, obtiene la identidad y el rol desde la sesión y añade Bearer en las solicitudes protegidas. La aplicación se organiza por contexto con APIs, repositorios, casos de uso y ViewModels; incluye atención clínica, ventas, inventario, pedidos, avisos, reportes y consulta de datos descargados. Esta revisión aprobó sus 53 pruebas automatizadas. La Tabla 130 conserva la comparación con el primer cliente `0344413`.
+**Aplicación Flutter.** La revisión `231e941` de `develop`, del 29/11/2026, corresponde al cliente `1.1.0+2`. Utiliza las rutas `/api/v1`, obtiene la identidad y el rol desde la sesión y añade Bearer en las solicitudes protegidas. La aplicación se organiza por contexto con APIs, repositorios, casos de uso y ViewModels; incluye atención clínica, ventas, inventario, pedidos, avisos, reportes y consulta de datos descargados. Esta revisión aprobó sus 53 pruebas automatizadas. La Tabla 132 conserva la comparación con el primer cliente `0344413`.
 
 Para TB2, la rama de idiomas [a0c610d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36) incorpora inglés de Estados Unidos y español latinoamericano. `flutter gen-l10n` terminó correctamente, el análisis no reportó observaciones y las 61 pruebas se aprobaron, incluidos ocho casos de internacionalización. Los [resultados del corte](assets/cap4/tb2/i18n/flutter-checks-20261129.json) distinguen esta revisión de la versión usada en las entrevistas de AV2.
 
 **Capturas de Flutter:** [acceso en inglés](assets/cap4/tb2/i18n/flutter-access-en.png) y [acceso en español latinoamericano](assets/cap4/tb2/i18n/flutter-access-es-419.png), obtenidos en las pruebas de interfaz del 29/11/2026. La prueba cambia el idioma sin borrar el correo ingresado; estas imágenes corresponden a Flutter Test.
 
-**Video de ejecución del Sprint 2:** ____________________
+**Video de ejecución del Sprint 2:**
 
-**Duración y momentos de búsqueda, inicio de sesión y reserva:** ____________________
+**Duración y momentos de búsqueda, inicio de sesión y reserva:**
 
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
@@ -2026,11 +2026,11 @@ La documentación OpenAPI 3.1 publicada en Render para `71ed60c` contiene **70 o
 
 La especificación está guardada como [OpenAPI publicado en Render](assets/cap4/sprint2/revision-20261111/openapi-render.json). y se puede abrir en [Swagger UI en Render](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html). En 4.2.2.8 se muestra que ese despliegue corre el mismo commit.
 
-La Tabla 133 muestra los endpoints principales del Sprint con su método, parámetros, autorización, ejemplo de respuesta y enlace a Swagger. La sintaxis es `<VERBO> https://logix-optiflow-back-end.onrender.com<ruta>`; localmente se usa `http://127.0.0.1:18082<ruta>`. Las rutas incluyen `/api/v1`. Los ejemplos de respuesta están resumidos.
+La Tabla 135 muestra los endpoints principales del Sprint con su método, parámetros, autorización, ejemplo de respuesta y enlace a Swagger. La sintaxis es `<VERBO> https://logix-optiflow-back-end.onrender.com<ruta>`; localmente se usa `http://127.0.0.1:18082<ruta>`. Las rutas incluyen `/api/v1`. Los ejemplos de respuesta están resumidos.
 
-<a id="tabla-133"></a>
+<a id="tabla-135"></a>
 
-**Tabla 133**
+**Tabla 135**
 
 *Endpoints principales del Sprint 2*
 
@@ -2078,11 +2078,11 @@ El cliente debe leer `userId` y `role` de esta respuesta y adjuntar el token a l
 
 ##### Cambios relacionados con la documentación del Sprint 2
 
-La Tabla 134 muestra los commits que cambiaron rutas y parámetros, y los que agregaron la documentación de inventario y reportes.
+La Tabla 136 muestra los commits que cambiaron rutas y parámetros, y los que agregaron la documentación de inventario y reportes.
 
-<a id="tabla-134"></a>
+<a id="tabla-136"></a>
 
-**Tabla 134**
+**Tabla 136**
 
 *Commits que cambian la API del Sprint 2*
 
@@ -2101,38 +2101,38 @@ La Tabla 134 muestra los commits que cambiaron rutas y parámetros, y los que ag
 
 Las evidencias de GitHub Pages, Render y Firebase App Distribution del Sprint 1 están en 4.2.1.8. Para el Sprint 2 se indica el commit o la versión que tiene publicada cada producto.
 
-La Tabla 135 muestra la versión de cada producto y dónde está publicada.
+La Tabla 137 muestra la versión de cada producto y dónde está publicada.
 
-<a id="tabla-135"></a>
+<a id="tabla-137"></a>
 
-**Tabla 135**
+**Tabla 137**
 
 *Versión publicada de cada producto en el Sprint 2*
 
 | Producto | Revisión de código | Resultado | Despliegue AV2 |
 |---|---|---|---|
-| Landing Page | `main`, `ef1c032`; enlace de descarga en `6258035`. | [Workflow completado correctamente](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) y página pública en línea el 08/11/2026. La [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746) publicó `6258035` el 11/11/2026. | Publicada; capturas en las Figuras 199 y 200. El botón de descarga enlaza el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) de la versión 1.0 desde el commit `6258035`, del 11/11/2026. |
-| Backend | `develop`, `71ed60c`. | 133 pruebas aprobadas, [CI exitosa](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) y 70 operaciones documentadas. | `71ed60c` activo en Render desde el 11/11/2026; Swagger publicado en la Figura 173. |
+| Landing Page | `main`, `ef1c032`; enlace de descarga en `6258035`. | [Workflow completado correctamente](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) y página pública en línea el 08/11/2026. La [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746) publicó `6258035` el 11/11/2026. | Publicada; capturas en las Figuras 204 y 205. El botón de descarga enlaza el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) de la versión 1.0 desde el commit `6258035`, del 11/11/2026. |
+| Backend | `develop`, `71ed60c`. | 133 pruebas aprobadas, [CI exitosa](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) y 70 operaciones documentadas. | `71ed60c` activo en Render desde el 11/11/2026; Swagger publicado en la Figura 178. |
 | Android/Kotlin | `develop`, `22bf023`, versión 1.0 (1). | APK release firmado, instalado y probado contra Render. | Distribuida el 11/11/2026 por Firebase App Distribution al grupo `optiflow-testers`; [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
 | Flutter | AV2: `0344413`; corte de TB2: `develop`, `231e941`, versión `1.1.0+2`. | Cliente versionado y regresión de 53 pruebas; rama de idiomas `a0c610d` con 61 pruebas aprobadas. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
 
 ##### Publicación de la Landing Page
 
-La [ejecución 42338220243](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) del workflow `Deploy static content to Pages` se inició el 06/11/2026 a las 11:23 PM (America/Lima), para `main` y el commit `ef1c032`, y terminó con `success`. La Figura 199 muestra la ejecución. Los avisos que aparecen en la captura son de mantenimiento de las acciones y del parámetro `include-hidden-files`; no son errores del despliegue.
+La [ejecución 42338220243](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) del workflow `Deploy static content to Pages` se inició el 06/11/2026 a las 11:23 PM (America/Lima), para `main` y el commit `ef1c032`, y terminó con `success`. La Figura 204 muestra la ejecución. Los avisos que aparecen en la captura son de mantenimiento de las acciones y del parámetro `include-hidden-files`; no son errores del despliegue.
 
-<a id="figura-199"></a>
+<a id="figura-204"></a>
 
-**Figura 199**
+**Figura 204**
 
 *Workflow de GitHub Pages del commit ef1c032 completado correctamente*
 
 ![Workflow de GitHub Pages completado correctamente](assets/cap4/sprint2/workflow-pages.png)
 
-La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-OptiFlow-landing-page/) estaba en línea el 08/11/2026. La Figura 200 es una captura de esa URL; las de 4.2.2.6 se tomaron en local.
+La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-OptiFlow-landing-page/) estaba en línea el 08/11/2026. La Figura 205 es una captura de esa URL; las de 4.2.2.6 se tomaron en local.
 
-<a id="figura-200"></a>
+<a id="figura-205"></a>
 
-**Figura 200**
+**Figura 205**
 
 *Landing Page pública de OptiFlow, 08/11/2026*
 
@@ -2140,31 +2140,31 @@ La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-Op
 
 ##### Despliegue del backend en Render
 
-Render ejecuta el commit `71ed60c` de `develop`. El despliegue del 11/11/2026 se hizo limpiando la caché de compilación, para que la imagen incluyera la corrección `ddf6760`. La Figura 173, de 4.2.2.6, es de ese servicio, y la [especificación publicada](assets/cap4/sprint2/revision-20261111/openapi-render.json) contiene las 70 operaciones de 4.2.2.7.
+Render ejecuta el commit `71ed60c` de `develop`. El despliegue del 11/11/2026 se hizo limpiando la caché de compilación, para que la imagen incluyera la corrección `ddf6760`. La Figura 178, de 4.2.2.6, es de ese servicio, y la [especificación publicada](assets/cap4/sprint2/revision-20261111/openapi-render.json) contiene las 70 operaciones de 4.2.2.7.
 
 ##### Distribución de la aplicación Kotlin
 
-La versión 1.0 (1) se generó con `./gradlew assembleProdRelease`, firmada con el keystore del equipo, y se cargó el 11/11/2026 en el proyecto de Firebase `optiflow-d5022`. Se distribuyó al grupo `optiflow-testers`, con los cuatro verificadores del equipo. La Figura 201 muestra la versión, la Figura 202 muestra el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) y la Figura 203 muestra el grupo. El vínculo del Sprint 1 es de otro proyecto de Firebase y solo aparece en 4.2.1.8.
+La versión 1.0 (1) se generó con `./gradlew assembleProdRelease`, firmada con el keystore del equipo, y se cargó el 11/11/2026 en el proyecto de Firebase `optiflow-d5022`. Se distribuyó al grupo `optiflow-testers`, con los cuatro verificadores del equipo. La Figura 206 muestra la versión, la Figura 207 muestra el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) y la Figura 208 muestra el grupo. El vínculo del Sprint 1 es de otro proyecto de Firebase y solo aparece en 4.2.1.8.
 
-<a id="figura-201"></a>
+<a id="figura-206"></a>
 
-**Figura 201**
+**Figura 206**
 
 *Versión 1.0 (1) de OptiFlow Android en Firebase App Distribution*
 
 ![Versión 1.0 (1) de OptiFlow Android en Firebase App Distribution](assets/cap4/sprint2/revision-20261111/firebase-release.png)
 
-<a id="figura-202"></a>
+<a id="figura-207"></a>
 
-**Figura 202**
+**Figura 207**
 
 *Vínculo de invitación del grupo optiflow-testers*
 
 ![Vínculo de invitación del grupo optiflow-testers](assets/cap4/sprint2/revision-20261111/firebase-invite-link.png)
 
-<a id="figura-203"></a>
+<a id="figura-208"></a>
 
-**Figura 203**
+**Figura 208**
 
 *Grupo optiflow-testers con cuatro verificadores*
 
@@ -2179,15 +2179,15 @@ flutter test
 flutter build apk --release --dart-define="API_BASE_URL=<URL-compatible-del-backend>"
 ```
 
-La Tabla 130 identifica el contrato que ya utiliza el cliente actual. La comprobación de distribución relaciona ese código con la versión instalada.
+La Tabla 132 identifica el contrato que ya utiliza el cliente actual. La comprobación de distribución relaciona ese código con la versión instalada.
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
-La Tabla 136 muestra los commits sin merge desde el 09/10/2026 en cada rama; cada fila indica hasta qué fecha se contó. Los autores aparecen con su nombre de GitHub.
+La Tabla 138 muestra los commits sin merge desde el 09/10/2026 en cada rama; cada fila indica hasta qué fecha se contó. Los autores aparecen con su nombre de GitHub.
 
-<a id="tabla-136"></a>
+<a id="tabla-138"></a>
 
-**Tabla 136**
+**Tabla 138**
 
 *Contribuciones registradas hasta el 11/11/2026*
 
@@ -2205,41 +2205,41 @@ La Tabla 136 muestra los commits sin merge desde el 09/10/2026 en cada rama; cad
 
 Los 88 commits del backend abarcan seguridad, inventario, pagos, mensajería, reportes, pruebas y documentación. Entre los últimos cambios están los PR #22 y #23, que corrigen el tratamiento de errores y el acceso del personal a las citas, y el PR #30, que invalida los tokens del personal desactivado. La Landing Page se publica con GitHub Pages; Flutter tiene tres commits en `main`. Los 45 commits de la aplicación Kotlin cubren la conexión con la API, la organización por capas, los menús por rol, el mapa, el escáner, el probador, las notificaciones, el modo sin conexión y la firma del release.
 
-Las Figuras 204, 205, 206 y 207 muestran los paneles de contribuciones de [backend](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/graphs/contributors), [Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/graphs/contributors), [Landing Page](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/graphs/contributors) y [aplicación Kotlin](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/graphs/contributors). Las tres primeras se capturaron el 10/11/2026 y la de la aplicación Kotlin, el 11/11/2026. Los gráficos muestran los últimos tres meses sin merges, por eso sus totales no coinciden con los de la Tabla 136.
+Las Figuras 209, 210, 211 y 212 muestran los paneles de contribuciones de [backend](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/graphs/contributors), [Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/graphs/contributors), [Landing Page](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/graphs/contributors) y [aplicación Kotlin](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/graphs/contributors). Las tres primeras se capturaron el 10/11/2026 y la de la aplicación Kotlin, el 11/11/2026. Los gráficos muestran los últimos tres meses sin merges, por eso sus totales no coinciden con los de la Tabla 138.
 
-<a id="figura-204"></a>
+<a id="figura-209"></a>
 
-**Figura 204**
+**Figura 209**
 
 *GitHub Insights: contribuciones al backend develop*
 
 ![GitHub Insights: contribuciones al backend develop](assets/cap4/sprint2/revision-20261110/backend-contributors.png)
 
-<a id="figura-205"></a>
+<a id="figura-210"></a>
 
-**Figura 205**
+**Figura 210**
 
 *GitHub Insights: contribuciones al cliente Flutter main*
 
 ![GitHub Insights: contribuciones al cliente Flutter main](assets/cap4/sprint2/revision-20261110/flutter-contributors.png)
 
-<a id="figura-206"></a>
+<a id="figura-211"></a>
 
-**Figura 206**
+**Figura 211**
 
 *GitHub Insights: contribuciones a la Landing Page main*
 
 ![GitHub Insights: contribuciones a la Landing Page main](assets/cap4/sprint2/revision-20261110/landing-contributors.png)
 
-<a id="figura-207"></a>
+<a id="figura-212"></a>
 
-**Figura 207**
+**Figura 212**
 
 *GitHub Insights: contribuciones a la aplicación Kotlin develop, 11/11/2026*
 
 ![GitHub Insights: contribuciones a la aplicación Kotlin develop, 11/11/2026](assets/cap4/sprint2/revision-20261111/mobile-contributors.png)
 
-El backend y la aplicación Kotlin están publicados y probados. El cliente Flutter termina de conectarse a la API `/api/v1` según la Tabla 130.
+El backend y la aplicación Kotlin están publicados y probados. El cliente Flutter termina de conectarse a la API `/api/v1` según la Tabla 132.
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -2249,11 +2249,11 @@ El Sprint 3 reúne el cierre de TB2 de OptiFlow. Se mantiene la experiencia de p
 
 #### 4.2.3.1. Sprint Planning 3
 
-La Tabla 137 registra la planificación del cierre. Las horas son estimaciones del trabajo; los resultados se verifican mediante código, pruebas, capturas y sesiones de validación.
+La Tabla 139 registra la planificación del cierre. Las horas son estimaciones del trabajo; los resultados se verifican mediante código, pruebas, capturas y sesiones de validación.
 
-<a id="tabla-137"></a>
+<a id="tabla-139"></a>
 
-**Tabla 137**
+**Tabla 139**
 
 *Sprint Planning 3*
 
@@ -2277,11 +2277,11 @@ La Tabla 137 registra la planificación del cierre. Las horas son estimaciones d
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
-La Tabla 138 conserva la división de responsabilidades del plan. L identifica a quien coordina el aspecto y C a quienes colaboran o revisan los cambios.
+La Tabla 140 conserva la división de responsabilidades del plan. L identifica a quien coordina el aspecto y C a quienes colaboran o revisan los cambios.
 
-<a id="tabla-138"></a>
+<a id="tabla-140"></a>
 
-**Tabla 138**
+**Tabla 140**
 
 *Líderes y colaboradores del Sprint 3*
 
@@ -2297,13 +2297,13 @@ La coordinación de idiomas y accesibilidad se distribuye además por producto: 
 
 #### 4.2.3.3. Sprint Backlog 3
 
-La Tabla 139 reúne las 23 tareas del plan TB2. Las estimaciones suman 170 horas: Atoche, 36; Becerra, 36; Celis, 34; Morocho, 32; y Quispe, 32. El alcance funcional se relaciona con US01–US21; las tareas de documentación y publicación se registran como actividades adicionales.
+La Tabla 141 reúne las 23 tareas del plan TB2. Las estimaciones suman 170 horas: Atoche, 36; Becerra, 36; Celis, 34; Morocho, 32; y Quispe, 32. El alcance funcional se relaciona con US01–US21; las tareas de documentación y publicación se registran como actividades adicionales.
 
 **To-do:** tarea planificada. **In-Process:** trabajo iniciado. **To-Review:** existen avances para contrastar con sus criterios. **Done:** los criterios y la evidencia de cierre están comprobados.
 
-<a id="tabla-139"></a>
+<a id="tabla-141"></a>
 
-**Tabla 139**
+**Tabla 141**
 
 *Sprint Backlog 3*
 
@@ -2484,6 +2484,64 @@ Desde el cliente Kotlin en `feature/registration-terms`, commit `77b9447`:
 ./gradlew :app:assembleLocalDebug
 ```
 
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+**Resumen del sprint.** El Sprint 3 cierra el incremento que se presenta en el Release Review del TB2. Su alcance está en el Sprint Backlog 3 (4.2.3.3). Frente al Sprint 2, [COMPLETAR: resumen de 3 a 5 líneas de lo que se terminó y de lo que quedó fuera, tomado de 4.2.3.3 y de los commits]. Entre las mejoras de este sprint están el idioma de la Landing Page (inglés por defecto y español es-419) y la aceptación de los términos y condiciones al registrarse [COMPLETAR: quitar lo que no se terminó].
+
+**Video de navegación del Sprint 3:** [COMPLETAR: enlace de OneDrive, abierto y verificado]. **Duración:** [COMPLETAR: mm:ss]. **Recorrido:** [COMPLETAR: minuto de la búsqueda de ópticas, del inicio de sesión y de la reserva, y de las vistas del personal].
+
+**Web Services.** El servicio publicado en Render ejecuta el commit `[COMPLETAR: SHA corto]` de `develop`. La Figura 213 muestra su Swagger UI, capturado el [COMPLETAR: dd/mm/2026].
+
+<a id="figura-213"></a>
+
+**Figura 213**
+
+*Swagger UI del backend publicado en Render, Sprint 3*
+
+![Swagger UI del backend publicado en Render, Sprint 3](assets/cap4/sprint3/swagger-render.png)
+
+**Aplicación Android (Kotlin).** La versión [COMPLETAR: x.y (n)], firmada para release desde `develop` (`[COMPLETAR: SHA]`), se instaló en [COMPLETAR: modelo del celular] y se conectó al backend de Render. Las vistas finales de cada rol se muestran en 4.2.2.6 [COMPLETAR: agregar aquí las capturas de las pantallas que cambiaron en el sprint, si las hay].
+
+**Aplicación Flutter.** La versión [COMPLETAR: x.y.z+n] (`[COMPLETAR: SHA]`) usa las rutas de `/api/v1`, inicia sesión con el formato de sesión actual y envía el encabezado `Authorization: Bearer` en las operaciones protegidas. Muestra pantallas distintas para el paciente y para el personal, que se probaron con cuentas separadas en [COMPLETAR: modelo del celular].
+
+**Landing Page.** Las Figuras 214 y 215 muestran la Landing Page del commit `[COMPLETAR: SHA]`. La primera la muestra en escritorio y en inglés, su idioma por defecto (`lang="en"`); la segunda, en ancho de celular y en español es-419 después de usar el selector de idioma. Los textos están en archivos de traducción, uno por idioma.
+
+<a id="figura-214"></a>
+
+**Figura 214**
+
+*Landing Page en inglés abierta en escritorio, Sprint 3*
+
+![Landing Page en inglés abierta en escritorio](assets/cap4/sprint3/landing%20english.png)
+
+<a id="figura-215"></a>
+
+**Figura 215**
+
+*Landing Page en español es-419 abierta en ancho de celular, Sprint 3*
+
+![Landing Page en español es-419 abierta en ancho de celular](assets/cap4/sprint3/landing-mobile-spanish.png)
+
+##### Términos y condiciones
+
+Los términos y condiciones se publican como una página enlazada desde el pie de la Landing Page (Figura 217) y se muestran en el registro de las aplicaciones mediante una casilla obligatoria (Figura 216). Su redacción considera la protección de los datos personales y de los datos sensibles de salud según la Ley 29733 (Congreso de la República del Perú, 2011) y los principios de conducta profesional del código de ética de la ACM (Association for Computing Machinery, 2018). El contenido se explica en [COMPLETAR: sección «Ética y responsabilidad» del informe].
+
+<a id="figura-216"></a>
+
+**Figura 216**
+
+*Registro con términos y condiciones, aplicación [COMPLETAR: Kotlin o Flutter]*
+
+![Registro con términos y condiciones en la aplicación](assets/cap4/sprint3/terminos%20y%20condiciones%20app.png)
+
+<a id="figura-217"></a>
+
+**Figura 217**
+
+*Pie de la Landing Page con el enlace a la página de términos y condiciones*
+
+![Pie de la Landing Page con el enlace a términos y condiciones](assets/cap4/sprint3/pie%20de%20pagina.png)
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 La documentación OpenAPI 3.1 de `develop` en `05e61d2` contiene **71 operaciones sobre 61 rutas** bajo `/api/v1`. Se contaron el 29/11/2026 en la especificación que genera el backend local. Frente a las 70 operaciones del Sprint 2 (4.2.2.7) se agrega `PATCH /api/v1/patients/{patientId}`, y no se elimina ninguna. La especificación está guardada como [OpenAPI de 05e61d2](assets/cap4/sprint3/a2/openapi-local-05e61d2.json) y se puede abrir en [Swagger UI en Render](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html).
@@ -2540,14 +2598,56 @@ La Tabla 149 muestra los commits del Sprint 3 que cambiaron la API documentada.
 |---|---|---|---|---|---|
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End) | `develop` | [366a4b2](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/commit/366a4b2c1db1b5fd67f76be353b56fbd10ec12e4) | `feat: add patient profile update endpoint` | Agrega `PATCH /api/v1/patients/{patientId}` y el esquema `UpdatePatientProfileRequest`. | 12/11/2026 |
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End) | `develop` | [b044248](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/commit/b0442481faba7545a6e981f757bb650db3ff3c56) | `feat: allow sales advisor to cancel appointments` | Amplía los roles autorizados en `PATCH /api/v1/appointments/{id}/status`. | 12/11/2026 |
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Las evidencias de GitHub Pages, Render y Firebase App Distribution del Sprint 1 están en 4.2.1.8 y las del Sprint 2, en 4.2.2.8. Para el Sprint 3 se indica el commit o la versión final que tiene publicada cada producto en el Release Review.
+
+La Tabla 142 muestra la versión de cada producto y dónde está publicada.
+
+<a id="tabla-142"></a>
+
+**Tabla 142**
+
+*Versión publicada de cada producto en el Sprint 3*
+
+| Producto | Revisión de código | Resultado | Despliegue Sprint 3 |
+|---|---|---|---|
+| Landing Page | `main`, `[COMPLETAR: SHA]`. | [COMPLETAR: enlace de la ejecución del workflow y su resultado]. | Publicada en GitHub Pages; capturas en las Figuras 218 y 219. |
+| Backend | `develop`, `[COMPLETAR: SHA]`. | [COMPLETAR: número] pruebas aprobadas, [COMPLETAR: enlace de la CI] y [COMPLETAR: número] operaciones documentadas. | `[COMPLETAR: SHA]` activo en Render; Swagger publicado en la Figura 213. |
+| Android/Kotlin | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y (n)]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+| Flutter | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y.z+n]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+
+##### Publicación de la Landing Page
+
+La ejecución [COMPLETAR: número y enlace] del workflow `Deploy static content to Pages` se inició el [COMPLETAR: dd/mm/2026 y hora] para `main` y el commit `[COMPLETAR: SHA]`, y terminó con `[COMPLETAR: resultado]`. La Figura 218 muestra la ejecución. La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-OptiFlow-landing-page/) estaba en línea el [COMPLETAR: dd/mm/2026]; la Figura 219 es una captura de esa URL.
+
+<a id="figura-218"></a>
+
+**Figura 218**
+
+*Workflow de GitHub Pages del commit del Sprint 3 completado correctamente*
+
+![Workflow de GitHub Pages del commit del Sprint 3 completado correctamente](assets/cap4/sprint3/workflow-pages.png)
+
+<a id="figura-219"></a>
+
+**Figura 219**
+
+*Landing Page pública de OptiFlow, Sprint 3*
+
+![Landing Page pública de OptiFlow](assets/cap4/sprint3/landing%20URL.png)
+
+##### Despliegue del backend en Render
+
+Todo el backend se ejecuta en Render: el servicio con el commit `[COMPLETAR: SHA]` de `develop` y su base de datos PostgreSQL. La documentación de la API se publica con Swagger UI en [https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html) y contiene [COMPLETAR: número] operaciones; la Figura 213 la muestra publicada en esa dirección.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-La Tabla 140 resume la actividad sin merges incluida en las ramas de referencia entre el 13/11/2026 y el 29/11/2026, después de AV2. Los recuentos proceden del historial de cada repositorio; no equivalen a horas ni a historias aceptadas.
+La Tabla 143 resume la actividad sin merges incluida en las ramas de referencia entre el 13/11/2026 y el 29/11/2026, después de AV2. Los recuentos proceden del historial de cada repositorio; no equivalen a horas ni a historias aceptadas.
 
-<a id="tabla-140"></a>
+<a id="tabla-143"></a>
 
-**Tabla 140**
+**Tabla 143**
 
 *Actividad registrada después de AV2, corte del 29/11/2026*
 
@@ -2561,11 +2661,11 @@ La Tabla 140 resume la actividad sin merges incluida en las ramas de referencia 
 | Logix-OptiFlow-Back-End | `develop` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
 | Logix-OptiFlow-landing-page | `main` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
 
-Las Figuras 208, 209, 210 y 211 conservan los paneles públicos de GitHub de Report, Flutter, backend y Landing, capturados el 29/11/2026. Cada panel muestra su propio periodo y rama; por ello, sus totales pueden incluir actividad anterior al intervalo de la Tabla 140.
+Las Figuras 220, 221, 222 y 223 conservan los paneles públicos de GitHub de Report, Flutter, backend y Landing, capturados el 29/11/2026. Cada panel muestra su propio periodo y rama; por ello, sus totales pueden incluir actividad anterior al intervalo de la Tabla 143.
 
-<a id="figura-208"></a>
+<a id="figura-220"></a>
 
-**Figura 208**
+**Figura 220**
 
 *GitHub Insights del repositorio Logix-OptiFlow-Report, 29/11/2026*
 
@@ -2573,9 +2673,9 @@ Las Figuras 208, 209, 210 y 211 conservan los paneles públicos de GitHub de Rep
 
 [Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/graphs/contributors).
 
-<a id="figura-209"></a>
+<a id="figura-221"></a>
 
-**Figura 209**
+**Figura 221**
 
 *GitHub Insights del repositorio Logix-OptiFlow-Flutter, 29/11/2026*
 
@@ -2583,9 +2683,9 @@ Las Figuras 208, 209, 210 y 211 conservan los paneles públicos de GitHub de Rep
 
 [Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/graphs/contributors).
 
-<a id="figura-210"></a>
+<a id="figura-222"></a>
 
-**Figura 210**
+**Figura 222**
 
 *GitHub Insights del repositorio Logix-OptiFlow-Back-End, 29/11/2026*
 
@@ -2593,9 +2693,9 @@ Las Figuras 208, 209, 210 y 211 conservan los paneles públicos de GitHub de Rep
 
 [Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/graphs/contributors).
 
-<a id="figura-211"></a>
+<a id="figura-223"></a>
 
-**Figura 211**
+**Figura 223**
 
 *GitHub Insights del repositorio Logix-OptiFlow-landing-page, 29/11/2026*
 
@@ -2670,7 +2770,7 @@ Después de cada reserva se revisa que la cita exista en el backend. En el histo
 
 En cada sesión se anota la aplicación usada, la versión del APK, el dispositivo y el commit del backend. Si se evalúa Flutter, se instala y se recorre por separado de Kotlin.
 
-Se consideran entre tres y cinco participantes de cada segmento. En el registro de cada participante se anotan nombres y apellidos, edad, distrito, fecha, versión y dispositivo, enlace del video, inicio y duración, captura representativa y resumen de sus comentarios. Sus observaciones se comparan con los problemas de usabilidad ya encontrados y se vuelven a revisar en la versión corregida.
+Se consideran dos participantes de cada segmento como mínimo. En el registro de cada participante se anotan nombres y apellidos, edad, distrito, fecha, versión y dispositivo, enlace del video, inicio y duración, captura representativa y resumen de sus comentarios. Sus observaciones se comparan con los problemas de usabilidad ya encontrados y se vuelven a revisar en la versión corregida.
 
 **Cliente, versión y dispositivo usados en AV2:** aplicación Android/Kotlin, versión 1.0 (1), commit `22bf023`, instalada desde Firebase App Distribution en celulares Android y conectada al backend `71ed60c` en Render. El cliente Flutter no se utilizó en las sesiones de AV2.
 
@@ -2680,11 +2780,11 @@ Se consideran entre tres y cinco participantes de cada segmento. En el registro 
 
 Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). En AV2, cada sesión se registra con la aplicación y la versión que se probaron.
 
-**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 212 es una captura de ese video.
+**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 224 es una captura de ese video.
 
-<a id="figura-212"></a>
+<a id="figura-224"></a>
 
-**Figura 212**
+**Figura 224**
 
 *Captura del video de las entrevistas de validación anteriores*
 
@@ -2692,65 +2792,65 @@ Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-
 
 #### Registro de sesiones de AV2
 
-La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 141 registra los datos del participante, la versión evaluada y el video de cada sesión.
+La validación contempla dos entrevistas por segmento, dos con pacientes y dos con personal de óptica. La Tabla 144 registra los datos del participante, la versión evaluada y el video de cada sesión.
 
-<a id="tabla-141"></a>
+<a id="tabla-144"></a>
 
-**Tabla 141**
+**Tabla 144**
 
 *Registro de entrevistas de validación de AV2*
 
 | ID | Segmento | Nombre y apellidos | Edad | Distrito                      | Fecha      | Versión / dispositivo | URL del video                                                                                               | Inicio y duración     | Resumen de tareas y comentarios                                                                      | Captura del cuadro de video |
 |---|---|--------------------|------|-------------------------------|------------|-----------------------|-------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------|-----------------------------|
-| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 215](#figura-215)   |
-| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 214](#figura-214)   |
-| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 213](#figura-213)   |
-| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 216](#figura-216)   |
+| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video V2-P01](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 227](#figura-227)   |
+| V2-P02 | Paciente | Ana Córdoba        | 47   | Villa María del Triunfo, Lima | 25/11/2026 | Android / Móvil       | [Video V2-P02](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo algunas dificultades para navegar entre las pantallas de la aplicación. | [Figura 226](#figura-226)   |
+| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video V2-S01](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 225](#figura-225)   |
+| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video V2-S02](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 228](#figura-228)   |
 
 
 **Capturas de los cuadros de video de AV2:**
 
-<a id="figura-213"></a>
+<a id="figura-225"></a>
 
-**Figura 213**
+**Figura 225**
 
-*Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
+*Captura del video de la entrevista V2-S01 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 1](assets/cap4/entrevistas/entrevista_1.jpg)
 
-<a id="figura-214"></a>
+<a id="figura-226"></a>
 
-**Figura 214**
+**Figura 226**
 
-*Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
+*Captura del video de la entrevista V2-P02 de AV2 (Ana Córdoba - Paciente)*
 
 ![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
 
-<a id="figura-215"></a>
+<a id="figura-227"></a>
 
-**Figura 215**
+**Figura 227**
 
-*Captura del video de la entrevista 2 de AV2 (Juan Pablo - Paciente)*
+*Captura del video de la entrevista V2-P01 de AV2 (Juan Pablo - Paciente)*
 
 ![Entrevista 2](assets/cap4/entrevistas/entrevista_2.jpg)
 
-<a id="figura-216"></a>
+<a id="figura-228"></a>
 
-**Figura 216**
+**Figura 228**
 
-*Captura del video de la entrevista 2 de AV2 (Mauro Barreto - Personal de óptica)*
+*Captura del video de la entrevista V2-S02 de AV2 (Mauro Barreto - Personal de óptica)*
 
-![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_op2.jpg)
+![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_2_optica.jpg)
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 142 y 143 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
+La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 145 y 146 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
 
 #### OptiFlow - Pacientes
 
-<a id="tabla-142"></a>
+<a id="tabla-145"></a>
 
-**Tabla 142**
+**Tabla 145**
 
 *Evaluación heurística de la experiencia del paciente*
 
@@ -2769,9 +2869,9 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 
 #### OptiFlow - Personal de óptica
 
-<a id="tabla-143"></a>
+<a id="tabla-146"></a>
 
-**Tabla 143**
+**Tabla 146**
 
 *Evaluación heurística de la experiencia del personal de óptica*
 
@@ -2798,11 +2898,11 @@ El probador virtual se integró primero en Android. La aplicación Kotlin usa `c
 
 ### 4.4.1. Alternativas evaluadas
 
-Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 140 resume los criterios revisados en la documentación de cada una.
+Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 147 resume los criterios revisados en la documentación de cada una.
 
-<a id="tabla-140"></a>
+<a id="tabla-147"></a>
 
-**Tabla 140**
+**Tabla 147**
 
 *Comparación de alternativas para la detección del rostro en el probador virtual*
 
@@ -2817,11 +2917,11 @@ Se compararon tres opciones de Google para ubicar una montura sobre el rostro. L
 
 ### 4.4.2. Spike Story
 
-La Tabla 141 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
+La Tabla 148 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
 
-<a id="tabla-141"></a>
+<a id="tabla-148"></a>
 
-**Tabla 141**
+**Tabla 148**
 
 *Spike Story de la detección de rostros en iOS*
 
@@ -2836,11 +2936,11 @@ La Tabla 141 presenta la Spike Story que guió la investigación, con su context
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
 
-La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 142 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
+La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 149 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
 
-<a id="tabla-142"></a>
+<a id="tabla-149"></a>
 
-**Tabla 142**
+**Tabla 149**
 
 *Hallazgos de la investigación y cambios aplicados*
 
@@ -2852,11 +2952,11 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 | Diagnóstico en el celular | Los errores del detector se descartaban sin registro, por lo que no se sabía por qué no aparecía el rostro. | Se agregó el modo `--dart-define=TRYON_DEBUG=true`, que muestra los cuadros analizados, los rostros vistos, los fallos seguidos, el tamaño, formato y rotación del cuadro y el último error. Tras quince fallos seguidos, `onDetectorError` avisa a la pantalla. |
 | Simulador de iOS | El simulador no tiene cámara, así que la prueba exige un iPhone físico. | El README del repositorio indica que el probador avisa que no está disponible en el simulador. |
 
-**Registro personal de aprendizaje.** La Tabla 143 resume las actividades, los errores y las fuentes de la investigación.
+**Registro personal de aprendizaje.** La Tabla 150 resume las actividades, los errores y las fuentes de la investigación.
 
-<a id="tabla-143"></a>
+<a id="tabla-150"></a>
 
-**Tabla 143**
+**Tabla 150**
 
 *Registro de aprendizaje de la feature autónoma*
 
@@ -2864,35 +2964,35 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 |---|---|---|---|
 | 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
 | 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
-| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 213](#figura-213)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 229](#figura-229)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
 | 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
 
 ### 4.4.4. Integración y pruebas
 
-El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 144.
+El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 151.
 
-<a id="tabla-144"></a>
+<a id="tabla-151"></a>
 
-**Tabla 144**
+**Tabla 151**
 
 *Pruebas del probador virtual en dispositivos físicos*
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 229](#figura-229) y [218](#figura-230) |
 | Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
 
-<a id="figura-213"></a>
+<a id="figura-229"></a>
 
-**Figura 213**
+**Figura 229**
 
 *Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
 
 <img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
 
-<a id="figura-214"></a>
+<a id="figura-230"></a>
 
-**Figura 214**
+**Figura 230**
 
 *Aplicación Logix OptiFlow instalada en el iPhone de prueba*
 
@@ -2900,3 +3000,33 @@ El cambio se integró en `develop` con el PR #17, en la revisión [231e941](http
 
 *Nota.* Capturas propias tomadas en el iPhone de Quispe Llacsahuanga, César Augusto, con la revisión que incluye el commit 81edf5d.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
+## 4.5. Ética y responsabilidad profesional
+
+OptiFlow maneja información de salud visual de pacientes y datos comerciales de ópticas, por lo que cada decisión sobre cómo se guarda, quién la ve y qué se promete al usuario tiene un componente ético además del técnico. El equipo redactó los términos y condiciones del [Anexo N](Anexos.md#anexo-n-términos-y-condiciones-de-optiflow) tomando como referencia el Código de Ética y Conducta Profesional de la ACM (Association for Computing Machinery, 2018), el Código de Ética del IEEE (IEEE, 2020), el Código de Ética del Colegio de Ingenieros del Perú (Colegio de Ingenieros del Perú, s. f.) y la Ley N.° 29733 con su reglamento (Congreso de la República del Perú, 2011, Ministerio de Justicia y Derechos Humanos, 2024). La Tabla 152 relaciona cada principio con la decisión del producto que lo refleja.
+
+<a id="tabla-152"></a>
+
+**Tabla 152**
+
+*Principios éticos y legales aplicados en OptiFlow*
+
+| Fuente y principio | Decisión de OptiFlow | Dónde se aplica |
+| --- | --- | --- |
+| ACM 1.6, respetar la privacidad | Se recogen solo los datos necesarios para la cita, la receta y el pedido, y no se venden ni se usan para publicidad | Anexo N, sección 3 |
+| ACM 1.7, respetar la confidencialidad | La historia clínica y la receta solo las ven el paciente y el personal con rol autorizado | Permisos de la Tabla 50 y Anexo N, sección 4 |
+| ACM 1.3, ser honesto y confiable | Los términos y la ficha de Google Play describen solo funciones disponibles, y aclaran que el probador virtual es una referencia | Anexo N, sección 6, y Tablas 101 y 102 |
+| ACM 2.9, diseñar sistemas seguros | El backend exige token Bearer y responde HTTP 403 cuando el rol no tiene permiso | `SecurityConfiguration` (2.6.1.4) |
+| IEEE I.1, priorizar la salud y el bienestar del público y proteger la privacidad | La responsabilidad clínica queda en el optómetra y OptiFlow no emite diagnósticos ni recetas | Anexo N, sección 6 |
+| IEEE I.5, ser realista al presentar afirmaciones | Los textos de la Landing Page y de la tienda no prometen resultados clínicos | Tablas 101 y 102 |
+| CIP, anteponer el interés público y guardar reserva de la información del cliente | El acceso a datos de pacientes se limita a la óptica que los atiende | Tabla 50 y Anexo N, sección 5 |
+| Ley 29733, consentimiento | El registro no avanza si la persona no marca la aceptación de los términos | Pantalla de registro de la aplicación Flutter |
+| Ley 29733, datos sensibles | La información de salud visual se trata como dato sensible con consentimiento expreso | Anexo N, sección 4 |
+| Ley 29733, derechos ARCO | El paciente corrige sus datos en Mi Perfil y presenta las demás solicitudes en su óptica o por la Landing Page | Anexo N, sección 3 |
+
+El consentimiento es la decisión más visible para el paciente. En la aplicación Flutter, el formulario de registro muestra la casilla `AuthTermsRow` con enlaces a los "Términos de Servicio" y a la "Política de Privacidad", y el `SessionViewModel` impide crear la cuenta si la casilla no está marcada, mostrando el mensaje "Acepta los Términos de Servicio para continuar.". De este modo la aceptación queda como un acto del usuario y no como un supuesto. Si bien la aplicación ya exige esa aceptación, el backend todavía no guarda qué versión de los términos aceptó cada paciente, por lo que el equipo registró como tarea pendiente agregar la versión y la fecha de aceptación al recurso `Patient`, para que de esa forma OptiFlow pueda demostrar qué condiciones regían cuando la persona se registró y volver a pedir la aceptación cuando cambie la versión.
+
+El trato de la historia clínica como dato sensible se apoya en el acceso por rol que ya funciona en el backend. Debido a que el optómetra registra la atención, el asesor comercial consulta la receta para cotizar y el técnico solo necesita la orden de trabajo, cada rol recibe únicamente las rutas que su tarea exige, y un paciente solo puede consultar sus propias citas, recetas y pedidos. Esta separación responde al principio 1.7 de la ACM y al deber de reserva que la Ley General de Salud establece sobre la información del acto médico (Congreso de la República del Perú, 1997), para que de este modo un error de configuración en la aplicación no exponga datos de otros pacientes.
+
+Por último, los términos dejan claro qué le corresponde a cada parte. OptiFlow organiza la agenda, la información y el seguimiento, pero la evaluación visual y la receta siguen siendo responsabilidad del profesional de la óptica. Esta aclaración evita que el paciente atribuya a la plataforma una decisión clínica y, por lo tanto, mantiene al equipo dentro de lo que puede garantizar como ingenieros de software, tal como piden los códigos de la ACM, del IEEE y del CIP.

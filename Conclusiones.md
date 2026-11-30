@@ -46,7 +46,7 @@ La Tabla CO1 registra los datos del video y el minuto en que empieza cada sesió
 | Dato | Registro |
 |---|---|
 | Versión de la aplicación / commit | Aplicación Android/Kotlin, versión 1.0 (1), commit `22bf023`; backend `71ed60c` en Render. |
-| Dispositivo y sistema operativo | Celular Android (registro "Android / Móvil" de la [registro por participante](Capitulo4.md#432-registro-de-entrevistas)). |
+| Dispositivo y sistema operativo | Celular Android (según el [registro por participante](Capitulo4.md#432-registro-de-entrevistas)). |
 | Enlace de distribución | Firebase App Distribution, grupo `optiflow-testers`: [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
 | Videos de validación | Juan Pablo: [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing); Ana Cordoba: [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing); Camila Gutiérrez: [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link); Mauro Barreto: [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a). |
 | Duración total | 54 minutos y 36 segundos, según las duraciones registradas de las cuatro sesiones: 13:00, 14:36, 19:00 y 8:00. |
@@ -91,9 +91,9 @@ Las Tablas CO2 y CO3 utilizan las hipótesis y supuestos de 1.2.2.2 y 1.2.2.3, l
 
 El video presenta OptiFlow como una solución que reúne en un solo lugar la información y los procesos de la atención en ópticas. Muestra las funciones para el paciente —búsqueda de ópticas en un mapa, reserva de citas, pedidos, avisos y prueba virtual de monturas— y para el personal de la óptica —cotizaciones, ventas, inventario, taller y reportes—, además de la seguridad y los servicios en la nube. La captura muestra la búsqueda de ópticas cercanas y la opción de reservar una cita.
 
-<a id="figura-215"></a>
+<a id="figura-231"></a>
 
-**Figura 215**
+**Figura 231**
 
 *Búsqueda de ópticas cercanas y opción de reservar una cita en OptiFlow*
 
@@ -115,9 +115,9 @@ El video presenta OptiFlow como una solución que reúne en un solo lugar la inf
 
 El video empieza con una portada del equipo Logix y sigue con el testimonio de cada uno de los cinco integrantes.
 
-<a id="figura-216"></a>
+<a id="figura-232"></a>
 
-**Figura 216**
+**Figura 232**
 
 *Portada del video About the Team del equipo Logix*
 
