@@ -630,7 +630,7 @@ Comprendí que abrir la cámara no garantiza que el detector pueda leer sus cuad
     <td>
 
 <b>Atoche Gonzales, Nicolas Fernando: AV1</b><br>
-Durante el desarrollo del AV1, reconocí la importancia de mantener un aprendizaje permanente debido a la necesidad de comprender y aplicar herramientas como Lean UX, User Journey Mapping, Empathy Mapping y EventStorming. La revisión de documentación y materiales de apoyo fue necesaria para desarrollar correctamente estas actividades, permitiéndome comprender que en el desarrollo profesional es fundamental continuar adquiriendo nuevos conocimientos y adaptarse a diferentes metodologías de trabajo.<br><br>
+Durante el desarrollo del AV1, reconocí la importancia de mantener un aprendizaje permanente debido a la necesidad de comprender y aplicar herramientas como Lean UX, User Journey Mapping, Empathy Mapping y EventStorming. La revisión de documentación y materiales de apoyo fue necesaria para desarrollar correctamente estas actividades, permitiéndome comprender que en el desarrollo profesional es fundamental continuar adquiriendo nuevos conocimientos y adaptarse a diferentes formas de trabajo.<br><br>
 
 <b>Atoche Gonzales, Nicolas Fernando: TB1</b><br>
 Durante el TB1, reconocí que cada herramienta de control de versiones y de despliegue tiene configuraciones propias que debo revisar en su documentación antes de utilizarlas. Documentar el entorno del proyecto me mostró que necesito actualizar mis conocimientos de forma constante para mantener un flujo de trabajo ordenado en equipo.<br><br>

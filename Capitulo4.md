@@ -1366,7 +1366,7 @@ La disponibilidad de horarios obtenida de Render se observa en la Figura 167.
 
 <img src="assets/cap4/sprint1/deploy-mobile-availability.png" alt="Disponibilidad de horarios" width="300">
 
-Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 148](#figura-146).
+Los horarios de 14:00 y 16:00 coinciden con la respuesta de `GET /api/v1/optical-stores/{id}/time-slots` de la [Figura 148](#figura-148).
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
@@ -2924,6 +2924,8 @@ La validación contempla dos entrevistas por segmento, dos con pacientes y dos c
 
 ![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_2_optica.jpg)
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 4.3.3. Evaluaciones según heurísticas
 
 La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 152 y 153 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
@@ -2978,6 +2980,8 @@ Como feature de aprendizaje autónomo se eligió la detección de rostros en el 
 
 El probador virtual se integró primero en Android. La aplicación Kotlin usa `com.google.mlkit:face-detection` 16.1.7 desde el Sprint 2 y el cliente Flutter incorporó el paquete `google_mlkit_face_detection` 1.0.3 con el commit [7131386](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/713138622ec097fc7131252dd32b98faf0f162c1) (26/11/2026, Becerra Ttito, Felix Orlando). En iOS, la cámara se abría pero el detector no devolvía rostros, por lo que la montura no se dibujaba. Quispe Llacsahuanga, César Augusto investigó el problema y lo resolvió en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39), integrado en `develop` con el PR #17 en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026).
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 4.4.1. Alternativas evaluadas
 
 Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 154 resume los criterios revisados en la documentación de cada una.
@@ -2997,6 +3001,8 @@ Se compararon tres opciones de Google para ubicar una montura sobre el rostro. L
 | Experiencia del equipo | Ya se usa en la aplicación Kotlin con la misma lógica de ojos. | Nueva para el equipo. | Nueva para el equipo. |
 | Decisión | **Elegida.** Mantiene la misma lógica en Kotlin y Flutter. | Descartada para este incremento. | Descartada para este incremento. |
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 4.4.2. Spike Story
 
 La Tabla 155 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
@@ -3015,6 +3021,8 @@ La Tabla 155 presenta la Spike Story que guió la investigación, con su context
 | Criterios de aceptación | **Escenario 1:** Detección en iOS. **Dado que** el cliente se ejecuta en un iPhone con cámara frontal, **cuando** el detector procesa los cuadros de la cámara, **entonces** devuelve la posición de ambos ojos del rostro principal.<br><br>**Escenario 2:** Coordenadas consistentes. **Dado que** el detector devuelve los ojos, **cuando** el cliente convierte las coordenadas a la vista de la cámara, **entonces** las posiciones coinciden con el rostro sin giros ni reflejos de más, en iOS y en Android.<br><br>**Escenario 3:** Fallas repetidas. **Dado que** el detector falla en quince cuadros seguidos, **cuando** ocurre la última falla, **entonces** el cliente informa el error una sola vez y deja de esperar el rostro. |
 | Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico con captura; otro integrante revisa e integra el Pull Request (PR #17). |
 | Tiempo asignado | Unas 6 horas, con pausas, el 27/11/2026. |
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
 
@@ -3048,6 +3056,8 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 | 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
 | 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 231](#figura-231)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
 | 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 4.4.4. Integración y pruebas
 
