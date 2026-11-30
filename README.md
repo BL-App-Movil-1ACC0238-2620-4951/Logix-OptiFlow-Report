@@ -26,13 +26,13 @@
 
 <p align="center"><strong>Integrantes</strong></p>
 
-<table align="center">
-  <tr><th>Código</th><th>Apellidos y nombres</th></tr>
-  <tr><td>U20241d317</td><td>Atoche Gonzales, Nicolas Fernando</td></tr>
-  <tr><td>U20211b387</td><td>Becerra Ttito, Felix Orlando</td></tr>
-  <tr><td>U201911249</td><td>Celis Berrospi, Eslander</td></tr>
-  <tr><td>U202411521</td><td>Morocho Pinedo, Mariana</td></tr>
-  <tr><td>U202417405</td><td>Quispe Llacsahuanga, César Augusto</td></tr>
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr><th style="border: none;">Código</th><th style="border: none;">Apellidos y nombres</th></tr>
+  <tr><td style="border: none;">U20241d317</td><td style="border: none;">Atoche Gonzales, Nicolas Fernando</td></tr>
+  <tr><td style="border: none;">U20211b387</td><td style="border: none;">Becerra Ttito, Felix Orlando</td></tr>
+  <tr><td style="border: none;">U201911249</td><td style="border: none;">Celis Berrospi, Eslander</td></tr>
+  <tr><td style="border: none;">U202411521</td><td style="border: none;">Morocho Pinedo, Mariana</td></tr>
+  <tr><td style="border: none;">U202417405</td><td style="border: none;">Quispe Llacsahuanga, César Augusto</td></tr>
 </table>
 
 <br>
