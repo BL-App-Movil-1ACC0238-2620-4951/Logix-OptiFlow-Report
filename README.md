@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img src="assets/UPC_logo_transparente.png" alt="Logo-UPC" width="150"> 
+<img src="assets/UPC_logo_transparente.png" alt="Logo-UPC" width="150">
 
 
 **Universidad Peruana de Ciencias Aplicadas**<br>
@@ -24,7 +24,7 @@ Equipo<br>
 Proyecto<br>
 **OptiFlow**
 
-<br>**Integrantes** 
+<br>**Integrantes**
 
 <div align="center">
     <table style="border: none; border-collapse: collapse;">
@@ -54,19 +54,19 @@ Proyecto<br>
     </tr>
   </table>
 
-  
+
 </div>
 
-**Periodo 202620**  
+**Periodo 202620**
 
 **Noviembre 2026**
 </div>
-</div> 
+</div>
 <div class="page"></div>
 <br>
 
-# Registro de Versiones del Informe 
- 
+# Registro de Versiones del Informe
+
 
 
 El registro de versiones del informe se detalla en la Tabla 1.
@@ -83,6 +83,7 @@ El registro de versiones del informe se detalla en la Tabla 1.
 | AV1 | 17/09/2026 | Atoche Nicolas Fernando <br><br> Becerra Felix Orlando <br><br> Celis Eslander <br><br> Morocho Pinedo Mariana <br><br> Quispe César Augusto | Desarrollo del avance inicial del informe de OptiFlow, incluyendo el análisis de antecedentes y problemática, análisis de competidores, entrevistas y levantamiento de requisitos. Elaboración y priorización de User Stories y Product Backlog. Desarrollo del análisis estratégico del dominio mediante EventStorming, Candidate Context Discovery, Domain Message Flows, Bounded Context Canvases y Context Mapping. Definición de los Bounded Contexts: Search & Booking, Clinical & Commercial, Production & Tracking, Store Management & Inventory y Notification & Loyalty. Desarrollo inicial del diseño táctico de los Bounded Contexts y de la arquitectura de software mediante diagramas C4 de Context, Container y Component. Elaboración de diagramas de diseño de dominio y base de datos para los contextos desarrollados, además de la organización de conclusiones y anexos del informe. |
 | TB1 | 08/10/2026 | Atoche Nicolas Fernando <br><br> Becerra Felix Orlando <br><br> Celis Eslander <br><br> Morocho Pinedo Mariana <br><br> Quispe César Augusto | Corrección de las observaciones del AV1: saltos de página entre capítulos, descripción del Student Outcome, objetivos SMART, referencia de figuras y tablas, detalle del proceso de EventStorming, Domain Message Flows, Bounded Context Canvases, diagrama de contenedores con un único backend y relación entre cotización y venta en Clinical & Commercial. Desarrollo del Capítulo III con las Style Guidelines, la Information Architecture, el wireframe, mock-up y prototipo de la Landing Page, y los wireframes, wireflows y mock-ups de la aplicación móvil. Desarrollo del Capítulo IV con la configuración del entorno, la gestión del código fuente, las guías de estilo, la configuración de despliegue y el Sprint 1: planning, backlog, evidencias de desarrollo, pruebas, ejecución, documentación de los Web Services, despliegue en GitHub Pages, Render y Firebase App Distribution, y colaboración del equipo. Diseño de las entrevistas de validación. Actualización del Student Outcome y de Project Report Collaboration Insights, y aplicación del formato APA 7 a figuras, tablas y bibliografía. |
 | AV2 | 12/11/2026 | Atoche Nicolas Fernando <br><br> Becerra Felix Orlando <br><br> Celis Eslander <br><br> Morocho Pinedo Mariana <br><br> Quispe César Augusto | Corrección de las observaciones del TB1: Domain Message Flows y Context Mapping con las consultas entre contextos, la pasarela de pagos y Firebase Cloud Messaging; EventStorming, Ubiquitous Language y Bounded Context Canvases; diagramas C4 de contexto, contenedores, componentes y despliegue; diagramas de clases y de base de datos alineados con las migraciones de PostgreSQL; diseño táctico de los cinco Bounded Contexts; documentación de los Web Services de la API `/api/v1`; y actualización de las User Stories, el Product Backlog, la Style Guide, la Information Architecture, la Landing Page y los wireframes, wireflows y mock-ups de la aplicación móvil. Desarrollo del Sprint 2 en el Capítulo IV: planning, aspect leaders, backlog y tablero, evidencias de desarrollo, pruebas automatizadas, ejecución de la aplicación Kotlin para pacientes y personal, documentación de los servicios desplegados en Render, despliegue de la Landing Page, el backend y la versión 1.0 en Firebase App Distribution, y colaboración del equipo. Registro de los videos About the Product y About the Team, y actualización de las conclusiones, el Student Outcome y Project Report Collaboration Insights. |
+| TB2 | 29/11/2026, corte técnico | Atoche Gonzales, Nicolas Fernando <br><br> Becerra Ttito, Felix Orlando <br><br> Celis Berrospi, Eslander <br><br> Morocho Pinedo, Mariana <br><br> Quispe Llacsahuanga, César Augusto | Registro del cierre de TB2: planificación del Sprint 3, matriz de líderes y backlog del reparto; Spike de idiomas, Technical Stories y asignación del Product Backlog; internacionalización de Flutter con inglés y español latinoamericano; actualización de las conclusiones y contraste de Lean UX; y registro de contribuciones y aprendizaje por integrante. Las evidencias identifican el código y el entorno revisados. |
 <div style="page-break-after: always;"></div>
 
 <div style="break-before: page; page-break-before: always;"></div>
@@ -271,6 +272,24 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
 
 <div style="break-before: page; page-break-before: always;"></div>
 
+## TB2 – Semana 15
+
+Para el corte técnico del 29/11/2026 se consultó el informe en la revisión `6e2d04a` de `develop`, con 216 commits sin merge en su historial. En esa revisión, el intervalo del 13/11/2026 al 29/11/2026 contiene seis commits: tres de `Patto04`, dos de `THECOMAX` y uno de `user20-bit`, relacionados con las entrevistas y las evidencias de AV2.
+
+En el mismo intervalo, Flutter `develop`, revisión `231e941`, registra 33 commits sin merge: 31 de `Felixb14` y dos de `user20-bit`. El backend y la Landing no registran nuevos commits en las ramas consultadas dentro de ese intervalo. Este recuento corresponde al historial, no a las horas de dedicación ni a la aceptación de historias.
+
+Las tareas de Celis se identifican en los commits de [planificación del Sprint 3](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/9256c253cdf3b63e138a25ceb246aa0d36862774), [Spike y Technical Stories](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/4407e2b416b8776aaeaebbd127b0802c3b18eab7), [conclusiones y resultados](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/commit/124134cdb417c28404dce07a1d62b29409f3494b) e [idiomas de Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36). El backlog, la planificación y las conclusiones se integraron en el informe mediante los PR [#63](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/63), [#64](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/64) y [#65](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/pull/65); los idiomas de Flutter, mediante el [PR #18](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/pull/18). La actualización de versiones y Student Outcome forma parte de esta revisión. Estas integraciones posteriores no se incluyen en el recuento del corte técnico.
+
+La Figura 8 muestra el panel público del informe. El panel conserva el periodo de tres meses seleccionado en GitHub, que es distinto del intervalo posterior a AV2 utilizado en el recuento anterior. El [registro de actividad](assets/commits/tb2-activity-20261129.json) conserva las revisiones y los commits consultados.
+
+<a id="figura-8"></a>
+
+**Figura 8**
+
+*Contribuciones al repositorio del informe, captura del 29/11/2026*
+
+![GitHub Insights del informe para el corte TB2](assets/commits/tb2-report-insights-20261129.png)
+
 # Tabla de Contenidos
 
 - [Student Outcome](#student-outcome)
@@ -316,6 +335,8 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
   - [2.4.1. User Stories](Capitulo2.md#241-user-stories)
   - [2.4.2. Impact Mapping](Capitulo2.md#242-impact-mapping)
   - [2.4.3. Product Backlog](Capitulo2.md#243-product-backlog)
+  - [2.4.4. Spike Stories](Capitulo2.md#244-spike-stories)
+  - [2.4.5. Technical Stories](Capitulo2.md#245-technical-stories)
 
 - [2.5. Strategic-Level Domain-Driven Design](Capitulo2.md#25-strategic-level-domain-driven-design)
   - [2.5.1. EventStorming](Capitulo2.md#251-eventstorming)
@@ -368,7 +389,7 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
     - [2.6.4.6. Bounded Context Software Architecture Code Level Diagrams](Capitulo2.md#2646-bounded-context-software-architecture-code-level-diagrams)
       - [2.6.4.6.1. Bounded Context Domain Layer Class Diagrams](Capitulo2.md#26461-bounded-context-domain-layer-class-diagrams)
       - [2.6.4.6.2. Bounded Context Database Design Diagram](Capitulo2.md#26462-bounded-context-database-design-diagram)
-      
+
   - [2.6.5. Bounded Context: Notification & Loyalty Context](Capitulo2.md#265-bounded-context-notification--loyalty-context)
     - [2.6.5.1. Domain Layer](Capitulo2.md#2651-domain-layer)
     - [2.6.5.2. Interface Layer](Capitulo2.md#2652-interface-layer)
@@ -410,7 +431,7 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
   - [4.1.2. Source Code Management](Capitulo4.md#412-source-code-management)
   - [4.1.3. Source Code Style Guide & Conventions](Capitulo4.md#413-source-code-style-guide--conventions)
   - [4.1.4. Software Deployment Configuration](Capitulo4.md#414-software-deployment-configuration)
-- [4.2. Landing Page & Mobile Application Implementation](Capitulo4.md#42-landing-page--mobile-application-implementation)
+- [4.2. Landing Page, Services & Applications Implementation](Capitulo4.md#42-landing-page-services--applications-implementation)
   - [4.2.1. Sprint 1](Capitulo4.md#421-sprint-1)
     - [4.2.1.1. Sprint Planning 1](Capitulo4.md#4211-sprint-planning-1)
     - [4.2.1.2. Aspect Leaders and Collaborators](Capitulo4.md#4212-aspect-leaders-and-collaborators)
@@ -431,11 +452,23 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
     - [4.2.2.7. Services Documentation Evidence for Sprint Review](Capitulo4.md#4227-services-documentation-evidence-for-sprint-review)
     - [4.2.2.8. Software Deployment Evidence for Sprint Review](Capitulo4.md#4228-software-deployment-evidence-for-sprint-review)
     - [4.2.2.9. Team Collaboration Insights during Sprint](Capitulo4.md#4229-team-collaboration-insights-during-sprint)
+  - [4.2.3. Sprint 3](Capitulo4.md#423-sprint-3)
+    - [4.2.3.1. Sprint Planning 3](Capitulo4.md#4231-sprint-planning-3)
+    - [4.2.3.2. Aspect Leaders and Collaborators](Capitulo4.md#4232-aspect-leaders-and-collaborators)
+    - [4.2.3.3. Sprint Backlog 3](Capitulo4.md#4233-sprint-backlog-3)
+    - [4.2.3.6. Execution Evidence for Sprint Review](Capitulo4.md#4236-execution-evidence-for-sprint-review)
+    - [4.2.3.8. Software Deployment Evidence for Sprint Review](Capitulo4.md#4238-software-deployment-evidence-for-sprint-review)
+    - [4.2.3.9. Team Collaboration Insights during Sprint](Capitulo4.md#4239-team-collaboration-insights-during-sprint)
 - [4.3. Validation Interviews](Capitulo4.md#43-validation-interviews)
   - [4.3.1. Diseño de entrevistas](Capitulo4.md#431-diseño-de-entrevistas)
   - [4.3.2. Registro de entrevistas](Capitulo4.md#432-registro-de-entrevistas)
   - [4.3.3. Evaluaciones según heurísticas](Capitulo4.md#433-evaluaciones-según-heurísticas)
-- [4.4. Ética y responsabilidad profesional](Capitulo4.md#44-ética-y-responsabilidad-profesional)
+- [4.4. Autonomous Learning Feature](Capitulo4.md#44-autonomous-learning-feature)
+  - [4.4.1. Alternativas evaluadas](Capitulo4.md#441-alternativas-evaluadas)
+  - [4.4.2. Spike Story](Capitulo4.md#442-spike-story)
+  - [4.4.3. Proceso de aprendizaje y hallazgos](Capitulo4.md#443-proceso-de-aprendizaje-y-hallazgos)
+  - [4.4.4. Integración y pruebas](Capitulo4.md#444-integración-y-pruebas)
+- [4.5. Ética y responsabilidad profesional](Capitulo4.md#45-ética-y-responsabilidad-profesional)
 
 
 ## [Conclusiones](Conclusiones.md)
@@ -540,12 +573,46 @@ Durante el TB1, profundicé en conceptos de diseño UX/UI y de Information Archi
 
 <b>Quispe Llacsahuanga, César Augusto: AV2</b><br>
 Durante el AV2, actualicé mis conocimientos sobre diseño táctico y modelado de bases de datos al revisar Search & Booking y los diagramas de base de datos de los contextos según las migraciones del backend. También actualicé las User Stories, el Product Backlog, la Style Guide y la Information Architecture, y preparé los videos About the Product y About the Team.<br><br>
-    </td>
+
+
+<b>Atoche Gonzales, Nicolas Fernando: TB2</b><br>
+Al incorporar el registro de la entrevista de Ana Cordoba, revisé la relación entre los datos del participante, el enlace y la captura. Apliqué lo aprendido para mantener identificada la evidencia de validación del paciente.<br><br>
+
+<b>Becerra Ttito, Felix Orlando: TB2</b><br>
+Organicé el cliente Flutter por contextos, separando APIs, repositorios, casos de uso y ViewModels. Apliqué esa separación a las funciones de clínica, ventas, inventario y seguimiento, y a sus pruebas de regresión.<br><br>
+
+<b>Celis Berrospi, Eslander: TB2</b><br>
+Configuré los recursos ARB de Flutter para en_US y es_419, la preferencia de idioma y el selector en acceso y ajustes. También relacioné la Spike de idiomas, las historias técnicas y la planificación del Sprint 3 con las evidencias del informe.<br><br>
+
+<b>Morocho Pinedo, Mariana: TB2</b><br>
+Incorporé la sesión de Mauro Barreto y registré su observación sobre la selección de días. Relacioné el comentario con el recorrido de reserva y con la revisión de las evidencias de AV2.<br><br>
+
+<b>Quispe Llacsahuanga, César Augusto: TB2</b><br>
+Investigué la diferencia entre los cuadros de cámara de Android e iOS al usar ML Kit. Ajusté el formato y la configuración del detector para que el probador virtual recibiera los rostros detectados en iOS.<br><br>
+
+</td>
     <td>
 <b>AV1:</b><br>
 Durante el desarrollo del AV1, el equipo fortaleció y actualizó sus conocimientos mediante la investigación y aplicación de diferentes métodos, conceptos y herramientas necesarias para analizar y diseñar la solución de software. Se profundizó en temas relacionados con Lean UX, análisis competitivo, entrevistas, Needfinding, especificación de requisitos, Domain-Driven Design y arquitectura de software. La aplicación de estos conocimientos permitió comprender de manera más completa la problemática, las necesidades de los usuarios, los requisitos del sistema y la organización de los diferentes componentes de la solución. De esta manera, el equipo logró complementar los conocimientos adquiridos previamente y aplicarlos de forma práctica en el desarrollo del proyecto.<br><br><b>TB1:</b><br>
 Durante el TB1, el equipo actualizó sus conocimientos sobre diseño UX/UI, arquitectura de información, Scrum, documentación de servicios con OpenAPI y despliegue de productos digitales en GitHub Pages, Render y Firebase App Distribution. Estos conocimientos se aplicaron directamente en el primer incremento de OptiFlow: la Landing Page publicada, el backend desplegado y la aplicación móvil distribuida a los evaluadores.<br><br><b>AV2:</b><br>
-Durante el AV2, el equipo actualizó sus conocimientos sobre modelado de datos en PostgreSQL, seguridad con tokens y roles, pruebas automatizadas, integración de pagos y notificaciones, y distribución de aplicaciones firmadas. Estos conocimientos se aplicaron en el Sprint 2: un backend desplegado en Render con 133 pruebas aprobadas, una aplicación Kotlin para pacientes y personal distribuida mediante Firebase App Distribution y la Landing Page publicada. </td> </tr>
+Durante el AV2, el equipo actualizó sus conocimientos sobre modelado de datos en PostgreSQL, seguridad con tokens y roles, pruebas automatizadas, integración de pagos y notificaciones, y distribución de aplicaciones firmadas. Estos conocimientos se aplicaron en el Sprint 2: un backend desplegado en Render con 133 pruebas aprobadas, una aplicación Kotlin para pacientes y personal distribuida mediante Firebase App Distribution y la Landing Page publicada.
+
+<b>Atoche Gonzales, Nicolas Fernando: TB2</b><br>
+Comprendí que una captura resulta útil cuando identifica la sesión que la produce y permite volver al video para revisar el comentario del usuario.<br><br>
+
+<b>Becerra Ttito, Felix Orlando: TB2</b><br>
+Comprobé que separar las operaciones del servicio de la presentación facilita revisar errores de reserva, permisos y guardado sin mezclar esas reglas con el diseño visual.<br><br>
+
+<b>Celis Berrospi, Eslander: TB2</b><br>
+Comprendí la diferencia entre traducir etiquetas y cambiar los datos de una operación: los roles, estados, identificadores y rutas deben conservar su valor al cambiar el idioma.<br><br>
+
+<b>Morocho Pinedo, Mariana: TB2</b><br>
+Entendí que una recomendación como mejorar la selección de días debe convertirse en una tarea que se pueda repetir y observar en una versión identificada.<br><br>
+
+<b>Quispe Llacsahuanga, César Augusto: TB2</b><br>
+Comprendí que abrir la cámara no garantiza que el detector pueda leer sus cuadros; el formato, la rotación y la configuración de cada plataforma forman parte de la integración.<br><br>
+
+</td> </tr>
 
 <tr>
     <th>Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.</th>
@@ -595,12 +662,46 @@ Durante el TB1, reconocí que integrar la aplicación móvil con el backend exig
 
 <b>Quispe Llacsahuanga, César Augusto: AV2</b><br>
 Durante el AV2, reconocí que los requisitos y el diseño cambian a medida que avanza la implementación. Revisar las historias de usuario y los diagramas de base de datos me mostró que debo actualizar mis conocimientos para mantener la coherencia entre el informe y el producto.<br><br>
-    </td>
+
+
+<b>Atoche Gonzales, Nicolas Fernando: TB2</b><br>
+Al revisar el registro audiovisual reconocí que debo actualizar las evidencias cuando cambia la versión del producto. Mantendré el contraste entre las notas de la entrevista y lo que muestra la grabación.<br><br>
+
+<b>Becerra Ttito, Felix Orlando: TB2</b><br>
+Al integrar nuevas funciones mantuve las pruebas de sesión, permisos y flujos de atención como referencia para revisar los cambios. Reconocí que el soporte móvil exige volver a comprobar cada plataforma.<br><br>
+
+<b>Celis Berrospi, Eslander: TB2</b><br>
+Consulté el mecanismo de generación de Flutter y su fallback para es_419, y contrasté el cambio con la suite de pruebas. Reconocí que el informe también debe actualizarse cuando el cliente supera las limitaciones de una revisión anterior.<br><br>
+
+<b>Morocho Pinedo, Mariana: TB2</b><br>
+Al registrar entrevistas de distintos participantes reconocí que una opinión favorable no demuestra por sí sola la facilidad del recorrido. Seguiré usando las observaciones para elegir qué tareas repetir.<br><br>
+
+<b>Quispe Llacsahuanga, César Augusto: TB2</b><br>
+Contrasté la documentación del detector con el comportamiento del probador en iOS. Reconocí que una dependencia común puede necesitar decisiones distintas según la plataforma y que debo conservar la causa y la solución del problema.<br><br>
+
+</td>
     <td>
 <b>AV1:</b><br>
 Durante el desarrollo del AV1, el equipo reconoció que el aprendizaje permanente es un aspecto fundamental para el desarrollo profesional y para la elaboración de soluciones de software. Las diferentes actividades del proyecto requirieron investigar, revisar documentación y comprender nuevos conceptos relacionados con Lean UX, Needfinding, requisitos, EventStorming, Domain-Driven Design y arquitectura de software. Debido a la variedad y complejidad de los temas desarrollados, cada integrante tuvo que complementar sus conocimientos para cumplir adecuadamente con las actividades asignadas. En conjunto, esta experiencia permitió comprender que el desarrollo de software exige una actualización constante de conocimientos para adaptarse a nuevos métodos, herramientas y desafíos profesionales.<br><br><b>TB1:</b><br>
 Durante el TB1, el equipo reconoció que pasar del diseño a la implementación exige aprender herramientas y tecnologías nuevas en poco tiempo. Las observaciones del docente y los problemas encontrados durante el despliegue mostraron que el aprendizaje permanente es necesario para mejorar los artefactos y entregar un producto funcional.<br><br><b>AV2:</b><br>
-Durante el AV2, el equipo reconoció que mantener la coherencia entre el informe, los diagramas y el código exige revisar cada artefacto cuando cambia la implementación. Las observaciones del TB1 y la integración de servicios externos mostraron que el aprendizaje permanente es necesario para entregar un producto verificable. </td> </tr>
+Durante el AV2, el equipo reconoció que mantener la coherencia entre el informe, los diagramas y el código exige revisar cada artefacto cuando cambia la implementación. Las observaciones del TB1 y la integración de servicios externos mostraron que el aprendizaje permanente es necesario para entregar un producto verificable.
+
+<b>Atoche Gonzales, Nicolas Fernando: TB2</b><br>
+Me propongo conservar una referencia reproducible de cada validación, porque los resultados pierden contexto si solo se presenta una imagen.<br><br>
+
+<b>Becerra Ttito, Felix Orlando: TB2</b><br>
+Continuaré revisando contratos y pruebas antes de extender las vistas para detectar regresiones en la cuenta y en los datos del paciente.<br><br>
+
+<b>Celis Berrospi, Eslander: TB2</b><br>
+Mantendré vinculados el código, las pruebas y las conclusiones del documento; así podré explicar qué cambió y qué evidencia respalda cada resultado.<br><br>
+
+<b>Morocho Pinedo, Mariana: TB2</b><br>
+Seguiré distinguiendo entre la percepción del participante y una medida del resultado, especialmente en los tiempos de reserva y atención.<br><br>
+
+<b>Quispe Llacsahuanga, César Augusto: TB2</b><br>
+Continuaré contrastando las guías con pruebas en dispositivo físico cuando intervengan cámara y procesamiento de imágenes.<br><br>
+
+</td> </tr>
 
 </table>
 

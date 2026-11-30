@@ -25,11 +25,11 @@ Las principales características consideradas para el diseño son:
  **Tipografía**
 
 
-La tipografía de OptiFlow se presenta en la Figura 58.
+La tipografía de OptiFlow se presenta en la Figura 59.
 
-<a id="figura-58"></a>
+<a id="figura-59"></a>
 
-**Figura 58**
+**Figura 59**
 
 *Tipografía de OptiFlow*
 
@@ -62,11 +62,11 @@ Se propone utilizar una tipografía **sans-serif**, debido a que permite una lec
 **Colores**
 
 
-La paleta de colores de OptiFlow se observa en la Figura 59.
+La paleta de colores de OptiFlow se observa en la Figura 60.
 
-<a id="figura-59"></a>
+<a id="figura-60"></a>
 
-**Figura 59**
+**Figura 60**
 
 *Paleta de colores de OptiFlow*
 
@@ -102,11 +102,11 @@ Se considera una paleta compuesta por colores principales, secundarios y colores
 **Botones**
 
 
-Los estilos de botones se muestran en la Figura 60.
+Los estilos de botones se muestran en la Figura 61.
 
-<a id="figura-60"></a>
+<a id="figura-61"></a>
 
-**Figura 60**
+**Figura 61**
 
 *Estilos de botones*
 
@@ -127,11 +127,11 @@ Los botones deben diferenciar claramente las acciones principales de las accione
 **Tarjetas**
 
 
-Los estilos de tarjetas se presentan en la Figura 61.
+Los estilos de tarjetas se presentan en la Figura 62.
 
-<a id="figura-61"></a>
+<a id="figura-62"></a>
 
-**Figura 61**
+**Figura 62**
 
 *Estilos de tarjetas*
 
@@ -161,11 +161,11 @@ Para el personal de la óptica, las tarjetas podrán presentar:
 **Iconografía**
 
 
-La iconografía de la aplicación se observa en la Figura 62.
+La iconografía de la aplicación se observa en la Figura 63.
 
-<a id="figura-62"></a>
+<a id="figura-63"></a>
 
-**Figura 62**
+**Figura 63**
 
 *Iconografía de la aplicación*
 
@@ -202,11 +202,11 @@ Los iconos no deberán utilizarse como único medio para comunicar información 
 **Formularios**
 
 
-Los estilos de formularios se muestran en la Figura 63.
+Los estilos de formularios se muestran en la Figura 64.
 
-<a id="figura-63"></a>
+<a id="figura-64"></a>
 
-**Figura 63**
+**Figura 64**
 
 *Estilos de formularios*
 
@@ -226,11 +226,11 @@ Las validaciones se presentan junto al campo correspondiente y explican cómo co
 **Estados de la interfaz**
 
 
-Los estados visuales de la interfaz se presentan en la Figura 64.
+Los estados visuales de la interfaz se presentan en la Figura 65.
 
-<a id="figura-64"></a>
+<a id="figura-65"></a>
 
-**Figura 64**
+**Figura 65**
 
 *Estados visuales de la interfaz*
 
@@ -264,11 +264,11 @@ Los componentes de OptiFlow deberán contemplar diferentes estados para proporci
 **Diseño responsivo**
 
 
-El diseño responsivo de OptiFlow se observa en la Figura 65.
+El diseño responsivo de OptiFlow se observa en la Figura 66.
 
-<a id="figura-65"></a>
+<a id="figura-66"></a>
 
-**Figura 65**
+**Figura 66**
 
 *Diseño responsivo de OptiFlow*
 
@@ -290,11 +290,11 @@ En las interfaces destinadas al personal de la óptica se podrá aprovechar un e
 **Accesibilidad**
 
 
-Los criterios de accesibilidad de la interfaz se muestran en la Figura 66.
+Los criterios de accesibilidad de la interfaz se muestran en la Figura 67.
 
-<a id="figura-66"></a>
+<a id="figura-67"></a>
 
-**Figura 66**
+**Figura 67**
 
 *Criterios de accesibilidad de la interfaz*
 
@@ -323,11 +323,11 @@ Las guías web de OptiFlow se aplican a la Landing Page publicada desde el repos
 
 **Tokens de color**
 
-Los colores se declaran como variables CSS en `:root` y se redefinen en `:root[data-theme=dark]`, de manera que cada componente usa la variable y no un valor fijo. Debido a ello, el cambio a modo oscuro no requiere estilos por componente. La Figura 67 muestra cada token con su valor en modo claro y, en la esquina, su valor en modo oscuro.
+Los colores se declaran como variables CSS en `:root` y se redefinen en `:root[data-theme=dark]`, de manera que cada componente usa la variable y no un valor fijo. Debido a ello, el cambio a modo oscuro no requiere estilos por componente. La Figura 68 muestra cada token con su valor en modo claro y, en la esquina, su valor en modo oscuro.
 
-<a id="figura-67"></a>
+<a id="figura-68"></a>
 
-**Figura 67**
+**Figura 68**
 
 *Paleta de colores de la Landing Page*
 
@@ -337,11 +337,11 @@ Los colores se declaran como variables CSS en `:root` y se redefinen en `:root[d
 
 **Tipografía**
 
-La Landing Page combina dos familias cargadas desde Google Fonts. Poppins se usa en títulos, botones, menú, precios y etiquetas, mientras que el cuerpo del texto usa Open Sans con ancho condensado al 75 % (`--font-body`). Debido a que la familia condensada se ve más pequeña, el cuerpo sube a 17 px con un interlineado de 1.65, para que de este modo los párrafos se lean sin esfuerzo en el celular. Los títulos usan `clamp()` y crecen con el ancho de la pantalla, como se observa en la escala de la Figura 68.
+La Landing Page combina dos familias cargadas desde Google Fonts. Poppins se usa en títulos, botones, menú, precios y etiquetas, mientras que el cuerpo del texto usa Open Sans con ancho condensado al 75 % (`--font-body`). Debido a que la familia condensada se ve más pequeña, el cuerpo sube a 17 px con un interlineado de 1.65, para que de este modo los párrafos se lean sin esfuerzo en el celular. Los títulos usan `clamp()` y crecen con el ancho de la pantalla, como se observa en la escala de la Figura 69.
 
-<a id="figura-68"></a>
+<a id="figura-69"></a>
 
-**Figura 68**
+**Figura 69**
 
 *Escala tipográfica de la Landing Page*
 
@@ -431,7 +431,7 @@ Los componentes que se repiten son la barra de navegación inferior del paciente
 
 **App Store Optimization (ASO)**
 
-La ficha de OptiFlow en Google Play se redacta para dos búsquedas principales, la del paciente que escribe "óptica cerca" o "examen de la vista" y la del usuario de habla inglesa que escribe "eye exam appointment". Google Play no tiene un campo de palabras clave, por lo que estas se ubican en el título, la descripción corta y la descripción larga. Los límites son de 30 caracteres para el título, 80 para la descripción corta y 4000 para la descripción larga (Google, s. f.-g). La Tabla 101 presenta los textos en español (es-419) y la Tabla 102 en inglés, con el número de caracteres contado sobre el texto final.
+La ficha de OptiFlow en Google Play se redacta para dos búsquedas principales, la del paciente que escribe "óptica cerca" o "examen de la vista" y la del usuario de habla inglesa que escribe "eye exam appointment". Google Play no tiene un campo de palabras clave, por lo que estas se ubican en el título, la descripción corta y la descripción larga. Los límites son de 30 caracteres para el título, 80 para la descripción corta y 4000 para la descripción larga (Google, s. f.-j). La Tabla 101 presenta los textos en español (es-419) y la Tabla 102 en inglés, con el número de caracteres contado sobre el texto final.
 
 <a id="tabla-101"></a>
 

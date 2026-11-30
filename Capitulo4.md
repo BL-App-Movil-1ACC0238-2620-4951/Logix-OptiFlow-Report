@@ -50,7 +50,7 @@ El logo de Android Studio se observa en la Figura 123.
 ![android-studio-logo.png](assets/cap4/ExternalAppsForDesign/android-studio-logo.png)
 
 
-En el Sprint 1 se utilizó como entorno de desarrollo integrado (IDE) del cliente Android/Kotlin. Además, se emplean el Android SDK, Gradle para la gestión de dependencias y la compilación, el Android Emulator para pruebas durante el desarrollo y un dispositivo físico con depuración USB para validar el funcionamiento real de la aplicación. Ese cliente se desarrolla en Kotlin, cuya adopción en proyectos Android resulta costo-efectiva frente a Java sin afectar la calidad percibida por los usuarios (Coppola et al., 2025), y su interfaz se construye con Jetpack Compose (Google, s. f.-d). El proyecto fija una versión mínima del SDK (API 26), porque la evolución de la API de Android genera problemas de compatibilidad que deben controlarse durante el desarrollo (Mahmud et al., 2024).
+En el Sprint 1 se utilizó como entorno de desarrollo integrado (IDE) del cliente Android/Kotlin. Además, se emplean el Android SDK, Gradle para la gestión de dependencias y la compilación, el Android Emulator para pruebas durante el desarrollo y un dispositivo físico con depuración USB para validar el funcionamiento real de la aplicación. Ese cliente se desarrolla en Kotlin, cuya adopción en proyectos Android resulta costo-efectiva frente a Java sin afectar la calidad percibida por los usuarios (Coppola et al., 2025), y su interfaz se construye con Jetpack Compose (Google, s. f.-g). El proyecto fija una versión mínima del SDK (API 26), porque la evolución de la API de Android genera problemas de compatibilidad que deben controlarse durante el desarrollo (Mahmud et al., 2024).
 
 Ruta de descarga: https://developer.android.com/studio
 
@@ -110,17 +110,17 @@ Ruta de referencia: https://miro.com
 
 ##### Flutter y Dart
 
-Para AV2 se incorpora [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). La revisión `0344413` define la versión `1.0.0+1` y exige Dart `>=3.5.0 <4.0.0`. Utiliza `go_router` para las rutas, `provider` para el estado, `http` para las solicitudes y `shared_preferences` para datos locales de sesión y preferencias. Las dependencias se encuentran declaradas en `pubspec.yaml`.
+El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`. La internacionalización se incorporó mediante el [PR #18](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/pull/18), con catálogos ARB, generación de localizaciones y selector persistente de inglés y español latinoamericano.
 
-La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
+La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) (Flutter, s. f.-a) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) (Flutter, s. f.-b) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
 ##### Desarrollo y pruebas de servicios
 
-El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/).
+El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/) (Apache Software Foundation, s. f.).
 
-PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) y [Flyway](https://documentation.red-gate.com/fd).
+PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) (PostgreSQL Global Development Group, s. f.) y [Flyway](https://documentation.red-gate.com/fd) (Redgate, s. f.).
 
-Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/).
+Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin (Cucumber, s. f.) con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/) (JUnit Team, s. f.), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html) (Spring, s. f.), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/) (springdoc, s. f.).
 
 ##### Colaboración y publicación
 
@@ -148,13 +148,13 @@ Los repositorios del proyecto se detallan en la Tabla 109.
 | Landing Page | [Logix-OptiFlow-landing-page](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page) |
 | Web Services | [Logix-OptiFlow-Back-End](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End) |
 | Aplicación Android (Kotlin) | [Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) |
-| Aplicación Flutter (AV2, en desarrollo) | [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter) |
+| Aplicación Flutter (multiplataforma) | [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter) |
 
 El informe utiliza ramas por alcance y Pull Requests hacia `develop`. La revisión del Sprint 2 identifica también los repositorios que publican directamente en `main`, como Flutter y la Landing Page, sin atribuirles un flujo de integración que no consta en el historial.
 
 ##### Flujo de trabajo con GitFlow
 
-Se establece **GitFlow** como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 110 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
+Se establece **GitFlow** (Driessen, 2010) como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 110 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
 
 
 Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 110.
@@ -176,9 +176,9 @@ Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 110.
 
 La política de trabajo establece Pull Requests hacia `develop` para integrar funcionalidades, con revisión de otro integrante antes de incorporarlas. Flutter y la Landing Page mantienen sus historiales publicados en `main`.
 
-Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
+Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) (Conventional Commits, s. f.): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
 
-Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
+Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) (Preston-Werner, s. f.), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
 
 #### 4.1.3. Source Code Style Guide & Conventions
 
@@ -198,8 +198,8 @@ Las guías de estilo por lenguaje se resumen en la Tabla 111.
 
 | Lenguaje | Producto | Guía adoptada |
 |---|---|---|
-| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) |
-| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) |
+| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) (Dart, s. f.) |
+| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) (JetBrains, s. f.) |
 | Java | Web Services | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) |
 | HTML, CSS y JavaScript | Landing Page | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) |
 | Gherkin | Archivos `.feature` de pruebas de aceptación | [Gherkin Conventions for Readable Specifications](https://specflow.org/gherkin/gherkin-conventions-for-readablespecifications/) |
@@ -228,7 +228,7 @@ Las convenciones de nomenclatura se detallan en la Tabla 112.
 
 Las rutas de la API REST identifican recursos y no contienen verbos. Las operaciones usan `GET` para consultar, `POST` para crear, `PUT` para reemplazar y `PATCH` para actualizar parcialmente; los cambios de estado se registran con `PATCH .../status` y los filtros se envían como parámetros de consulta (por ejemplo, `minRating` en `GET /api/v1/optical-stores`), y no forman parte de la ruta. Las respuestas usan los códigos `200`, `201` con el encabezado `Location`, `204`, `400`, `401`, `403`, `404` y `409`, y los errores se devuelven con la estructura `ApiError`. Los reportes se descargan en CSV desde la misma ruta enviando `Accept: text/csv`, y el inicio de sesión se realiza con `POST /api/v1/auth/tokens`, porque crea un token de acceso.
 
-En Flutter se emplean archivos en `snake_case`, clases en `UpperCamelCase` y miembros en `lowerCamelCase`. La revisión separa los modelos, el cliente HTTP, el controlador de estado, las pantallas y los componentes visuales. El cliente debe diferenciar datos de demostración y respuestas de servicio, comunicar errores y adjuntar el token cuando una operación lo requiere. El análisis estático se realiza con `flutter analyze` y las pruebas con `flutter test`.
+En Flutter se emplean archivos en `snake_case`, clases en `UpperCamelCase` y miembros en `lowerCamelCase`. Cada contexto separa dominio, casos de uso, APIs, repositorios y presentación. Las vistas usan los ViewModels y los componentes compartidos; las solicitudes protegidas se realizan a través del cliente HTTP con Bearer. Los textos se gestionan mediante ARB en la rama de idiomas. El análisis se ejecuta con `flutter analyze` y la regresión con `flutter test`.
 
 ##### Organización del código
 
@@ -236,7 +236,7 @@ El backend se organiza en Domain, Application, Interface e Infrastructure por co
 
 #### 4.1.4. Software Deployment Configuration
 
-La Landing Page se publica en **GitHub Pages**, los Web Services se despliegan en **Render** mediante Docker (Render, s. f.) y la aplicación móvil se distribuye a través de **Firebase App Distribution** (Google, s. f.-b). Además, el backend se integra con la Pasarela de Pagos y con **Firebase Cloud Messaging** (Google, s. f.-c), y la aplicación móvil con **OpenStreetMap** mediante osmdroid (OpenStreetMap Foundation, s. f.; osmdroid, s. f.), la base de datos local Room (Google, s. f.-f), la cámara mediante CameraX (Google, s. f.-a) y ML Kit (Google, s. f.-e), que lee los códigos de barras y detecta el rostro en el propio dispositivo. A continuación se describe la configuración de cada producto; la evidencia de cada despliegue se presenta en las secciones 4.2.1.8 (Sprint 1) y 4.2.2.8 (Sprint 2). La aplicación Flutter de AV2 se encuentra en desarrollo y su configuración se describe por separado.
+La Landing Page se publica en **GitHub Pages**, los Web Services se despliegan en **Render** mediante Docker (Render, s. f.) y la aplicación móvil se distribuye a través de **Firebase App Distribution** (Google, s. f.-e). Además, el backend se integra con la Pasarela de Pagos y con **Firebase Cloud Messaging** (Google, s. f.-f), y la aplicación móvil con **OpenStreetMap** mediante osmdroid (OpenStreetMap Foundation, s. f.; osmdroid, s. f.), la base de datos local Room (Google, s. f.-i), la cámara mediante CameraX (Google, s. f.-b) y ML Kit (Google, s. f.-h), que lee los códigos de barras y detecta el rostro en el propio dispositivo. A continuación se describe la configuración de cada producto; la evidencia de cada despliegue se presenta en las secciones 4.2.1.8 (Sprint 1) y 4.2.2.8 (Sprint 2). La aplicación Flutter de AV2 se encuentra en desarrollo y su configuración se describe por separado.
 
 ##### Landing Page
 
@@ -274,9 +274,15 @@ El código revisado contiene las migraciones V1 a V9 y 27 tablas en una base Pos
 5. El APK se carga en **Firebase App Distribution** dentro del proyecto `optiflow-d5022` y la versión se distribuye al grupo `optiflow-testers`, formado por los integrantes del equipo.
 6. Los evaluadores reciben la invitación por correo o se unen al grupo mediante el vínculo de invitación [https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8), e instalan la aplicación en sus dispositivos Android. Cada versión nueva aumenta `versionCode` en `app/build.gradle.kts` para instalarse sobre la anterior.
 
-##### Aplicación Flutter (AV2)
+##### Aplicación Flutter
 
-El cliente Flutter de AV2 se configura mediante `--dart-define=API_BASE_URL=...`. Antes de construir el APK, se deben adaptar y comprobar las subrutas, el formato de sesión y el encabezado Bearer descritos en 4.2.2.4. Después se ejecutan el análisis y las pruebas, se genera la versión elegida y se instala en un dispositivo para verificar el flujo. La versión y el enlace de distribución se registran en 4.2.2.8. El proyecto publicado utiliza `shared_preferences`; no se afirma que incluya Room o que sus vistas de demostración estén conectadas a todos los módulos del backend.
+El cliente Flutter usa por defecto `https://logix-optiflow-back-end.onrender.com/api/v1/`. Para otro servidor se compila con `--dart-define=API_BASE_URL=...`; `ApiClient` agrega `/api/v1/` cuando la dirección no lo incluye, de modo que todas las rutas quedan versionadas. Las solicitudes protegidas llevan el encabezado `Authorization: Bearer <token>`, y el inicio de sesión descarta el token de una cuenta anterior. La versión release se firma con el archivo `android/key.properties`, que no se sube al repositorio, y se construye con:
+
+```powershell
+flutter build apk --release --dart-define=API_BASE_URL=https://logix-optiflow-back-end.onrender.com/api/v1/
+```
+
+Antes de generar el APK se ejecutan `flutter gen-l10n`, `flutter analyze` y `flutter test`. El recorrido de acceso, búsqueda y reserva se comprueba en un dispositivo antes de distribuir la versión. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
 
 ##### Deployment Diagram
 
@@ -1615,24 +1621,26 @@ Los datos salen del historial de cada repositorio, con fechas en hora de Lima. L
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [ce31259](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/ce31259a4239e98d41087e95658eacf46fe2c69b) | `fix: let staff close sales from earlier patient records` | Permite cerrar ventas pendientes de fichas anteriores del paciente. | 11/11/2026 |
 | [BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) | `develop` | [22bf023](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile/commit/22bf023a56300f3f66ce2ba0fdb7eb660f2f387e) | `build: sign release builds with a local keystore` | Firma la versión release con un keystore que no se guarda en el repositorio. | 11/11/2026 |
 
-La aplicación Android en Kotlin ya consume la API `/api/v1`: usa 64 de las 70 operaciones publicadas, envía el token en las llamadas protegidas y se distribuyó como versión 1.0 (4.2.2.8). El backend `71ed60c` tiene una API distinta a la que usa el cliente Flutter. El cliente Flutter `0344413` todavía usa `/login`, `/optical-stores/search` y `/availability`, y no añade el token a las solicitudes protegidas. La Tabla 132 muestra lo que falta cambiar en Flutter.
+La aplicación Android en Kotlin utiliza la API `/api/v1` y se distribuyó como versión 1.0 en AV2. La primera revisión de Flutter, `0344413`, todavía necesitaba adaptar sus rutas y sesión. La Tabla 132 compara ese antecedente con `231e941`, revisado el 29/11/2026 para TB2. En el cliente actual las rutas versionadas y Bearer ya están incorporados; las pruebas de autenticación, sesión y acceso por rol forman parte de la regresión aprobada.
 
 <a id="tabla-132"></a>
 
 **Tabla 132**
 
-*Diferencias entre el cliente Flutter y la API /api/v1*
+*Evolución del contrato del cliente Flutter entre AV2 y el corte de TB2*
 
-| Operación | Cliente Flutter publicado | Backend revisado | Resultado de la revisión |
+| Operación | Flutter `0344413`, 08/11/2026 | Flutter `231e941`, corte del 29/11/2026 | Comprobación |
 |---|---|---|---|
-| URL de servicios | Base sin prefijo y rutas relativas antiguas. | `/api/v1`. | Configurar una base versionada y comprobar todas las rutas. |
-| Inicio de sesión | `POST /login`; espera datos dentro de `patient`. | `POST /api/v1/auth/tokens`; devuelve `token`, `expiresAt`, `userId` y `role`. | Adaptar ruta y transformación de la sesión. |
-| Búsqueda filtrada | `GET /optical-stores/search`. | `GET /api/v1/optical-stores`, con parámetros. | Unificar listado y búsqueda en el cliente. |
-| Disponibilidad | `GET /optical-stores/{id}/availability`. | `GET /api/v1/optical-stores/{id}/time-slots`. | Cambiar la subruta y comprobar la lista de horarios. |
-| Recursos protegidos | Las llamadas HTTP no adjuntan el token. | Requiere `Authorization: Bearer <token>`. | Añadir el encabezado a las operaciones autenticadas. |
-| Operación de personal y catálogo | Parte de las vistas utiliza `DemoData` y cambios en memoria. | El backend incorpora inventario, checkout, notificaciones y reportes; sus endpoints deben relacionarse con cada vista del cliente. | Identificar el modo de demostración y no contabilizarlo como integración terminada. |
+| URL de servicios | Base sin prefijo y rutas antiguas. | Base normalizada con `/api/v1/`. | El cliente conserva una sola base y las pruebas comprueban las rutas enviadas. |
+| Inicio de sesión | `POST /login`, con datos dentro de `patient`. | `POST /api/v1/auth/tokens`, con `token`, `expiresAt`, `userId` y `role`. | Las pruebas de sesión y autenticación revisan identidad, token, rol y vencimiento. |
+| Búsqueda | `GET /optical-stores/search`. | `GET /api/v1/optical-stores` con filtros. | La API de Search & Booking centraliza las consultas y el caso de uso de cercanía. |
+| Disponibilidad | Subruta `/availability`. | Subruta `/time-slots`. | La reserva usa el horario seleccionado y trata los conflictos 409. |
+| Recursos protegidos | Llamadas sin token. | `Authorization: Bearer <token>` cuando la operación lo requiere. | Las pruebas revisan autorización y el cierre de sesión ante 401. |
+| Personal y catálogo | Vistas con `DemoData` y cambios en memoria. | APIs, repositorios y casos de uso por contexto; ViewModels para clínica, venta, stock, producción y reportes. | La revisión de código y las pruebas distinguen cada operación; la matriz final se comprueba en ambos clientes. |
 
-Archivos revisados: [cliente HTTP Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/data/optiflow_api.dart), [controlador de estado](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/state/optiflow_controller.dart) y controladores del backend de la misma versión.
+Fuentes del cliente actual: [HTTP compartido](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/core/network/api_client.dart), [API de autenticación](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/infrastructure/auth_api.dart), [sesión](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/auth/presentation/session_view_model.dart) y [Search & Booking](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/231e941c4936a82e6d0024809948073fd75d549e/lib/features/searchbooking/infrastructure/search_booking_api.dart).
+
+**Seguimiento para TB2.** Las diferencias de la Tabla 132 se corrigieron en el cliente Flutter a partir del commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) del 11/11/2026. La correspondencia entre cada fila y el código actual se registra en la [Tabla L1](Anexos.md#tabla-l1).
 
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
@@ -2001,13 +2009,15 @@ Las Figuras 191 a 201 se tomaron el mismo día con la cuenta de administrador, q
 
 ![Landing Page del Sprint 2 abierta localmente en ancho de celular](assets/cap4/sprint2/landing-mobile.png)
 
-**Aplicación Flutter.** El repositorio contiene las rutas y pantallas de paciente y personal. El controlador mezcla respuestas de servicios con datos de demostración para catálogo, operación clínica y estados locales. El equipo termina de conectar esas vistas con la API `/api/v1` para la entrega.
+**Aplicación Flutter.** La revisión `231e941` de `develop`, del 29/11/2026, corresponde al cliente `1.1.0+2`. Utiliza las rutas `/api/v1`, obtiene la identidad y el rol desde la sesión y añade Bearer en las solicitudes protegidas. La aplicación se organiza por contexto con APIs, repositorios, casos de uso y ViewModels; incluye atención clínica, ventas, inventario, pedidos, avisos, reportes y consulta de datos descargados. Esta revisión aprobó sus 53 pruebas automatizadas. La Tabla 132 conserva la comparación con el primer cliente `0344413`.
 
-**Capturas de Flutter:** ____________________
+Para TB2, la rama de idiomas [a0c610d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/a0c610d55db4d857463d23c06e2fc0b3a4a18c36) incorpora inglés de Estados Unidos y español latinoamericano. `flutter gen-l10n` terminó correctamente, el análisis no reportó observaciones y las 61 pruebas se aprobaron, incluidos ocho casos de internacionalización. Los [resultados del corte](assets/cap4/tb2/i18n/flutter-checks-20261129.json) distinguen esta revisión de la versión usada en las entrevistas de AV2.
 
-**Video de ejecución del Sprint 2:** ____________________
+**Capturas de Flutter:** [acceso en inglés](assets/cap4/tb2/i18n/flutter-access-en.png) y [acceso en español latinoamericano](assets/cap4/tb2/i18n/flutter-access-es-419.png), obtenidos en las pruebas de interfaz del 29/11/2026. La prueba cambia el idioma sin borrar el correo ingresado; estas imágenes corresponden a Flutter Test.
 
-**Duración y momentos de búsqueda, inicio de sesión y reserva:** ____________________
+**Video de ejecución del Sprint 2:**
+
+**Duración y momentos de búsqueda, inicio de sesión y reserva:**
 
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
@@ -2104,7 +2114,7 @@ La Tabla 137 muestra la versión de cada producto y dónde está publicada.
 | Landing Page | `main`, `ef1c032`; enlace de descarga en `6258035`. | [Workflow completado correctamente](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/42338220243) y página pública en línea el 08/11/2026. La [ejecución 43140453746](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/actions/runs/43140453746) publicó `6258035` el 11/11/2026. | Publicada; capturas en las Figuras 204 y 205. El botón de descarga enlaza el [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8) de la versión 1.0 desde el commit `6258035`, del 11/11/2026. |
 | Backend | `develop`, `71ed60c`. | 133 pruebas aprobadas, [CI exitosa](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/actions/runs/43116369654) y 70 operaciones documentadas. | `71ed60c` activo en Render desde el 11/11/2026; Swagger publicado en la Figura 178. |
 | Android/Kotlin | `develop`, `22bf023`, versión 1.0 (1). | APK release firmado, instalado y probado contra Render. | Distribuida el 11/11/2026 por Firebase App Distribution al grupo `optiflow-testers`; [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
-| Flutter | `main`, `0344413`, versión `1.0.0+1`. | Código publicado y definición de pantallas, cliente HTTP y prueba de estados. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
+| Flutter | AV2: `0344413`; corte de TB2: `develop`, `231e941`, versión `1.1.0+2`. | Cliente versionado y regresión de 53 pruebas; rama de idiomas `a0c610d` con 61 pruebas aprobadas. | En AV2 no se distribuyó un APK de Flutter: las sesiones de validación usaron la versión Android/Kotlin 1.0 (1) de la fila anterior. El APK release de Flutter se genera con `flutter build apk --release` desde `develop`, como indica el README del repositorio. |
 
 ##### Publicación de la Landing Page
 
@@ -2169,7 +2179,7 @@ flutter test
 flutter build apk --release --dart-define="API_BASE_URL=<URL-compatible-del-backend>"
 ```
 
-Además de la URL base, se ajustan las subrutas y el formato de autenticación de la Tabla 132.
+La Tabla 132 identifica el contrato que ya utiliza el cliente actual. La comprobación de distribución relaciona ese código con la versión instalada.
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
@@ -2230,6 +2240,270 @@ Las Figuras 209, 210, 211 y 212 muestran los paneles de contribuciones de [backe
 ![GitHub Insights: contribuciones a la aplicación Kotlin develop, 11/11/2026](assets/cap4/sprint2/revision-20261111/mobile-contributors.png)
 
 El backend y la aplicación Kotlin están publicados y probados. El cliente Flutter termina de conectarse a la API `/api/v1` según la Tabla 132.
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+### 4.2.3. Sprint 3
+
+El Sprint 3 reúne el cierre de TB2 de OptiFlow. Se mantiene la experiencia de pacientes y personal en Kotlin y Flutter sobre la API `/api/v1`, y se incorporan las tareas de idiomas, accesibilidad, términos, aprendizaje autónomo, validación y publicación. El alcance y los responsables siguen la repartición del equipo; las evidencias se asocian con la versión que se revisa.
+
+#### 4.2.3.1. Sprint Planning 3
+
+La Tabla 139 registra la planificación del cierre. Las horas son estimaciones del trabajo; los resultados se verifican mediante código, pruebas, capturas y sesiones de validación.
+
+<a id="tabla-139"></a>
+
+**Tabla 139**
+
+*Sprint Planning 3*
+
+<table>
+<tbody>
+<tr><th>Sprint #</th><td>Sprint 3 — TB2 / Release Review.</td></tr>
+<tr><th colspan="2">Sprint Planning Background</th></tr>
+<tr><th>Date</th><td>29/11/2026 — registro del plan de cierre.</td></tr>
+<tr><th>Time</th><td>Coordinación asíncrona.</td></tr>
+<tr><th>Location</th><td>Repositorios de la organización Logix en GitHub.</td></tr>
+<tr><th>Prepared By</th><td>Celis Berrospi, Eslander.</td></tr>
+<tr><th>Attendees (to planning meeting)</th><td>Responsables del plan: Atoche Gonzales, Nicolas Fernando; Becerra Ttito, Felix Orlando; Celis Berrospi, Eslander; Morocho Pinedo, Mariana; Quispe Llacsahuanga, César Augusto.</td></tr>
+<tr><th>Sprint 2 Review Summary</th><td>Se conserva la publicación de Kotlin, la API y la Landing, junto con sus evidencias. Flutter 1.1.0+2 ya utiliza el contrato versionado, sesiones y permisos; la revisión de 231e941 aprobó 53 pruebas. Las entrevistas registradas aportan observaciones sobre navegación, reserva y selección de días. El cierre de TB2 incorpora la comprobación de ambas aplicaciones y su distribución.</td></tr>
+<tr><th>Sprint 2 Retrospective Summary</th><td>El informe y el código deben revisarse con el mismo corte para evitar describir una versión anterior del cliente. Cada evidencia identifica plataforma, revisión y entorno. El trabajo se divide por tarea para que los cambios puedan revisarse sin afectar el avance de los demás integrantes.</td></tr>
+<tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
+<tr><th>Sprint 3 Goal</th><td><strong>Our focus is on</strong> completing the TB2 release of OptiFlow for patients and optical-store staff. <strong>We believe it delivers</strong> a consistent, accessible and localized experience across Kotlin and Flutter, backed by the same API. <strong>This will be confirmed when</strong> the US01–US21 acceptance matrix identifies the result in each client, English and Latin American Spanish are available, terms acceptance is recorded, automated checks pass, the APKs can be installed from the distribution channel, and the validation videos and release evidence identify the reviewed versions.</td></tr>
+<tr><th>Sprint 3 Velocity</th><td>Capacidad planificada: 170 horas para 23 tareas. Equivale a los 42,5 puntos de esfuerzo del reparto, donde un punto representa aproximadamente medio día. La velocidad real se calcula al revisar las historias aceptadas.</td></tr>
+<tr><th>Sum of Story Points</th><td>El Product Backlog funcional US01–US21 suma 119 Story Points. El Sprint 3 revisa el cierre del conjunto y la regresión de los incrementos anteriores; esos 119 puntos no se presentan como velocidad completada ni se vuelven a sumar por tarea.</td></tr>
+</tbody>
+</table>
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La Tabla 140 conserva la división de responsabilidades del plan. L identifica a quien coordina el aspecto y C a quienes colaboran o revisan los cambios.
+
+<a id="tabla-140"></a>
+
+**Tabla 140**
+
+*Líderes y colaboradores del Sprint 3*
+
+| Team Member (Last Name, First Name) | GitHub Username | Planificación y documentación | Idiomas y accesibilidad | Integración y aprendizaje autónomo | Pruebas y distribución | Diseño, validación y presentación |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Atoche Gonzales, Nicolas Fernando | `THECOMAX` | C | **L** | C | C | C |
+| Becerra Ttito, Felix Orlando | `Felixb14` | C | C | C | **L** | C |
+| Celis Berrospi, Eslander | `Eslander-Celis` | **L** | C | C | C | C |
+| Morocho Pinedo, Mariana | `Patto04` | C | C | C | C | **L** |
+| Quispe Llacsahuanga, César Augusto | `user20-bit` | C | C | **L** | C | C |
+
+La coordinación de idiomas y accesibilidad se distribuye además por producto: Becerra trabaja Kotlin; Celis, Flutter; y Atoche, la Landing y los servicios. Esta división permite revisar los mismos criterios en las tres experiencias.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+La Tabla 141 reúne las 23 tareas del plan TB2. Las estimaciones suman 170 horas: Atoche, 36; Becerra, 36; Celis, 34; Morocho, 32; y Quispe, 32. El alcance funcional se relaciona con US01–US21; las tareas de documentación y publicación se registran como actividades adicionales.
+
+**To-do:** tarea planificada. **In-Process:** trabajo iniciado. **To-Review:** existen avances para contrastar con sus criterios. **Done:** los criterios y la evidencia de cierre están comprobados.
+
+<a id="tabla-141"></a>
+
+**Tabla 141**
+
+*Sprint Backlog 3*
+
+<table>
+<thead>
+<tr><th>Sprint #</th><th colspan="7">Sprint 3</th></tr>
+<tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+<tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation<br>(Hours)</th><th>Assigned To</th><th>Status<br>(To-do / In-Process / To-Review / Done)</th></tr>
+</thead>
+<tbody>
+<tr><td>—</td><td>Organización del Sprint</td><td>A1</td><td>Planificación y colaboración</td><td>Registrar meta, responsables, backlog y actividad de GitHub.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Servicios y pruebas</td><td>A2</td><td>Desarrollo, pruebas y servicios</td><td>Relacionar commits, suites y OpenAPI con las historias del Sprint 3.</td><td>12</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Ejecución y publicación</td><td>A3</td><td>Evidencias del incremento</td><td>Registrar vistas finales, video, Render, Pages y APK distribuido.</td><td>8</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Idiomas</td><td>B1</td><td>Idiomas del cliente Kotlin</td><td>Inglés por defecto, español latinoamericano, recursos y selector.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Idiomas</td><td>B2</td><td>Idiomas del cliente Flutter</td><td>Recursos ARB, en_US/es_419, preferencia guardada y pruebas.</td><td>6</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>—</td><td>Idiomas de servicios y web</td><td>B3</td><td>Idiomas de Landing y API</td><td>Resolver textos y errores en inglés y español latinoamericano.</td><td>8</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Accesibilidad</td><td>C1</td><td>Accesibilidad móvil</td><td>Revisar etiquetas, Semantics, contraste, áreas táctiles y TalkBack.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Accesibilidad web</td><td>C2</td><td>Accesibilidad de la Landing</td><td>Revisar ARIA, navegación por teclado, foco y resultados de auditoría.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Ética y responsabilidad</td><td>D1</td><td>Términos y condiciones</td><td>Redactar términos, publicarlos y relacionarlos con ética y protección de datos.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>US02</td><td>Registro de pacientes</td><td>D2</td><td>Aceptación de términos</td><td>Registrar aceptación, versión e instante en los clientes y el backend.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US21</td><td>Probador virtual</td><td>E</td><td>Aprendizaje autónomo</td><td>Documentar alternativas, investigación, integración y prueba física del detector.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Integración</td><td>F1</td><td>Contrato y permisos de Flutter</td><td>Comprobar API versionada, sesión Bearer y recorridos con cuentas separadas.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Release móvil</td><td>F2</td><td>Distribución y cobertura</td><td>Construir APK firmado, distribuirlo y verificar la matriz funcional por cliente.</td><td>8</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Historias del Sprint</td><td>G1</td><td>Spike y Technical Stories</td><td>Registrar SPI-I18N-01, historias técnicas y asignación del Product Backlog.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>—</td><td>Diseño y publicación</td><td>G2</td><td>Style Guidelines y ASO</td><td>Documentar estilos Web/Mobile y los elementos de la ficha de tienda.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>—</td><td>Cierre del informe</td><td>H1</td><td>Versiones, Insights y Student Outcome</td><td>Actualizar el registro TB2 y relacionar las acciones individuales con evidencias.</td><td>4</td><td>Celis Berrospi, Eslander</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Presentación del producto</td><td>H2</td><td>Videos y exposición</td><td>Publicar videos finales, tiempos y capturas, y enlazar la exposición.</td><td>8</td><td>Quispe Llacsahuanga, César Augusto</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Validación</td><td>H3</td><td>Entrevistas y heurísticas</td><td>Completar entre tres y cinco sesiones por segmento y revisar hallazgos.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Resultados</td><td>H4</td><td>Conclusiones y evidencias</td><td>Contrastar Lean UX con las validaciones y actualizar el alcance de Flutter.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Sustento</td><td>H5</td><td>Bibliografía</td><td>Comprobar fuentes, cuartiles, fechas y citas de las publicaciones.</td><td>4</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Documento final</td><td>H6</td><td>Formato y exportación</td><td>Revisar plantilla, índice, numeración, enlaces y PDF completo.</td><td>4</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Material de exposición</td><td>H7</td><td>Keynote y Performance Report</td><td>Preparar presentación y participación con las valoraciones del equipo.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>—</td><td>Entrega</td><td>H8</td><td>Archivos y ensayo de la demo</td><td>Preparar nomenclatura, artefactos, cuentas y recorrido en celular físico.</td><td>4</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+</tbody>
+</table>
+
+Las evidencias de desarrollo, pruebas y servicios corresponden a A2, y las de ejecución y despliegue a A3. La distribución del APK se contrasta con la matriz funcional de F2. La rama de una tarea y su commit permiten localizar el cambio que se revisa.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+**Resumen del sprint.** El Sprint 3 cierra el incremento que se presenta en el Release Review del TB2. Su alcance está en el Sprint Backlog 3 (4.2.3.3). Frente al Sprint 2, [COMPLETAR: resumen de 3 a 5 líneas de lo que se terminó y de lo que quedó fuera, tomado de 4.2.3.3 y de los commits]. Entre las mejoras de este sprint están el idioma de la Landing Page (inglés por defecto y español es-419) y la aceptación de los términos y condiciones al registrarse [COMPLETAR: quitar lo que no se terminó].
+
+**Video de navegación del Sprint 3:** [COMPLETAR: enlace de OneDrive, abierto y verificado]. **Duración:** [COMPLETAR: mm:ss]. **Recorrido:** [COMPLETAR: minuto de la búsqueda de ópticas, del inicio de sesión y de la reserva, y de las vistas del personal].
+
+**Web Services.** El servicio publicado en Render ejecuta el commit `[COMPLETAR: SHA corto]` de `develop`. La Figura 213 muestra su Swagger UI, capturado el [COMPLETAR: dd/mm/2026].
+
+<a id="figura-213"></a>
+
+**Figura 213**
+
+*Swagger UI del backend publicado en Render, Sprint 3*
+
+![Swagger UI del backend publicado en Render, Sprint 3](assets/cap4/sprint3/swagger-render.png)
+
+**Aplicación Android (Kotlin).** La versión [COMPLETAR: x.y (n)], firmada para release desde `develop` (`[COMPLETAR: SHA]`), se instaló en [COMPLETAR: modelo del celular] y se conectó al backend de Render. Las vistas finales de cada rol se muestran en 4.2.2.6 [COMPLETAR: agregar aquí las capturas de las pantallas que cambiaron en el sprint, si las hay].
+
+**Aplicación Flutter.** La versión [COMPLETAR: x.y.z+n] (`[COMPLETAR: SHA]`) usa las rutas de `/api/v1`, inicia sesión con el formato de sesión actual y envía el encabezado `Authorization: Bearer` en las operaciones protegidas. Muestra pantallas distintas para el paciente y para el personal, que se probaron con cuentas separadas en [COMPLETAR: modelo del celular].
+
+**Landing Page.** Las Figuras 214 y 215 muestran la Landing Page del commit `[COMPLETAR: SHA]`. La primera la muestra en escritorio y en inglés, su idioma por defecto (`lang="en"`); la segunda, en ancho de celular y en español es-419 después de usar el selector de idioma. Los textos están en archivos de traducción, uno por idioma.
+
+<a id="figura-214"></a>
+
+**Figura 214**
+
+*Landing Page en inglés abierta en escritorio, Sprint 3*
+
+![Landing Page en inglés abierta en escritorio](assets/cap4/sprint3/landing%20english.png)
+
+<a id="figura-215"></a>
+
+**Figura 215**
+
+*Landing Page en español es-419 abierta en ancho de celular, Sprint 3*
+
+![Landing Page en español es-419 abierta en ancho de celular](assets/cap4/sprint3/landing-mobile-spanish.png)
+
+##### Términos y condiciones
+
+Los términos y condiciones se publican como una página enlazada desde el pie de la Landing Page (Figura 217) y se muestran en el registro de las aplicaciones mediante una casilla obligatoria (Figura 216). Su redacción considera la protección de los datos personales y de los datos sensibles de salud según la Ley 29733 (Congreso de la República del Perú, 2011) y los principios de conducta profesional del código de ética de la ACM (Association for Computing Machinery, 2018). El contenido se explica en [COMPLETAR: sección «Ética y responsabilidad» del informe].
+
+<a id="figura-216"></a>
+
+**Figura 216**
+
+*Registro con términos y condiciones, aplicación [COMPLETAR: Kotlin o Flutter]*
+
+![Registro con términos y condiciones en la aplicación](assets/cap4/sprint3/terminos%20y%20condiciones%20app.png)
+
+<a id="figura-217"></a>
+
+**Figura 217**
+
+*Pie de la Landing Page con el enlace a la página de términos y condiciones*
+
+![Pie de la Landing Page con el enlace a términos y condiciones](assets/cap4/sprint3/pie%20de%20pagina.png)
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Las evidencias de GitHub Pages, Render y Firebase App Distribution del Sprint 1 están en 4.2.1.8 y las del Sprint 2, en 4.2.2.8. Para el Sprint 3 se indica el commit o la versión final que tiene publicada cada producto en el Release Review.
+
+La Tabla 142 muestra la versión de cada producto y dónde está publicada.
+
+<a id="tabla-142"></a>
+
+**Tabla 142**
+
+*Versión publicada de cada producto en el Sprint 3*
+
+| Producto | Revisión de código | Resultado | Despliegue Sprint 3 |
+|---|---|---|---|
+| Landing Page | `main`, `[COMPLETAR: SHA]`. | [COMPLETAR: enlace de la ejecución del workflow y su resultado]. | Publicada en GitHub Pages; capturas en las Figuras 218 y 219. |
+| Backend | `develop`, `[COMPLETAR: SHA]`. | [COMPLETAR: número] pruebas aprobadas, [COMPLETAR: enlace de la CI] y [COMPLETAR: número] operaciones documentadas. | `[COMPLETAR: SHA]` activo en Render; Swagger publicado en la Figura 213. |
+| Android/Kotlin | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y (n)]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+| Flutter | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y.z+n]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+
+##### Publicación de la Landing Page
+
+La ejecución [COMPLETAR: número y enlace] del workflow `Deploy static content to Pages` se inició el [COMPLETAR: dd/mm/2026 y hora] para `main` y el commit `[COMPLETAR: SHA]`, y terminó con `[COMPLETAR: resultado]`. La Figura 218 muestra la ejecución. La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-OptiFlow-landing-page/) estaba en línea el [COMPLETAR: dd/mm/2026]; la Figura 219 es una captura de esa URL.
+
+<a id="figura-218"></a>
+
+**Figura 218**
+
+*Workflow de GitHub Pages del commit del Sprint 3 completado correctamente*
+
+![Workflow de GitHub Pages del commit del Sprint 3 completado correctamente](assets/cap4/sprint3/workflow-pages.png)
+
+<a id="figura-219"></a>
+
+**Figura 219**
+
+*Landing Page pública de OptiFlow, Sprint 3*
+
+![Landing Page pública de OptiFlow](assets/cap4/sprint3/landing%20URL.png)
+
+##### Despliegue del backend en Render
+
+Todo el backend se ejecuta en Render: el servicio con el commit `[COMPLETAR: SHA]` de `develop` y su base de datos PostgreSQL. La documentación de la API se publica con Swagger UI en [https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html) y contiene [COMPLETAR: número] operaciones; la Figura 213 la muestra publicada en esa dirección.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La Tabla 143 resume la actividad sin merges incluida en las ramas de referencia entre el 13/11/2026 y el 29/11/2026, después de AV2. Los recuentos proceden del historial de cada repositorio; no equivalen a horas ni a historias aceptadas.
+
+<a id="tabla-143"></a>
+
+**Tabla 143**
+
+*Actividad registrada después de AV2, corte del 29/11/2026*
+
+| Repositorio | Rama | Autor registrado | Commits sin merge | Alcance observado |
+|---|---|---|:---:|---|
+| Logix-OptiFlow-Report | `develop` | `Patto04` | 3 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Report | `develop` | `THECOMAX` | 2 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Report | `develop` | `user20-bit` | 1 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Flutter | `develop` | `user20-bit` | 2 | Integración, operación clínica, inventario, cámara y soporte de iOS. |
+| Logix-OptiFlow-Flutter | `develop` | `Felixb14` | 31 | Integración, operación clínica, inventario, cámara y soporte de iOS. |
+| Logix-OptiFlow-Back-End | `develop` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
+| Logix-OptiFlow-landing-page | `main` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
+
+Las Figuras 220, 221, 222 y 223 conservan los paneles públicos de GitHub de Report, Flutter, backend y Landing, capturados el 29/11/2026. Cada panel muestra su propio periodo y rama; por ello, sus totales pueden incluir actividad anterior al intervalo de la Tabla 143.
+
+<a id="figura-220"></a>
+
+**Figura 220**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Report, 29/11/2026*
+
+![Contribuciones al repositorio Report](assets/cap4/sprint3/report-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/graphs/contributors).
+
+<a id="figura-221"></a>
+
+**Figura 221**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Flutter, 29/11/2026*
+
+![Contribuciones al repositorio Flutter](assets/cap4/sprint3/flutter-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/graphs/contributors).
+
+<a id="figura-222"></a>
+
+**Figura 222**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Back-End, 29/11/2026*
+
+![Contribuciones al repositorio Back-End](assets/cap4/sprint3/backend-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/graphs/contributors).
+
+<a id="figura-223"></a>
+
+**Figura 223**
+
+*GitHub Insights del repositorio Logix-OptiFlow-landing-page, 29/11/2026*
+
+![Contribuciones al repositorio landing-page](assets/cap4/sprint3/landing-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/graphs/contributors).
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -2308,11 +2582,11 @@ Se consideran dos participantes de cada segmento como mínimo. En el registro de
 
 Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). En AV2, cada sesión se registra con la aplicación y la versión que se probaron.
 
-**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 213 es una captura de ese video.
+**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 224 es una captura de ese video.
 
-<a id="figura-213"></a>
+<a id="figura-224"></a>
 
-**Figura 213**
+**Figura 224**
 
 *Captura del video de las entrevistas de validación anteriores*
 
@@ -2320,65 +2594,65 @@ Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-
 
 #### Registro de sesiones de AV2
 
-La validación contempla dos entrevistas por segmento, dos con pacientes y dos con personal de óptica. La Tabla 139 registra los datos del participante, la versión evaluada y el video de cada sesión.
+La validación contempla dos entrevistas por segmento, dos con pacientes y dos con personal de óptica. La Tabla 144 registra los datos del participante, la versión evaluada y el video de cada sesión.
 
-<a id="tabla-139"></a>
+<a id="tabla-144"></a>
 
-**Tabla 139**
+**Tabla 144**
 
 *Registro de entrevistas de validación de AV2*
 
 | ID | Segmento | Nombre y apellidos | Edad | Distrito                      | Fecha      | Versión / dispositivo | URL del video                                                                                               | Inicio y duración     | Resumen de tareas y comentarios                                                                      | Captura del cuadro de video |
 |---|---|--------------------|------|-------------------------------|------------|-----------------------|-------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------|-----------------------------|
-| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video V2-P01](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 216](#figura-216)   |
-| V2-P02 | Paciente | Ana Córdoba        | 47   | Villa María del Triunfo, Lima | 25/11/2026 | Android / Móvil       | [Video V2-P02](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo algunas dificultades para navegar entre las pantallas de la aplicación. | [Figura 215](#figura-215)   |
-| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video V2-S01](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 214](#figura-214)   |
-| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video V2-S02](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 217](#figura-217)   |
+| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video V2-P01](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 227](#figura-227)   |
+| V2-P02 | Paciente | Ana Córdoba        | 47   | Villa María del Triunfo, Lima | 25/11/2026 | Android / Móvil       | [Video V2-P02](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo algunas dificultades para navegar entre las pantallas de la aplicación. | [Figura 226](#figura-226)   |
+| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video V2-S01](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 225](#figura-225)   |
+| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video V2-S02](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 228](#figura-228)   |
 
 
 **Capturas de los cuadros de video de AV2:**
 
-<a id="figura-214"></a>
+<a id="figura-225"></a>
 
-**Figura 214**
+**Figura 225**
 
 *Captura del video de la entrevista V2-S01 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 1](assets/cap4/entrevistas/entrevista_1.jpg)
 
-<a id="figura-215"></a>
+<a id="figura-226"></a>
 
-**Figura 215**
+**Figura 226**
 
 *Captura del video de la entrevista V2-P02 de AV2 (Ana Córdoba - Paciente)*
 
 ![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
 
-<a id="figura-216"></a>
+<a id="figura-227"></a>
 
-**Figura 216**
+**Figura 227**
 
 *Captura del video de la entrevista V2-P01 de AV2 (Juan Pablo - Paciente)*
 
 ![Entrevista 2](assets/cap4/entrevistas/entrevista_2.jpg)
 
-<a id="figura-217"></a>
+<a id="figura-228"></a>
 
-**Figura 217**
+**Figura 228**
 
 *Captura del video de la entrevista V2-S02 de AV2 (Mauro Barreto - Personal de óptica)*
 
-![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_op2.jpg)
+![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_2_optica.jpg)
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 140 y 141 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
+La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 145 y 146 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
 
 #### OptiFlow - Pacientes
 
-<a id="tabla-140"></a>
+<a id="tabla-145"></a>
 
-**Tabla 140**
+**Tabla 145**
 
 *Evaluación heurística de la experiencia del paciente*
 
@@ -2397,9 +2671,9 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 
 #### OptiFlow - Personal de óptica
 
-<a id="tabla-141"></a>
+<a id="tabla-146"></a>
 
-**Tabla 141**
+**Tabla 146**
 
 *Evaluación heurística de la experiencia del personal de óptica*
 
@@ -2418,28 +2692,140 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 
 <div style="break-before: page; page-break-before: always;"></div>
 
-## 4.4. Ética y responsabilidad profesional
+## 4.4. Autonomous Learning Feature
 
-OptiFlow maneja información de salud visual de pacientes y datos comerciales de ópticas, por lo que cada decisión sobre cómo se guarda, quién la ve y qué se promete al usuario tiene un componente ético además del técnico. El equipo redactó los términos y condiciones del [Anexo L](Anexos.md#anexo-l-términos-y-condiciones-de-optiflow) tomando como referencia el Código de Ética y Conducta Profesional de la ACM (Association for Computing Machinery, 2018), el Código de Ética del IEEE (IEEE, 2020), el Código de Ética del Colegio de Ingenieros del Perú (Colegio de Ingenieros del Perú, s. f.) y la Ley N.° 29733 con su reglamento (Congreso de la República del Perú, 2011, Ministerio de Justicia y Derechos Humanos, 2024). La Tabla 142 relaciona cada principio con la decisión del producto que lo refleja.
+Como feature de aprendizaje autónomo se eligió la detección de rostros en el dispositivo con Google ML Kit (Google, s. f.-h), aplicada al probador virtual de monturas (US21) del cliente Flutter en iOS. El curso trabajó Kotlin, Flutter, los Web Services y la distribución de la aplicación, pero no el análisis de la cámara en tiempo real con modelos de visión que se ejecutan en el celular.
 
-<a id="tabla-142"></a>
+El probador virtual se integró primero en Android. La aplicación Kotlin usa `com.google.mlkit:face-detection` 16.1.7 desde el Sprint 2 y el cliente Flutter incorporó el paquete `google_mlkit_face_detection` 1.0.3 con el commit [7131386](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/713138622ec097fc7131252dd32b98faf0f162c1) (26/11/2026, Becerra Ttito, Felix Orlando). En iOS, la cámara se abría pero el detector no devolvía rostros, por lo que la montura no se dibujaba. Quispe Llacsahuanga, César Augusto investigó el problema y lo resolvió en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39), integrado en `develop` con el PR #17 en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026).
 
-**Tabla 142**
+### 4.4.1. Alternativas evaluadas
+
+Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 147 resume los criterios revisados en la documentación de cada una.
+
+<a id="tabla-147"></a>
+
+**Tabla 147**
+
+*Comparación de alternativas para la detección del rostro en el probador virtual*
+
+| Criterio | ML Kit Face Detection | MediaPipe Face Landmarker | ARCore Augmented Faces |
+|---|---|---|---|
+| Plataformas y Flutter | Android e iOS. En Flutter se usa el paquete `google_mlkit_face_detection`, publicado por flutter-ml.dev (flutter-ml.dev, s. f.). | Android, iOS, web y Python; para Flutter ofrece el paquete `mediapipe_vision` (Google, s. f.-d). | Android, iOS, Unity y Unreal Engine (Google, s. f.-a). La guía no incluye una opción para Flutter. |
+| Datos del rostro | Coordenadas de ojos, orejas, mejillas, nariz y boca, contornos y ángulos de giro de la cabeza (Google, s. f.-c). | 478 puntos 3D del rostro y 52 coeficientes de expresión. | Malla 3D de 468 puntos y poses por región del rostro. |
+| Ejecución | En el celular y en tiempo real, sin enviar imágenes al backend. | En el celular. | Dentro de una sesión de realidad aumentada de ARCore. |
+| Ajuste al probador | Con la posición de los ojos y el giro de la cabeza basta para ubicar, escalar e inclinar la montura. | Entrega muchos más puntos de los que usa el probador; habría que rehacer el cálculo de la montura. | Está pensada para modelos 3D sobre una malla; exigiría rehacer el probador y sus monturas. |
+| Experiencia del equipo | Ya se usa en la aplicación Kotlin con la misma lógica de ojos. | Nueva para el equipo. | Nueva para el equipo. |
+| Decisión | **Elegida.** Mantiene la misma lógica en Kotlin y Flutter. | Descartada para este incremento. | Descartada para este incremento. |
+
+### 4.4.2. Spike Story
+
+La Tabla 148 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
+
+<a id="tabla-148"></a>
+
+**Tabla 148**
+
+*Spike Story de la detección de rostros en iOS*
+
+| Campo | Contenido |
+|---|---|
+| ID | SP01 |
+| Contexto | El probador virtual (US21) detecta el rostro en Android, pero en iOS el detector no devuelve rostros. No se sabe si la causa está en la configuración del proyecto iOS, en el formato de los cuadros de la cámara o en el paquete de Flutter. |
+| Historia | **Como** desarrollador del cliente Flutter, **quiero** investigar cómo ejecutar ML Kit Face Detection en iOS **para** que el probador virtual ubique la montura igual que en Android. |
+| Criterios de aceptación | **Escenario 1:** Detección en iOS. **Dado que** el cliente se ejecuta en un iPhone con cámara frontal, **cuando** el detector procesa los cuadros de la cámara, **entonces** devuelve la posición de ambos ojos del rostro principal.<br><br>**Escenario 2:** Coordenadas consistentes. **Dado que** el detector devuelve los ojos, **cuando** el cliente convierte las coordenadas a la vista de la cámara, **entonces** las posiciones coinciden con el rostro sin giros ni reflejos de más, en iOS y en Android.<br><br>**Escenario 3:** Fallas repetidas. **Dado que** el detector falla en quince cuadros seguidos, **cuando** ocurre la última falla, **entonces** el cliente informa el error una sola vez y deja de esperar el rostro. |
+| Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico con captura; otro integrante revisa e integra el Pull Request (PR #17). |
+| Tiempo asignado | Unas 6 horas, con pausas, el 27/11/2026. |
+
+### 4.4.3. Proceso de aprendizaje y hallazgos
+
+La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 149 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
+
+<a id="tabla-149"></a>
+
+**Tabla 149**
+
+*Hallazgos de la investigación y cambios aplicados*
+
+| Hallazgo | Qué se aprendió | Cambio aplicado |
+|---|---|---|
+| Recursos del modelo | En iOS, el detector necesita el paquete de recursos `GoogleMVFaceDetectorResources.bundle` dentro de la aplicación, como indica la guía del paquete. | Se copiaron los doce archivos del modelo en `ios/Runner/GoogleMVFaceDetectorResources.bundle`, se agregaron a los recursos de `Runner` en `project.pbxproj` y se marcaron como binarios en `.gitattributes`. |
+| Enlazado del SDK | La guía del paquete pide las opciones de enlazado `-ObjC` y `-all_load` cuando las dependencias de iOS se integran con Swift Package Manager. | Se agregaron a `OTHER_LDFLAGS` en las configuraciones Debug, Release y Profile. |
+| Orientación de los cuadros | En iOS, el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación que se le pasa. En Android, el cuadro llega acostado según el sensor. | En iOS se envía una rotación de 0° y no se vuelve a reflejar la imagen; en Android se conservan la orientación del sensor y el reflejo de la cámara frontal. |
+| Diagnóstico en el celular | Los errores del detector se descartaban sin registro, por lo que no se sabía por qué no aparecía el rostro. | Se agregó el modo `--dart-define=TRYON_DEBUG=true`, que muestra los cuadros analizados, los rostros vistos, los fallos seguidos, el tamaño, formato y rotación del cuadro y el último error. Tras quince fallos seguidos, `onDetectorError` avisa a la pantalla. |
+| Simulador de iOS | El simulador no tiene cámara, así que la prueba exige un iPhone físico. | El README del repositorio indica que el probador avisa que no está disponible en el simulador. |
+
+**Registro personal de aprendizaje.** La Tabla 150 resume las actividades, los errores y las fuentes de la investigación.
+
+<a id="tabla-150"></a>
+
+**Tabla 150**
+
+*Registro de aprendizaje de la feature autónoma*
+
+| Fecha | Actividad | Resultado o error encontrado | Fuente consultada |
+|---|---|---|---|
+| 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
+| 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 229](#figura-229)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
+
+### 4.4.4. Integración y pruebas
+
+El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 151.
+
+<a id="tabla-151"></a>
+
+**Tabla 151**
+
+*Pruebas del probador virtual en dispositivos físicos*
+
+| Dispositivo | Sistema operativo | Resultado | Evidencia |
+|---|---|---|---|
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 229](#figura-229) y [218](#figura-230) |
+| Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
+
+<a id="figura-229"></a>
+
+**Figura 229**
+
+*Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
+
+<img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
+
+<a id="figura-230"></a>
+
+**Figura 230**
+
+*Aplicación Logix OptiFlow instalada en el iPhone de prueba*
+
+<img src="assets/cap4/tb2/flutter-ios-icono.png" alt="Ícono de la aplicación Logix OptiFlow en la pantalla de inicio del iPhone" width="200">
+
+*Nota.* Capturas propias tomadas en el iPhone de Quispe Llacsahuanga, César Augusto, con la revisión que incluye el commit 81edf5d.
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+## 4.5. Ética y responsabilidad profesional
+
+OptiFlow maneja información de salud visual de pacientes y datos comerciales de ópticas, por lo que cada decisión sobre cómo se guarda, quién la ve y qué se promete al usuario tiene un componente ético además del técnico. El equipo redactó los términos y condiciones del [Anexo N](Anexos.md#anexo-n-términos-y-condiciones-de-optiflow) tomando como referencia el Código de Ética y Conducta Profesional de la ACM (Association for Computing Machinery, 2018), el Código de Ética del IEEE (IEEE, 2020), el Código de Ética del Colegio de Ingenieros del Perú (Colegio de Ingenieros del Perú, s. f.) y la Ley N.° 29733 con su reglamento (Congreso de la República del Perú, 2011, Ministerio de Justicia y Derechos Humanos, 2024). La Tabla 152 relaciona cada principio con la decisión del producto que lo refleja.
+
+<a id="tabla-152"></a>
+
+**Tabla 152**
 
 *Principios éticos y legales aplicados en OptiFlow*
 
 | Fuente y principio | Decisión de OptiFlow | Dónde se aplica |
 | --- | --- | --- |
-| ACM 1.6, respetar la privacidad | Se recogen solo los datos necesarios para la cita, la receta y el pedido, y no se venden ni se usan para publicidad | Anexo L, sección 3 |
-| ACM 1.7, respetar la confidencialidad | La historia clínica y la receta solo las ven el paciente y el personal con rol autorizado | Permisos de la Tabla 50 y Anexo L, sección 4 |
-| ACM 1.3, ser honesto y confiable | Los términos y la ficha de Google Play describen solo funciones disponibles, y aclaran que el probador virtual es una referencia | Anexo L, sección 6, y Tablas 101 y 102 |
+| ACM 1.6, respetar la privacidad | Se recogen solo los datos necesarios para la cita, la receta y el pedido, y no se venden ni se usan para publicidad | Anexo N, sección 3 |
+| ACM 1.7, respetar la confidencialidad | La historia clínica y la receta solo las ven el paciente y el personal con rol autorizado | Permisos de la Tabla 50 y Anexo N, sección 4 |
+| ACM 1.3, ser honesto y confiable | Los términos y la ficha de Google Play describen solo funciones disponibles, y aclaran que el probador virtual es una referencia | Anexo N, sección 6, y Tablas 101 y 102 |
 | ACM 2.9, diseñar sistemas seguros | El backend exige token Bearer y responde HTTP 403 cuando el rol no tiene permiso | `SecurityConfiguration` (2.6.1.4) |
-| IEEE I.1, priorizar la salud y el bienestar del público y proteger la privacidad | La responsabilidad clínica queda en el optómetra y OptiFlow no emite diagnósticos ni recetas | Anexo L, sección 6 |
+| IEEE I.1, priorizar la salud y el bienestar del público y proteger la privacidad | La responsabilidad clínica queda en el optómetra y OptiFlow no emite diagnósticos ni recetas | Anexo N, sección 6 |
 | IEEE I.5, ser realista al presentar afirmaciones | Los textos de la Landing Page y de la tienda no prometen resultados clínicos | Tablas 101 y 102 |
-| CIP, anteponer el interés público y guardar reserva de la información del cliente | El acceso a datos de pacientes se limita a la óptica que los atiende | Tabla 50 y Anexo L, sección 5 |
+| CIP, anteponer el interés público y guardar reserva de la información del cliente | El acceso a datos de pacientes se limita a la óptica que los atiende | Tabla 50 y Anexo N, sección 5 |
 | Ley 29733, consentimiento | El registro no avanza si la persona no marca la aceptación de los términos | Pantalla de registro de la aplicación Flutter |
-| Ley 29733, datos sensibles | La información de salud visual se trata como dato sensible con consentimiento expreso | Anexo L, sección 4 |
-| Ley 29733, derechos ARCO | El paciente corrige sus datos en Mi Perfil y presenta las demás solicitudes en su óptica o por la Landing Page | Anexo L, sección 3 |
+| Ley 29733, datos sensibles | La información de salud visual se trata como dato sensible con consentimiento expreso | Anexo N, sección 4 |
+| Ley 29733, derechos ARCO | El paciente corrige sus datos en Mi Perfil y presenta las demás solicitudes en su óptica o por la Landing Page | Anexo N, sección 3 |
 
 El consentimiento es la decisión más visible para el paciente. En la aplicación Flutter, el formulario de registro muestra la casilla `AuthTermsRow` con enlaces a los "Términos de Servicio" y a la "Política de Privacidad", y el `SessionViewModel` impide crear la cuenta si la casilla no está marcada, mostrando el mensaje "Acepta los Términos de Servicio para continuar.". De este modo la aceptación queda como un acto del usuario y no como un supuesto. Si bien la aplicación ya exige esa aceptación, el backend todavía no guarda qué versión de los términos aceptó cada paciente, por lo que el equipo registró como tarea pendiente agregar la versión y la fecha de aceptación al recurso `Patient`, para que de esa forma OptiFlow pueda demostrar qué condiciones regían cuando la persona se registró y volver a pedir la aceptación cuando cambie la versión.
 
