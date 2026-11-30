@@ -91,9 +91,9 @@ Las Tablas CO2 y CO3 utilizan las hipótesis y supuestos de 1.2.2.2 y 1.2.2.3, l
 
 El video presenta OptiFlow como una solución que reúne en un solo lugar la información y los procesos de la atención en ópticas. Muestra las funciones para el paciente —búsqueda de ópticas en un mapa, reserva de citas, pedidos, avisos y prueba virtual de monturas— y para el personal de la óptica —cotizaciones, ventas, inventario, taller y reportes—, además de la seguridad y los servicios en la nube. La captura muestra la búsqueda de ópticas cercanas y la opción de reservar una cita.
 
-<a id="figura-227"></a>
+<a id="figura-231"></a>
 
-**Figura 227**
+**Figura 231**
 
 *Búsqueda de ópticas cercanas y opción de reservar una cita en OptiFlow*
 
@@ -115,9 +115,9 @@ El video presenta OptiFlow como una solución que reúne en un solo lugar la inf
 
 El video empieza con una portada del equipo Logix y sigue con el testimonio de cada uno de los cinco integrantes.
 
-<a id="figura-228"></a>
+<a id="figura-232"></a>
 
-**Figura 228**
+**Figura 232**
 
 *Portada del video About the Team del equipo Logix*
 

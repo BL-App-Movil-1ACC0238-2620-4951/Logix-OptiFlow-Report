@@ -405,6 +405,8 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
 - [3.1. Product design](Capitulo3.md#31-product-design)
   - [3.1.1. Style Guidelines](Capitulo3.md#311-style-guidelines)
     - [3.1.1.1. General Style Guidelines](Capitulo3.md#3111-general-style-guidelines)
+    - [3.1.1.2. Web Style Guidelines](Capitulo3.md#3112-web-style-guidelines)
+    - [3.1.1.3. Mobile Style Guidelines](Capitulo3.md#3113-mobile-style-guidelines)
   - [3.1.2. Information Architecture](Capitulo3.md#312-information-architecture)
     - [3.1.2.1. Organization Systems](Capitulo3.md#3121-organization-systems)
     - [3.1.2.2. Labeling Systems](Capitulo3.md#3122-labeling-systems)
@@ -466,6 +468,7 @@ La Figura 8 muestra el panel público del informe. El panel conserva el periodo 
   - [4.4.2. Spike Story](Capitulo4.md#442-spike-story)
   - [4.4.3. Proceso de aprendizaje y hallazgos](Capitulo4.md#443-proceso-de-aprendizaje-y-hallazgos)
   - [4.4.4. Integración y pruebas](Capitulo4.md#444-integración-y-pruebas)
+- [4.5. Ética y responsabilidad profesional](Capitulo4.md#45-ética-y-responsabilidad-profesional)
 
 
 ## [Conclusiones](Conclusiones.md)

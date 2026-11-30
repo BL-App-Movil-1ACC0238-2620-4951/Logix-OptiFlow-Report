@@ -52,6 +52,20 @@ Las referencias se agrupan por dominio de negocio, métodos de ingeniería de so
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Schwaber, K., &amp; Sutherland, J. (2020). <i>The Scrum guide: The definitive guide to Scrum: The rules of the game</i>. Scrum Guides. <a href="https://scrumguides.org/scrum-guide.html">https://scrumguides.org/scrum-guide.html</a></p>
 
+## Ética profesional y marco legal
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Association for Computing Machinery. (2018). <i>ACM code of ethics and professional conduct</i>. <a href="https://www.acm.org/code-of-ethics">https://www.acm.org/code-of-ethics</a></p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Colegio de Ingenieros del Perú. (s. f.). <i>Código de ética del Colegio de Ingenieros del Perú</i>. <a href="https://www.cip.org.pe/">https://www.cip.org.pe/</a></p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Congreso de la República del Perú. (1997, 20 de julio). <i>Ley N.° 26842, Ley General de Salud</i>. Diario Oficial El Peruano.</p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Congreso de la República del Perú. (2011, 3 de julio). <i>Ley N.° 29733, Ley de Protección de Datos Personales</i>. Diario Oficial El Peruano.</p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">IEEE. (2020). <i>IEEE code of ethics</i>. <a href="https://www.ieee.org/about/corporate/governance/p7-8.html">https://www.ieee.org/about/corporate/governance/p7-8.html</a></p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Ministerio de Justicia y Derechos Humanos. (2024, 30 de noviembre). <i>Decreto Supremo N.° 016-2024-JUS, que aprueba el Reglamento de la Ley N.° 29733, Ley de Protección de Datos Personales</i>. Diario Oficial El Peruano. <a href="https://www.gob.pe/institucion/minjus/noticias/1067368-ejecutivo-aprueba-nuevo-reglamento-de-la-ley-de-proteccion-de-datos-personales">https://www.gob.pe/institucion/minjus/noticias/1067368-ejecutivo-aprueba-nuevo-reglamento-de-la-ley-de-proteccion-de-datos-personales</a></p>
+
 ## Lenguajes, frameworks y herramientas
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Apache Software Foundation. (s. f.). <i>Maven documentation</i>. <a href="https://maven.apache.org/guides/">https://maven.apache.org/guides/</a></p>
@@ -89,6 +103,8 @@ Las referencias se agrupan por dominio de negocio, métodos de ingeniería de so
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Google. (s. f.-h). <i>ML Kit</i>. Google for Developers. <a href="https://developers.google.com/ml-kit">https://developers.google.com/ml-kit</a></p>
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Google. (s. f.-i). <i>Save data in a local database using Room</i>. Android Developers. <a href="https://developer.android.com/training/data-storage/room">https://developer.android.com/training/data-storage/room</a></p>
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Google. (s. f.-j). <i>Best practices for your store listing</i>. Play Console Help. <a href="https://support.google.com/googleplay/android-developer/answer/13393723">https://support.google.com/googleplay/android-developer/answer/13393723</a></p>
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">JetBrains. (s. f.). <i>Coding conventions</i>. Kotlin Documentation. <a href="https://kotlinlang.org/docs/coding-conventions.html">https://kotlinlang.org/docs/coding-conventions.html</a></p>
 

@@ -317,6 +317,173 @@ Se considerarán los siguientes aspectos:
 
 <div style="break-before: page; page-break-before: always;"></div>
 
+#### 3.1.1.2. Web Style Guidelines
+
+Las guías web de OptiFlow se aplican a la Landing Page publicada desde el repositorio `Logix-OptiFlow-lading-page`. Los valores de esta sección se tomaron de las hojas de estilo de la rama `main` (`css/styles.css`, `css/improve.css`, `css/polish.css`, `css/ux.css` y `css/heuristics.css`), por lo que describen la página tal como la ve el visitante. Si bien la paleta general de la Tabla 98 orientó las primeras pantallas, la Landing Page trabaja con una gama de azules más oscura y un acento turquesa, para que de este modo el sitio comercial se distinga de la aplicación sin perder la relación con la marca.
+
+**Tokens de color**
+
+Los colores se declaran como variables CSS en `:root` y se redefinen en `:root[data-theme=dark]`, de manera que cada componente usa la variable y no un valor fijo. Debido a ello, el cambio a modo oscuro no requiere estilos por componente. La Figura 68 muestra cada token con su valor en modo claro y, en la esquina, su valor en modo oscuro.
+
+<a id="figura-68"></a>
+
+**Figura 68**
+
+*Paleta de colores de la Landing Page*
+
+<p align="center">
+  <img src="assets/cap3/styles/colores_web.png">
+</p>
+
+**Tipografía**
+
+La Landing Page combina dos familias cargadas desde Google Fonts. Poppins se usa en títulos, botones, menú, precios y etiquetas, mientras que el cuerpo del texto usa Open Sans con ancho condensado al 75 % (`--font-body`). Debido a que la familia condensada se ve más pequeña, el cuerpo sube a 17 px con un interlineado de 1.65, para que de este modo los párrafos se lean sin esfuerzo en el celular. Los títulos usan `clamp()` y crecen con el ancho de la pantalla, como se observa en la escala de la Figura 69.
+
+<a id="figura-69"></a>
+
+**Figura 69**
+
+*Escala tipográfica de la Landing Page*
+
+<p align="center">
+  <img src="assets/cap3/styles/tipografia_web.png">
+</p>
+
+**Espaciado**
+
+El espaciado sigue una rejilla de 8 px definida en `css/polish.css` con los pasos `--s1` (8 px), `--s2` (16 px), `--s3` (24 px), `--s4` (32 px), `--s5` (40 px), `--s6` (48 px) y `--s8` (64 px). Las secciones usan un margen vertical de clamp(56px, 8vw, 96px), la separación entre columnas va de 16 a 32 px y el relleno interno de las tarjetas va de 20 a 32 px. El contenido se limita a un contenedor de 1200 px con márgenes laterales de 20 a 32 px, para que de esa forma las líneas de texto no se estiren en monitores anchos.
+
+**Componentes**
+
+El encabezado es una barra fija (`.nav`) de 76 px de alto con fondo blanco translúcido y desenfoque, que conserva visibles el logo, los enlaces de sección y los botones "Iniciar sesión" y "Descargar APK", ambos con una altura mínima de 44 px. Los botones (`.btn`) tienen esquinas totalmente redondeadas (999 px), una altura mínima de 48 px y texto en Poppins de 15 px. La variante `btn-navy` se reserva para la acción principal y `btn-blue` para las acciones de apoyo.
+
+Las tarjetas (`.card`) usan un borde de 1 px con `--line`, un radio de 24 px y una sombra suave que se intensifica al pasar el cursor, mientras que los planes usan un radio de 28 px y el plan recomendado (`.plan-hot`) se eleva sobre los demás. Las preguntas frecuentes (`.faq`) usan elementos `details` y `summary` dentro de una columna de 760 px, de manera que cada respuesta se despliega sin salir de la página. El pie de página (`.site-footer`) tiene un fondo azul oscuro con degradados, esquinas superiores de 44 px y cuatro columnas (marca, "Explorar", "Acceso" y "Legal"). En esta última, la política de privacidad y los términos y condiciones se abren dentro de una ventana emergente de la misma página.
+
+**Breakpoints**
+
+La Landing Page parte del diseño para celular y agrega columnas a medida que crece la pantalla. Debido a que `css/polish.css` se carga después de `css/styles.css`, el menú se pliega en un botón de 44 × 44 px por debajo de 1100 px y no solo en celulares, para que de este modo los enlaces no se amontonen en laptops pequeñas. Además, la página respeta `prefers-reduced-motion` y detiene las animaciones decorativas cuando el sistema operativo lo solicita.
+
+A continuación, se describen los puntos de quiebre (*breakpoints*) de la Landing Page y las adaptaciones de interfaz correspondientes a cada ancho de pantalla:
+
+* **Celular (320 px a 640 px):**
+  * **1. ≤ 560 px:** El pie de página reduce su radio de curvatura a 32 px y su relleno superior para optimizar el espacio vertical en pantallas reducidas.
+* **Celular grande (640 px a 960 px):**
+  * **2. ≥ 640 px:** El contenedor principal deja márgenes laterales de 32 px para evitar que el contenido toque los bordes del dispositivo.
+  * **3. ≥ 800 px:** Las secciones de estadísticas, beneficios y equipo pasan de una disposición vertical a tres columnas.
+  * **4. ≤ 859 px:** Ajuste de espaciado y altura del hero para que el titular y los botones principales quepan en la primera pantalla sin requerir desplazamiento.
+* **Tableta (960 px a 1280 px):**
+  * **5. ≥ 980 px:** La sección de inicio se distribuye en dos columnas, los planes en tres columnas y el pie de página en cuatro columnas.
+  * **6. ≤ 1099 px:** El menú se pliega y aparece el botón de menú táctil accesible de 44 × 44 px.
+  * **7. 1100 a 1279 px:** La opción "Iniciar sesión" se compacta y se muestra solo como icono accesible de 44 px.
+* **Escritorio (1280 px a 1440 px):**
+  * Visualización completa de todos los módulos expandidos, con navegación horizontal extendida, contenedor centralizado en 1200 px y márgenes laterales amplios.
+
+En la siguiente tabla se sintetizan los puntos de quiebre de la Landing Page:
+
+| N° | Rango de dispositivo | Breakpoint | Comportamiento y adaptaciones en la Landing Page |
+| :---: | :--- | :---: | :--- |
+| **1** | Celular (320 – 640 px) | **≤ 560 px** | El pie de página reduce su radio a 32 px y su relleno superior. |
+| **2** | Celular grande (640 – 960 px) | **≥ 640 px** | El contenedor deja márgenes laterales de 32 px. |
+| **3** | Celular grande (640 – 960 px) | **≥ 800 px** | Estadísticas, beneficios y equipo pasan a tres columnas. |
+| **4** | Celular grande (640 – 960 px) | **≤ 859 px** | El titular y los botones caben en la primera pantalla. |
+| **5** | Tableta (960 – 1280 px) | **≥ 980 px** | Inicio en dos columnas, planes en tres y pie de página en cuatro. |
+| **6** | Tableta (960 – 1280 px) | **≤ 1099 px** | El menú se pliega y aparece el botón de menú de 44 × 44 px. |
+| **7** | Tableta (960 – 1280 px) | **1100 a 1279 px** | Iniciar sesión se muestra solo como icono de 44 px. |
+| **—** | Escritorio (1280 – 1440 px) | **≥ 1280 px** | Contenedor centrado a 1200 px con márgenes libres y navegación completa visible. |
+
+#### 3.1.1.3. Mobile Style Guidelines
+
+Las guías móviles describen la aplicación Flutter (`Logix-OptiFlow-Flutter`, rama `develop`, versión 1.1.0+2), que replica la interfaz del cliente Android en Kotlin. Los colores se encuentran en `lib/core/theme/app_colors.dart`, las fuentes en `lib/core/theme/app_fonts.dart`, el tema de Material en `lib/app.dart` y los componentes compartidos en `lib/presentation/widgets/chrome.dart` y `staff_widgets.dart`.
+
+**Tema de Material y colores**
+
+La aplicación usa Material 3 (`useMaterial3: true`) y genera su esquema de colores con `ColorScheme.fromSeed` a partir del azul eléctrico #0013C1, que también se fija como color primario, y usa #ECF1FD como fondo de pantalla. Material deriva de esa semilla los tonos de los componentes estándar, como el calendario y los diálogos, mientras que las pantallas propias de OptiFlow toman sus colores directamente de `AppColors`. Si bien el archivo define más de cincuenta constantes, el uso se concentra en dos grupos. Las pantallas del paciente trabajan con el azul eléctrico para las acciones y con `deepNavy` para el texto, y las del personal con `staffAccent` para los botones y `staffInk` para el texto, para que de esa forma cada usuario reconozca su entorno de trabajo. La Figura 70 muestra los colores más usados en el código, agrupados de esa manera.
+
+<a id="figura-70"></a>
+
+**Figura 70**
+
+*Paleta de colores de la aplicación móvil*
+
+<p align="center">
+  <img src="assets/cap3/styles/colores_movil.png">
+</p>
+
+**Tipografía**
+
+El `TextTheme` del tema reemplaza los estilos de Material por Plus Jakarta Sans, que es la tipografía base del cliente Kotlin, y las fuentes se incluyen en `assets/fonts`, de manera que el texto se ve igual sin conexión. En la práctica cada pantalla fija su estilo con `AppFonts`. Plus Jakarta Sans domina en las pantallas del paciente e Inter en las del personal, mientras que Poppins aparece en el nombre de la marca y en algunos títulos, Geist en la barra inferior del paciente y en etiquetas cortas, y Open Sans condensada en el texto de las notificaciones (ver Figura 71).
+
+<a id="figura-71"></a>
+
+**Figura 71**
+
+*Escala tipográfica de la aplicación móvil*
+
+<p align="center">
+  <img src="assets/cap3/styles/tipografia_movil.png">
+</p>
+
+**Tamaños táctiles y componentes**
+
+Los botones principales miden 50 px de alto. En el paciente se usa `SolidButton`, con fondo #0013C1 y radio de 14 px, y en el personal `StaffButton`, con fondo #1E50E2. Los campos de texto tienen radio de 12 px, borde `skyTint` y borde azul eléctrico al recibir el foco. La barra inferior del paciente mide 64 px y cada pestaña ofrece un área de 50 px, mientras que la del personal mide 71 px con pestañas de 57 px. Si bien estos controles superan los 48 × 48 dp que recomienda Material, la campana de notificaciones es un círculo de 42 px, por lo que conviene ampliar su área táctil sin cambiar su tamaño visible.
+
+Los componentes que se repiten son la barra de navegación inferior del paciente (Inicio, Buscar, Citas, Pedidos y Perfil) y la del personal (Inicio, Citas, Pacientes, Inventario y Más), la barra superior `LightTopBar` de 68 px con su botón de volver cuadrado de radio 16 px, los iconos de acceso rápido sobre fondo `periwinkle` y las tarjetas con borde `lavender`. Los mensajes de error y de confirmación se muestran en un `SnackBar` flotante de fondo gris oscuro y radio de 24 px en la parte inferior de la pantalla, como ocurre con el aviso "Acepta los Términos de Servicio para continuar." en el registro. Las transiciones entre pantallas usan un fundido de entrada en Android e iOS, igual que el `NavHost` del cliente Kotlin.
+
+**App Store Optimization (ASO)**
+
+La ficha de OptiFlow en Google Play se redacta para dos búsquedas principales, la del paciente que escribe "óptica cerca" o "examen de la vista" y la del usuario de habla inglesa que escribe "eye exam appointment". Google Play no tiene un campo de palabras clave, por lo que estas se ubican en el título, la descripción corta y la descripción larga. Los límites son de 30 caracteres para el título, 80 para la descripción corta y 4000 para la descripción larga (Google, s. f.-j). La Tabla 101 presenta los textos en español (es-419) y la Tabla 102 en inglés, con el número de caracteres contado sobre el texto final.
+
+<a id="tabla-101"></a>
+
+**Tabla 101**
+
+*Ficha de Google Play en español (es-419)*
+
+| Campo | Texto | Caracteres |
+| --- | --- | --- |
+| Título | OptiFlow: citas en tu óptica | 28 / 30 |
+| Descripción corta | Reserva tu examen de la vista, revisa tu receta y sigue tus lentes en la app. | 77 / 80 |
+| Palabras clave | óptica cerca, examen de la vista, medida de la vista, receta de lentes, lentes, monturas, probador virtual, seguimiento de pedido | Incluidas en el texto |
+| Descripción larga | Texto debajo de la tabla | 1318 / 4000 |
+
+> OptiFlow te ayuda a encontrar una óptica cerca, reservar tu examen de la vista y seguir tus lentes hasta el día de la entrega, sin llamadas ni mensajes sueltos.
+>
+> Como paciente puedes buscar ópticas por ubicación, ver los horarios libres de cada sede y reservar tu cita en pocos pasos. Si no puedes asistir, la cancelas desde la app y el horario queda libre para otra persona. Después de la consulta encuentras tu receta y tu historial en un solo lugar, revisas la cotización de tus lentes, pagas con Mercado Pago y sigues el estado de tu pedido mientras se prepara en el laboratorio. El probador virtual te deja ver cómo te quedan las monturas antes de elegir, y las notificaciones te avisan cuando tu cita se acerca o tus lentes están listos.
+>
+> Para el personal de la óptica, OptiFlow ordena el trabajo diario. El optómetra consulta la agenda de su sede, registra la atención y la receta del paciente, y el asesor comercial genera cotizaciones, registra ventas y crea las órdenes de trabajo. El técnico actualiza cada orden, y el administrador gestiona horarios, personal, catálogo e inventario.
+>
+> Tus datos de salud visual se tratan como información sensible. Solo el personal autorizado de tu óptica puede verlos y nunca vendemos tu información.
+>
+> Descarga OptiFlow y reserva tu próxima cita en tu óptica de confianza.
+
+<a id="tabla-102"></a>
+
+**Tabla 102**
+
+*Ficha de Google Play en inglés (en-US)*
+
+| Campo | Texto | Caracteres |
+| --- | --- | --- |
+| Título | OptiFlow: Eye Exam Booking | 26 / 30 |
+| Descripción corta | Book an eye exam appointment, check your prescription and track your glasses. | 77 / 80 |
+| Palabras clave | eye exam appointment, optical store near me, optometrist, eye test, glasses prescription, frames, virtual try-on, order tracking | Incluidas en el texto |
+| Descripción larga | Texto debajo de la tabla | 1256 / 4000 |
+
+> OptiFlow helps you find an optical store nearby, book your eye exam appointment and follow your glasses until pickup day, without phone calls or scattered messages.
+>
+> As a patient you can search optical stores by location, see the open time slots of each store and book your appointment in a few steps. If you cannot make it, cancel from the app and the slot becomes available for someone else. After your visit you will find your prescription and history in one place, review the quote for your lenses, pay with Mercado Pago and track your order while the lab prepares it. The virtual try-on lets you see how frames look on you before choosing, and notifications remind you before your appointment and when your glasses are ready.
+>
+> For optical store staff, OptiFlow organizes daily work. Optometrists check their store's schedule and record each exam and prescription, sales advisors create quotes, register sales and open work orders, technicians update every order, and administrators manage schedules, staff, catalog and inventory.
+>
+> Your eye health data is treated as sensitive information. Only authorized staff at your optical store can see it, and we never sell your data.
+>
+> Download OptiFlow and book your next eye exam at your trusted optical store.
+
+El nombre que aparece debajo del ícono en el celular es "Logix OptiFlow" (`android:label`) y el identificador del paquete es `com.logix.logix_optiflow`. Los textos mencionan solo funciones que la aplicación ya ofrece según los permisos de la Tabla 50, para que de este modo la ficha no prometa algo que el paciente no encontrará al instalarla.
+
+
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 3.1.2. Information Architecture
 
 La arquitectura de información organiza los contenidos y funciones de OptiFlow según las tareas de cada rol. Su propósito es facilitar la localización de la información, reducir recorridos innecesarios y ofrecer una estructura consistente entre las pantallas.
@@ -340,11 +507,11 @@ La estructura general de OptiFlow parte de las funcionalidades principales y pos
 Para el **paciente**, la organización principal se plantea de la siguiente manera:
 
 
-El sistema de organización para el paciente se presenta en la Figura 68.
+El sistema de organización para el paciente se presenta en la Figura 72.
 
-<a id="figura-68"></a>
+<a id="figura-72"></a>
 
-**Figura 68**
+**Figura 72**
 
 *Sistema de organización para el paciente*
 
@@ -381,11 +548,11 @@ OptiFlow
 Para el **personal de la óptica**, la organización se adapta a las actividades administrativas, clínicas y operativas:
 
 
-El sistema de organización para el personal de la óptica se observa en la Figura 69.
+El sistema de organización para el personal de la óptica se observa en la Figura 73.
 
-<a id="figura-69"></a>
+<a id="figura-73"></a>
 
-**Figura 69**
+**Figura 73**
 
 *Sistema de organización para el personal de la óptica*
 
@@ -430,12 +597,12 @@ Esta separación permite que cada usuario tenga acceso a las funcionalidades cor
 
 **Organización por categorías**
 
-Las funcionalidades también se agrupan según la actividad que representan (ver Tabla 101).
+Las funcionalidades también se agrupan según la actividad que representan (ver Tabla 103).
 
 
-<a id="tabla-101"></a>
+<a id="tabla-103"></a>
 
-**Tabla 101**
+**Tabla 103**
 
 *Categorías de funcionalidades por tipo de usuario*
 
@@ -456,11 +623,11 @@ Esta clasificación permite relacionar las funcionalidades de la interfaz con lo
 Algunas funcionalidades de OptiFlow requieren que el usuario complete una serie de pasos en un orden determinado. Para la **reserva de una cita**, el flujo de información se organiza de la siguiente manera:
 
 
-El flujo de organización del paciente se muestra en la Figura 70.
+El flujo de organización del paciente se muestra en la Figura 74.
 
-<a id="figura-70"></a>
+<a id="figura-74"></a>
 
-**Figura 70**
+**Figura 74**
 
 *Flujo de organización del paciente*
 
@@ -472,11 +639,11 @@ El flujo de organización del paciente se muestra en la Figura 70.
 Para el **seguimiento de una orden de trabajo**, la información se presenta de acuerdo con el avance del proceso:
 
 
-El flujo de organización del personal de la óptica se presenta en la Figura 71.
+El flujo de organización del personal de la óptica se presenta en la Figura 75.
 
-<a id="figura-71"></a>
+<a id="figura-75"></a>
 
-**Figura 71**
+**Figura 75**
 
 *Flujo de organización del personal de la óptica*
 
@@ -489,12 +656,12 @@ Esta organización permite que el usuario comprenda en qué etapa se encuentra u
 
 **Diagrama de organización de la información**
 
-La estructura anterior puede representarse mediante un **diagrama de arquitectura de información o sitemap**, mostrando la relación entre las funcionalidades principales y sus subfuncionalidades (ver Figura 72).
+La estructura anterior puede representarse mediante un **diagrama de arquitectura de información o sitemap**, mostrando la relación entre las funcionalidades principales y sus subfuncionalidades (ver Figura 76).
 
 
-<a id="figura-72"></a>
+<a id="figura-76"></a>
 
-**Figura 72**
+**Figura 76**
 
 *Diagrama de organización de la información*
 
@@ -511,11 +678,11 @@ El sistema de etiquetado establece los nombres utilizados para identificar las f
 **Etiquetas principales**
 
 
-Las etiquetas de navegación por tipo de usuario se resumen en la Tabla 102.
+Las etiquetas de navegación por tipo de usuario se resumen en la Tabla 104.
 
-<a id="tabla-102"></a>
+<a id="tabla-104"></a>
 
-**Tabla 102**
+**Tabla 104**
 
 *Etiquetas de navegación por tipo de usuario*
 
@@ -542,12 +709,12 @@ Las etiquetas de navegación por tipo de usuario se resumen en la Tabla 102.
 
 **Etiquetas para acciones**
 
-Las acciones utilizarán verbos directos que indiquen claramente la operación que realizará el usuario (ver Tabla 103).
+Las acciones utilizarán verbos directos que indiquen claramente la operación que realizará el usuario (ver Tabla 105).
 
 
-<a id="tabla-103"></a>
+<a id="tabla-105"></a>
 
-**Tabla 103**
+**Tabla 105**
 
 *Etiquetas de acciones*
 
@@ -569,12 +736,12 @@ Las acciones utilizarán verbos directos que indiquen claramente la operación q
 
 **Etiquetas para estados**
 
-Los estados de los procesos también deberán mantener una nomenclatura consistente (ver Tabla 104).
+Los estados de los procesos también deberán mantener una nomenclatura consistente (ver Tabla 106).
 
 
-<a id="tabla-104"></a>
+<a id="tabla-106"></a>
 
-**Tabla 104**
+**Tabla 106**
 
 *Etiquetas de estados de la aplicación*
 
@@ -597,12 +764,12 @@ El uso de etiquetas consistentes permite que los usuarios puedan reconocer rápi
 
 Las etiquetas SEO y meta etiquetas de OptiFlow se aplicarán principalmente a la **Landing Page**, debido a que esta constituye el principal punto de acceso público a la solución. Su finalidad es facilitar la identificación del producto por los motores de búsqueda y proporcionar información relevante sobre el contenido de la página.
 
-Las etiquetas se plantean para describir a OptiFlow como una solución de búsqueda de ópticas, reserva de citas y seguimiento de pedidos, manteniendo coherencia entre el contenido de la Landing Page y la información que se comparte con buscadores y redes sociales (ver Tabla 105).
+Las etiquetas se plantean para describir a OptiFlow como una solución de búsqueda de ópticas, reserva de citas y seguimiento de pedidos, manteniendo coherencia entre el contenido de la Landing Page y la información que se comparte con buscadores y redes sociales (ver Tabla 107).
 
 
-<a id="tabla-105"></a>
+<a id="tabla-107"></a>
 
-**Tabla 105**
+**Tabla 107**
 
 *SEO tags y meta tags de la Landing Page*
 
@@ -652,12 +819,12 @@ Seleccionar óptica
 Consultar información y disponibilidad
 ```
 
-La interfaz propuesta para la búsqueda de establecimientos se muestra a continuación (ver Figura 73).
+La interfaz propuesta para la búsqueda de establecimientos se muestra a continuación (ver Figura 77).
 
 
-<a id="figura-73"></a>
+<a id="figura-77"></a>
 
-**Figura 73**
+**Figura 77**
 
 *Interfaz de búsqueda de ópticas*
 
@@ -675,11 +842,11 @@ Para la aplicación móvil del paciente se utiliza una **barra de navegación in
 La navegación principal está compuesta por las siguientes opciones:
 
 
-Las opciones de la barra de navegación se detallan en la Tabla 106.
+Las opciones de la barra de navegación se detallan en la Tabla 108.
 
-<a id="tabla-106"></a>
+<a id="tabla-108"></a>
 
-**Tabla 106**
+**Tabla 108**
 
 *Opciones de la barra de navegación*
 
@@ -695,11 +862,11 @@ Las opciones de la barra de navegación se detallan en la Tabla 106.
 La siguiente vista muestra la distribución propuesta de la navegación principal:
 
 
-La pantalla de inicio con la barra de navegación se presenta en la Figura 74.
+La pantalla de inicio con la barra de navegación se presenta en la Figura 78.
 
-<a id="figura-74"></a>
+<a id="figura-78"></a>
 
-**Figura 74**
+**Figura 78**
 
 *Pantalla de inicio con la barra de navegación*
 
@@ -718,48 +885,48 @@ La Landing Page presenta la propuesta de valor de OptiFlow a los propietarios de
 
 Los wireframes definen la jerarquía del contenido, la navegación y las áreas de interacción de la Landing Page. La distribución busca comunicar con claridad los beneficios para el paciente y para el establecimiento antes de aplicar el estilo visual definitivo.
 
-Presentación inicial de OptiFlow con el mensaje principal y los datos destacados de la propuesta (ver Figura 75).
+Presentación inicial de OptiFlow con el mensaje principal y los datos destacados de la propuesta (ver Figura 79).
 
 
-<a id="figura-75"></a>
+<a id="figura-79"></a>
 
-**Figura 75**
+**Figura 79**
 
 *Wireframe de la sección de inicio de la Landing Page*
 
 ![Landing page inicio.png](assets/cap3/wireframes/wireframe_landing_1.png)
 
 
-Se presentan los objetivos y beneficios de OptiFlow (ver Figura 76).
+Se presentan los objetivos y beneficios de OptiFlow (ver Figura 80).
 
 
-<a id="figura-76"></a>
+<a id="figura-80"></a>
 
-**Figura 76**
+**Figura 80**
 
 *Wireframe de la sección de misión de la Landing Page*
 
 ![Landing page mision.png](assets/cap3/wireframes/wireframe_landing_2.png)
 
 
-Se presenta la distribución de la sección de precios y de los integrantes del equipo (ver Figura 77).
+Se presenta la distribución de la sección de precios y de los integrantes del equipo (ver Figura 81).
 
 
-<a id="figura-77"></a>
+<a id="figura-81"></a>
 
-**Figura 77**
+**Figura 81**
 
 *Wireframe de la sección de precios de la Landing Page*
 
 ![Landing page precios.png](assets/cap3/wireframes/wireframe_landing_3.png)
 
 
-Se muestra el espacio previsto para reseñas y la sección final de la página (ver Figura 78).
+Se muestra el espacio previsto para reseñas y la sección final de la página (ver Figura 82).
 
 
-<a id="figura-78"></a>
+<a id="figura-82"></a>
 
-**Figura 78**
+**Figura 82**
 
 *Wireframe de la sección de reseñas de la Landing Page*
 
@@ -768,12 +935,12 @@ Se muestra el espacio previsto para reseñas y la sección final de la página (
 
 #### 3.1.3.2. Landing Page Mock-up
 
-El mock-up aplica la identidad visual de OptiFlow a la estructura definida en los wireframes. Permite revisar colores, tipografía, componentes y jerarquía de información antes de su implementación en la Landing Page (ver Figura 79).
+El mock-up aplica la identidad visual de OptiFlow a la estructura definida en los wireframes. Permite revisar colores, tipografía, componentes y jerarquía de información antes de su implementación en la Landing Page (ver Figura 83).
 
 
-<a id="figura-79"></a>
+<a id="figura-83"></a>
 
-**Figura 79**
+**Figura 83**
 
 *Mock-up de la Landing Page*
 
@@ -793,11 +960,11 @@ Los wireframes móviles definen la distribución de componentes, la jerarquía d
 **Sección Autenticación y Selección de Rol**
 
 
-Los Wireframes del flujo de inicio de sesión y selección de rol se observan en la Figura 80.
+Los Wireframes del flujo de inicio de sesión y selección de rol se observan en la Figura 84.
 
-<a id="figura-80"></a>
+<a id="figura-84"></a>
 
-**Figura 80**
+**Figura 84**
 
 *Wireframes del flujo de inicio de sesión y selección de rol*
 
@@ -809,11 +976,11 @@ El wireframe reúne las vistas de acceso y selección de perfil, junto con los c
 **Sección Inicio y Consulta de Receta Óptica (Paciente)**
 
 
-Los Wireframes de pantalla de inicio del paciente y ficha de receta óptica se muestran en la Figura 81.
+Los Wireframes de pantalla de inicio del paciente y ficha de receta óptica se muestran en la Figura 85.
 
-<a id="figura-81"></a>
+<a id="figura-85"></a>
 
-**Figura 81**
+**Figura 85**
 
 *Wireframes de pantalla de inicio del paciente y ficha de receta óptica*
 
@@ -825,11 +992,11 @@ La propuesta combina accesos a las funciones del paciente con una vista para con
 **Sección Búsqueda y Exploración de Monturas (Paciente)**
 
 
-Los Wireframes del módulo de búsqueda y catálogo de armazones se presentan en la Figura 82.
+Los Wireframes del módulo de búsqueda y catálogo de armazones se presentan en la Figura 86.
 
-<a id="figura-82"></a>
+<a id="figura-86"></a>
 
-**Figura 82**
+**Figura 86**
 
 *Wireframes del módulo de búsqueda y catálogo de armazones*
 
@@ -841,11 +1008,11 @@ Las vistas representan la búsqueda de ópticas y la exploración de armazones, 
 **Sección Gestión y Reserva de Citas (Paciente)**
 
 
-Los Wireframes del flujo de gestión, reprogramación y reserva de citas se observan en la Figura 83.
+Los Wireframes del flujo de gestión, reprogramación y reserva de citas se observan en la Figura 87.
 
-<a id="figura-83"></a>
+<a id="figura-87"></a>
 
-**Figura 83**
+**Figura 87**
 
 *Wireframes del flujo de gestión, reprogramación y reserva de citas*
 
@@ -857,11 +1024,11 @@ La secuencia reúne las vistas para consultar, reprogramar y reservar citas.
 **Sección Seguimiento de Pedidos y Montaje (Paciente)**
 
 
-Los Wireframes del módulo de seguimiento de pedidos en taller y entrega se muestran en la Figura 84.
+Los Wireframes del módulo de seguimiento de pedidos en taller y entrega se muestran en la Figura 88.
 
-<a id="figura-84"></a>
+<a id="figura-88"></a>
 
-**Figura 84**
+**Figura 88**
 
 *Wireframes del módulo de seguimiento de pedidos en taller y entrega*
 
@@ -873,11 +1040,11 @@ La propuesta resume el avance del pedido y sus etapas hasta la entrega; el wiref
 **Sección Perfil de Usuario, Historial y Configuración (Paciente)**
 
 
-Los Wireframes del perfil de paciente, historial clínico y panel de ajustes se presentan en la Figura 85.
+Los Wireframes del perfil de paciente, historial clínico y panel de ajustes se presentan en la Figura 89.
 
-<a id="figura-85"></a>
+<a id="figura-89"></a>
 
-**Figura 85**
+**Figura 89**
 
 *Wireframes del perfil de paciente, historial clínico y panel de ajustes*
 
@@ -889,11 +1056,11 @@ Las pantallas agrupan información del perfil, antecedentes visuales y opciones 
 **Sección Directorio Clínico y Ficha del Paciente (Personal Óptico)**
 
 
-Los Wireframes del directorio de pacientes, ficha médica, refracción y orden de trabajo se observan en la Figura 86.
+Los Wireframes del directorio de pacientes, ficha médica, refracción y orden de trabajo se observan en la Figura 90.
 
-<a id="figura-86"></a>
+<a id="figura-90"></a>
 
-**Figura 86**
+**Figura 90**
 
 *Wireframes del directorio de pacientes, ficha médica, refracción y orden de trabajo*
 
@@ -905,11 +1072,11 @@ El wireframe reúne el directorio de pacientes y vistas para registrar informaci
 **Sección Agenda y Control de Atención Clínica (Personal Óptico)**
 
 
-Los Wireframes de la agenda diaria, control de sala de espera y flujo de atención se muestran en la Figura 87.
+Los Wireframes de la agenda diaria, control de sala de espera y flujo de atención se muestran en la Figura 91.
 
-<a id="figura-87"></a>
+<a id="figura-91"></a>
 
-**Figura 87**
+**Figura 91**
 
 *Wireframes de la agenda diaria, control de sala de espera y flujo de atención*
 
@@ -921,11 +1088,11 @@ La propuesta reúne vistas para consultar la agenda y dar seguimiento a la atenc
 **Sección Control de Stock e Inventario (Personal Óptico)**
 
 
-Los Wireframes de gestión de inventario, escáner de códigos y ajuste de existencias se presentan en la Figura 88.
+Los Wireframes de gestión de inventario, escáner de códigos y ajuste de existencias se presentan en la Figura 92.
 
-<a id="figura-88"></a>
+<a id="figura-92"></a>
 
-**Figura 88**
+**Figura 92**
 
 *Wireframes de gestión de inventario, escáner de códigos y ajuste de existencias*
 
@@ -937,11 +1104,11 @@ El wireframe agrupa vistas para consultar existencias, buscar productos y regist
 **Sección Operaciones, Producción y Reportes (Personal Óptico)**
 
 
-Los Wireframes del centro de herramientas, cotizaciones, taller de producción y reportes se observan en la Figura 89.
+Los Wireframes del centro de herramientas, cotizaciones, taller de producción y reportes se observan en la Figura 93.
 
-<a id="figura-89"></a>
+<a id="figura-93"></a>
 
-**Figura 89**
+**Figura 93**
 
 *Wireframes del centro de herramientas, cotizaciones, taller de producción y reportes*
 
@@ -964,12 +1131,12 @@ Primero, se definen las tareas típicas que realizaría el usuario para completa
 - Introducir las credenciales requeridas (correo electrónico y contraseña) o completar los campos de registro.
 - Validar la información ingresada y confirmar el acceso al dashboard principal de la cuenta.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 90).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 94).
 
 
-<a id="figura-90"></a>
+<a id="figura-94"></a>
 
-**Figura 90**
+**Figura 94**
 
 *Wireflow de ingreso o registro de usuario*
 
@@ -985,12 +1152,12 @@ Primero, se definen las tareas típicas que realizaría el personal para complet
 - Completar el formulario clínico con datos personales, número de identificación, contacto y motivo de consulta inicial.
 - Guardar la ficha del paciente y verificar su inclusión en la base de datos para futuras atenciones y refracciones.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 91).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 95).
 
 
-<a id="figura-91"></a>
+<a id="figura-95"></a>
 
-**Figura 91**
+**Figura 95**
 
 *Wireflow de registro de un nuevo paciente*
 
@@ -1006,12 +1173,12 @@ Primero, se definen las tareas típicas que realizaría el usuario para completa
 - Escoger al especialista disponible, así como la fecha y franja horaria idónea mediante el calendario interactivo.
 - Revisar el resumen de la reserva y confirmar el agendamiento con emisión de comprobante y recordatorio.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 92).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 96).
 
 
-<a id="figura-92"></a>
+<a id="figura-96"></a>
 
-**Figura 92**
+**Figura 96**
 
 *Wireflow de registro de una nueva cita*
 
@@ -1027,12 +1194,12 @@ Primero, se definen las tareas típicas que realizaría el personal para complet
 - Seleccionar la sede, especialidad médica y horario sin necesidad de reingresar la información del paciente.
 - Confirmar la reserva y verificar la actualización automática en el historial de citas del paciente.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 93).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 97).
 
 
-<a id="figura-93"></a>
+<a id="figura-97"></a>
 
-**Figura 93**
+**Figura 97**
 
 *Wireflow de una nueva cita desde la ficha de un paciente*
 
@@ -1048,12 +1215,12 @@ Primero, se definen las tareas típicas que realizaría el especialista para com
 - Añadir observaciones de diagnóstico clínico, recomendaciones de uso y especificaciones técnicas de lentes/monturas.
 - Guardar la prescripción y generar la orden de trabajo clínica correspondiente para su derivación a taller o venta.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 94).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 98).
 
 
-<a id="figura-94"></a>
+<a id="figura-98"></a>
 
-**Figura 94**
+**Figura 98**
 
 *Wireflow del proceso de atención al paciente*
 
@@ -1069,12 +1236,12 @@ Primero, se definen las tareas típicas que realizaría el usuario para completa
 - Comprobar la etapa técnica actual del trabajo (corte de lunas, biselado, tratamiento antirreflejante, montaje, control de calidad).
 - Actualizar el estado de la orden hacia "Listo para entrega" y notificar la disponibilidad del producto.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 95).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 99).
 
 
-<a id="figura-95"></a>
+<a id="figura-99"></a>
 
-**Figura 95**
+**Figura 99**
 
 *Wireflow de verificación de la producción de los lentes*
 
@@ -1091,12 +1258,12 @@ Primero, se definen las tareas típicas que realizaría el paciente para complet
 - Probar virtualmente la montura con la cámara frontal del celular mediante el probador virtual.
 - Seleccionar la opción de reserva física en tienda o vincular el armazón a su próxima cita presencial.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 96).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 100).
 
 
-<a id="figura-96"></a>
+<a id="figura-100"></a>
 
-**Figura 96**
+**Figura 100**
 
 *Wireflow de catálogo y reserva de monturas*
 
@@ -1112,12 +1279,12 @@ Primero, se definen las tareas típicas que realizaría el paciente para complet
 - Visualizar la línea de tiempo de seguimiento (en laboratorio, biselado, control de calidad, disponible para retiro).
 - Consultar los detalles de la sede de recojo o comunicarse con soporte ante dudas sobre su entrega.
 
-Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 97).
+Luego, se muestra el resultado de la traducción de las acciones a pantallas (ver Figura 101).
 
 
-<a id="figura-97"></a>
+<a id="figura-101"></a>
 
-**Figura 97**
+**Figura 101**
 
 *Wireflow de consulta de pedidos*
 
@@ -1132,11 +1299,11 @@ En esta sección se presentan los mockups de alta fidelidad de la aplicación m�
 **Sección Inicio y Dashboard (Paciente / Personal)**
 
 
-Los mockups de la pantalla de inicio y panel principal se muestran en la Figura 98.
+Los mockups de la pantalla de inicio y panel principal se muestran en la Figura 102.
 
-<a id="figura-98"></a>
+<a id="figura-102"></a>
 
-**Figura 98**
+**Figura 102**
 
 *Mockups de la pantalla de inicio y panel principal*
 
@@ -1148,11 +1315,11 @@ El mockup presenta la pantalla principal y sus accesos a las funciones del pacie
 **Sección Búsqueda y Exploración de Monturas (Paciente)**
 
 
-Los mockups del módulo de búsqueda y catálogo de armazones se presentan en la Figura 99.
+Los mockups del módulo de búsqueda y catálogo de armazones se presentan en la Figura 103.
 
-<a id="figura-99"></a>
+<a id="figura-103"></a>
 
-**Figura 99**
+**Figura 103**
 
 *Mockups del módulo de búsqueda y catálogo de armazones*
 
@@ -1164,11 +1331,11 @@ El mockup reúne la búsqueda de ópticas, el mapa de ópticas cercanas, la expl
 **Sección Gestión y Reserva de Citas (Paciente)**
 
 
-Los mockups del flujo de gestión y reserva de citas se observan en la Figura 100.
+Los mockups del flujo de gestión y reserva de citas se observan en la Figura 104.
 
-<a id="figura-100"></a>
+<a id="figura-104"></a>
 
-**Figura 100**
+**Figura 104**
 
 *Mockups del flujo de gestión y reserva de citas*
 
@@ -1180,11 +1347,11 @@ El mockup representa el proceso propuesto para consultar opciones y reservar una
 **Sección Consulta de Receta Óptica (Paciente)**
 
 
-Los mockups del visor de recetas ópticas y prescripción médica se muestran en la Figura 101.
+Los mockups del visor de recetas ópticas y prescripción médica se muestran en la Figura 105.
 
-<a id="figura-101"></a>
+<a id="figura-105"></a>
 
-**Figura 101**
+**Figura 105**
 
 *Mockups del visor de recetas ópticas y prescripción médica*
 
@@ -1196,11 +1363,11 @@ El mockup presenta la consulta de la receta óptica y sus datos principales.
 **Sección Seguimiento de Pedidos y Montaje (Paciente)**
 
 
-Los mockups del módulo de seguimiento de pedidos en taller y entrega se presentan en la Figura 102.
+Los mockups del módulo de seguimiento de pedidos en taller y entrega se presentan en la Figura 106.
 
-<a id="figura-102"></a>
+<a id="figura-106"></a>
 
-**Figura 102**
+**Figura 106**
 
 *Mockups del módulo de seguimiento de pedidos en taller y entrega*
 
@@ -1212,11 +1379,11 @@ El mockup representa la consulta de pedidos y las etapas de seguimiento propuest
 **Sección Directorio Clínico y Ficha del Paciente (Personal Óptico)**
 
 
-Los mockups del directorio de pacientes, ficha médica y registro de consulta se observan en la Figura 103.
+Los mockups del directorio de pacientes, ficha médica y registro de consulta se observan en la Figura 107.
 
-<a id="figura-103"></a>
+<a id="figura-107"></a>
 
-**Figura 103**
+**Figura 107**
 
 *Mockups del directorio de pacientes, ficha médica y registro de consulta*
 
@@ -1228,11 +1395,11 @@ El mockup reúne el directorio de pacientes y las vistas propuestas para consult
 **Sección Agenda Diaria y Control de Atención (Personal Óptico)**
 
 
-Los mockups de la agenda diaria, control de sala de espera y flujo de turnos se muestran en la Figura 104.
+Los mockups de la agenda diaria, control de sala de espera y flujo de turnos se muestran en la Figura 108.
 
-<a id="figura-104"></a>
+<a id="figura-108"></a>
 
-**Figura 104**
+**Figura 108**
 
 *Mockups de la agenda diaria, control de sala de espera y flujo de turnos*
 
@@ -1244,11 +1411,11 @@ El mockup presenta la agenda diaria y los estados propuestos para dar seguimient
 **Sección Control de Stock e Inventario (Personal Óptico)**
 
 
-Los mockups de gestión de inventario, escáner de códigos y fichas de producto se presentan en la Figura 105.
+Los mockups de gestión de inventario, escáner de códigos y fichas de producto se presentan en la Figura 109.
 
-<a id="figura-105"></a>
+<a id="figura-109"></a>
 
-**Figura 105**
+**Figura 109**
 
 *Mockups de gestión de inventario, escáner de códigos y fichas de producto*
 
@@ -1260,11 +1427,11 @@ El mockup reúne la consulta del catálogo, las existencias y las vistas propues
 **Sección Operaciones, Producción en Taller y Reportes (Personal Óptico)**
 
 
-Los mockups del centro de herramientas, cotizaciones, taller y analítica se observan en la Figura 106.
+Los mockups del centro de herramientas, cotizaciones, taller y analítica se observan en la Figura 110.
 
-<a id="figura-106"></a>
+<a id="figura-110"></a>
 
-**Figura 106**
+**Figura 110**
 
 *Mockups del centro de herramientas, cotizaciones, taller y analítica*
 
@@ -1283,11 +1450,11 @@ A continuación, se presentan los user flows desarrollados para los flujos repre
 
 *Happy Path*
 
-El recorrido propuesto cubre la selección de una óptica, un horario y la confirmación de la cita (ver Figura 107).
+El recorrido propuesto cubre la selección de una óptica, un horario y la confirmación de la cita (ver Figura 111).
 
-<a id="figura-107"></a>
+<a id="figura-111"></a>
 
-**Figura 107**
+**Figura 111**
 
 *User flow de reserva de una cita*
 
@@ -1301,11 +1468,11 @@ Como alternativas, se consideran la pérdida de disponibilidad del horario y un 
 
 *Happy Path*
 
-El recorrido propuesto muestra la búsqueda de una montura y la consulta de su información para evaluar su disponibilidad (ver Figura 108).
+El recorrido propuesto muestra la búsqueda de una montura y la consulta de su información para evaluar su disponibilidad (ver Figura 112).
 
-<a id="figura-108"></a>
+<a id="figura-112"></a>
 
-**Figura 108**
+**Figura 112**
 
 *User flow de búsqueda y selección de monturas*
 
@@ -1319,11 +1486,11 @@ Como alternativas, se consideran una búsqueda sin resultados y la falta de exis
 
 *Happy Path*
 
-El recorrido propuesto representa la consulta del estado de un pedido y de la información prevista para su entrega (ver Figura 109).
+El recorrido propuesto representa la consulta del estado de un pedido y de la información prevista para su entrega (ver Figura 113).
 
-<a id="figura-109"></a>
+<a id="figura-113"></a>
 
-**Figura 109**
+**Figura 113**
 
 *User flow de seguimiento de pedidos*
 
@@ -1337,11 +1504,11 @@ Como alternativa, se contempla que una observación de calidad requiera ajustar 
 
 *Happy Path*
 
-El recorrido propuesto permite consultar la receta óptica y sus datos principales (ver Figura 110).
+El recorrido propuesto permite consultar la receta óptica y sus datos principales (ver Figura 114).
 
-<a id="figura-110"></a>
+<a id="figura-114"></a>
 
-**Figura 110**
+**Figura 114**
 
 *User flow de consulta de receta óptica*
 
@@ -1355,11 +1522,11 @@ Como alternativas, se consideran la ausencia de una receta registrada y la neces
 
 *Happy Path*
 
-El recorrido propuesto muestra la consulta de la agenda y la actualización del estado de atención (ver Figura 111).
+El recorrido propuesto muestra la consulta de la agenda y la actualización del estado de atención (ver Figura 115).
 
-<a id="figura-111"></a>
+<a id="figura-115"></a>
 
-**Figura 111**
+**Figura 115**
 
 *User flow de gestión de agenda y atención clínica*
 
@@ -1373,11 +1540,11 @@ Como alternativas, se consideran la inasistencia del paciente y la reprogramaci�
 
 *Happy Path*
 
-El recorrido propuesto muestra cómo el personal agenda una cita desde el registro del paciente (ver Figura 112).
+El recorrido propuesto muestra cómo el personal agenda una cita desde el registro del paciente (ver Figura 116).
 
-<a id="figura-112"></a>
+<a id="figura-116"></a>
 
-**Figura 112**
+**Figura 116**
 
 *User flow de agendamiento de cita por el personal*
 
@@ -1391,11 +1558,11 @@ Como alternativa, se contempla que el horario elegido no esté disponible.
 
 *Happy Path*
 
-El recorrido propuesto representa el registro de un paciente y de la información de su evaluación visual (ver Figura 113).
+El recorrido propuesto representa el registro de un paciente y de la información de su evaluación visual (ver Figura 117).
 
-<a id="figura-113"></a>
+<a id="figura-117"></a>
 
-**Figura 113**
+**Figura 117**
 
 *User flow de registro de paciente y evaluación visual*
 
@@ -1409,11 +1576,11 @@ Como alternativa, se considera el intento de guardar una ficha clínica con dato
 
 *Happy Path*
 
-El recorrido propuesto representa la elaboración de una cotización y su conversión en venta (ver Figura 114).
+El recorrido propuesto representa la elaboración de una cotización y su conversión en venta (ver Figura 118).
 
-<a id="figura-114"></a>
+<a id="figura-118"></a>
 
-**Figura 114**
+**Figura 118**
 
 *User flow de cotización y confirmación de venta*
 
@@ -1427,11 +1594,11 @@ Como alternativas, se consideran el rechazo de la cotización y la decisión de 
 
 *Happy Path*
 
-El recorrido propuesto representa la consulta de un producto mediante escaneo y la gestión de sus movimientos de inventario (ver Figura 115).
+El recorrido propuesto representa la consulta de un producto mediante escaneo y la gestión de sus movimientos de inventario (ver Figura 119).
 
-<a id="figura-115"></a>
+<a id="figura-119"></a>
 
-**Figura 115**
+**Figura 119**
 
 *User flow de control de inventario y escaneo de productos*
 
@@ -1445,11 +1612,11 @@ Como alternativas, se consideran un código ilegible y un producto que no figure
 
 *Happy Path*
 
-El recorrido propuesto reúne la supervisión de órdenes de producción y la consulta de reportes (ver Figura 116).
+El recorrido propuesto reúne la supervisión de órdenes de producción y la consulta de reportes (ver Figura 120).
 
-<a id="figura-116"></a>
+<a id="figura-120"></a>
 
-**Figura 116**
+**Figura 120**
 
 *User flow de supervisión de producción, alertas y reportes*
 
@@ -1463,11 +1630,11 @@ Como alternativa, se contempla una demora en producción que requiera revisar la
 
 ##### Landing Page Prototyping:
 
-La captura del video del prototipo de la Landing Page se muestra en la Figura 117.
+La captura del video del prototipo de la Landing Page se muestra en la Figura 121.
 
-<a id="figura-117"></a>
+<a id="figura-121"></a>
 
-**Figura 117**
+**Figura 121**
 
 *Captura del video del prototipo de la Landing Page*
 
