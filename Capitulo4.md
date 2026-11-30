@@ -50,7 +50,7 @@ El logo de Android Studio se observa en la Figura 118.
 ![android-studio-logo.png](assets/cap4/ExternalAppsForDesign/android-studio-logo.png)
 
 
-En el Sprint 1 se utilizó como entorno de desarrollo integrado (IDE) del cliente Android/Kotlin. Además, se emplean el Android SDK, Gradle para la gestión de dependencias y la compilación, el Android Emulator para pruebas durante el desarrollo y un dispositivo físico con depuración USB para validar el funcionamiento real de la aplicación. Ese cliente se desarrolla en Kotlin, cuya adopción en proyectos Android resulta costo-efectiva frente a Java sin afectar la calidad percibida por los usuarios (Coppola et al., 2025), y su interfaz se construye con Jetpack Compose (Google, s. f.-d). El proyecto fija una versión mínima del SDK (API 26), porque la evolución de la API de Android genera problemas de compatibilidad que deben controlarse durante el desarrollo (Mahmud et al., 2024).
+En el Sprint 1 se utilizó como entorno de desarrollo integrado (IDE) del cliente Android/Kotlin. Además, se emplean el Android SDK, Gradle para la gestión de dependencias y la compilación, el Android Emulator para pruebas durante el desarrollo y un dispositivo físico con depuración USB para validar el funcionamiento real de la aplicación. Ese cliente se desarrolla en Kotlin, cuya adopción en proyectos Android resulta costo-efectiva frente a Java sin afectar la calidad percibida por los usuarios (Coppola et al., 2025), y su interfaz se construye con Jetpack Compose (Google, s. f.-g). El proyecto fija una versión mínima del SDK (API 26), porque la evolución de la API de Android genera problemas de compatibilidad que deben controlarse durante el desarrollo (Mahmud et al., 2024).
 
 Ruta de descarga: https://developer.android.com/studio
 
@@ -110,7 +110,7 @@ Ruta de referencia: https://miro.com
 
 ##### Flutter y Dart
 
-Para AV2 se incorpora [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). La revisión `0344413` define la versión `1.0.0+1` y exige Dart `>=3.5.0 <4.0.0`. Utiliza `go_router` para las rutas, `provider` para el estado, `http` para las solicitudes y `shared_preferences` para datos locales de sesión y preferencias. Las dependencias se encuentran declaradas en `pubspec.yaml`.
+El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`.
 
 La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
@@ -148,7 +148,7 @@ Los repositorios del proyecto se detallan en la Tabla 107.
 | Landing Page | [Logix-OptiFlow-landing-page](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page) |
 | Web Services | [Logix-OptiFlow-Back-End](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End) |
 | Aplicación Android (Kotlin) | [Logix-OptiFlow-Mobile](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Mobile) |
-| Aplicación Flutter (AV2, en desarrollo) | [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter) |
+| Aplicación Flutter (multiplataforma) | [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter) |
 
 El informe utiliza ramas por alcance y Pull Requests hacia `develop`. La revisión del Sprint 2 identifica también los repositorios que publican directamente en `main`, como Flutter y la Landing Page, sin atribuirles un flujo de integración que no consta en el historial.
 
@@ -236,7 +236,7 @@ El backend se organiza en Domain, Application, Interface e Infrastructure por co
 
 #### 4.1.4. Software Deployment Configuration
 
-La Landing Page se publica en **GitHub Pages**, los Web Services se despliegan en **Render** mediante Docker (Render, s. f.) y la aplicación móvil se distribuye a través de **Firebase App Distribution** (Google, s. f.-b). Además, el backend se integra con la Pasarela de Pagos y con **Firebase Cloud Messaging** (Google, s. f.-c), y la aplicación móvil con **OpenStreetMap** mediante osmdroid (OpenStreetMap Foundation, s. f.; osmdroid, s. f.), la base de datos local Room (Google, s. f.-f), la cámara mediante CameraX (Google, s. f.-a) y ML Kit (Google, s. f.-e), que lee los códigos de barras y detecta el rostro en el propio dispositivo. A continuación se describe la configuración de cada producto; la evidencia de cada despliegue se presenta en las secciones 4.2.1.8 (Sprint 1) y 4.2.2.8 (Sprint 2). La aplicación Flutter de AV2 se encuentra en desarrollo y su configuración se describe por separado.
+La Landing Page se publica en **GitHub Pages**, los Web Services se despliegan en **Render** mediante Docker (Render, s. f.) y la aplicación móvil se distribuye a través de **Firebase App Distribution** (Google, s. f.-e). Además, el backend se integra con la Pasarela de Pagos y con **Firebase Cloud Messaging** (Google, s. f.-f), y la aplicación móvil con **OpenStreetMap** mediante osmdroid (OpenStreetMap Foundation, s. f.; osmdroid, s. f.), la base de datos local Room (Google, s. f.-i), la cámara mediante CameraX (Google, s. f.-b) y ML Kit (Google, s. f.-h), que lee los códigos de barras y detecta el rostro en el propio dispositivo. A continuación se describe la configuración de cada producto; la evidencia de cada despliegue se presenta en las secciones 4.2.1.8 (Sprint 1) y 4.2.2.8 (Sprint 2). La aplicación Flutter de AV2 se encuentra en desarrollo y su configuración se describe por separado.
 
 ##### Landing Page
 
@@ -274,9 +274,15 @@ El código revisado contiene las migraciones V1 a V9 y 27 tablas en una base Pos
 5. El APK se carga en **Firebase App Distribution** dentro del proyecto `optiflow-d5022` y la versión se distribuye al grupo `optiflow-testers`, formado por los integrantes del equipo.
 6. Los evaluadores reciben la invitación por correo o se unen al grupo mediante el vínculo de invitación [https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8), e instalan la aplicación en sus dispositivos Android. Cada versión nueva aumenta `versionCode` en `app/build.gradle.kts` para instalarse sobre la anterior.
 
-##### Aplicación Flutter (AV2)
+##### Aplicación Flutter
 
-El cliente Flutter de AV2 se configura mediante `--dart-define=API_BASE_URL=...`. Antes de construir el APK, se deben adaptar y comprobar las subrutas, el formato de sesión y el encabezado Bearer descritos en 4.2.2.4. Después se ejecutan el análisis y las pruebas, se genera la versión elegida y se instala en un dispositivo para verificar el flujo. La versión y el enlace de distribución se registran en 4.2.2.8. El proyecto publicado utiliza `shared_preferences`; no se afirma que incluya Room o que sus vistas de demostración estén conectadas a todos los módulos del backend.
+El cliente Flutter usa por defecto `https://logix-optiflow-back-end.onrender.com/api/v1/`. Para otro servidor se compila con `--dart-define=API_BASE_URL=...`; `ApiClient` agrega `/api/v1/` cuando la dirección no lo incluye, de modo que todas las rutas quedan versionadas. Las solicitudes protegidas llevan el encabezado `Authorization: Bearer <token>`, y el inicio de sesión descarta el token de una cuenta anterior. La versión release se firma con el archivo `android/key.properties`, que no se sube al repositorio, y se construye con:
+
+```powershell
+flutter build apk --release --dart-define=API_BASE_URL=https://logix-optiflow-back-end.onrender.com/api/v1/
+```
+
+Antes de generar el APK se ejecutan `flutter analyze` y `flutter test`. La alineación del cliente con los Web Services se detalla en el [Anexo L](Anexos.md#anexo-l-alineación-del-cliente-flutter-con-los-web-services).
 
 ##### Deployment Diagram
 
@@ -1634,6 +1640,8 @@ La aplicación Android en Kotlin ya consume la API `/api/v1`: usa 64 de las 70 o
 
 Archivos revisados: [cliente HTTP Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/data/optiflow_api.dart), [controlador de estado](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/blob/03444133bb4889773dda3b250c708e315bb545b6/lib/state/optiflow_controller.dart) y controladores del backend de la misma versión.
 
+**Seguimiento para TB2.** Las diferencias de la Tabla 130 se corrigieron en el cliente Flutter a partir del commit [f6b4acb](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/f6b4acb5ea6ea394138ec57f2027e6904d7519d7) del 11/11/2026. La correspondencia entre cada fila y el código actual se registra en la [Tabla L1](Anexos.md#tabla-l1).
+
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
 Las pruebas se corrieron el 11/11/2026 sobre el backend `71ed60c`, sin cambios en el código. La Tabla 131 muestra los commits de pruebas del Sprint 2.
@@ -2578,3 +2586,116 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 | **Estética y diseño minimalista** | Priorizar el contenido útil y reducir elementos que compiten con la tarea. | El formulario Nueva cita organiza los datos en una columna y presenta una acción principal de confirmación al final (ver [captura](Anexos.md#figura-k8)). | Mantener esta jerarquía y limitar las indicaciones secundarias a las que ayudan a completar la reserva. |
 | **Ayuda para reconocer, diagnosticar y recuperarse de errores** | Explicar el problema y ofrecer una forma concreta de resolverlo. | El registro de hallazgos no documenta mensajes de error al guardar pacientes o cotizaciones. | Comprobar los mensajes de campo inválido, horario ocupado y fallo de conexión; indicar cómo corregir el dato sin perder lo ingresado. |
 | **Ayuda y documentación** | Ofrecer orientación accesible desde el punto en que el usuario la necesita. | En el menú Más, la opción de ayuda y documentación no abre contenido ([problema 11](Anexos.md#problema-11)). | Incorporar instrucciones breves para registrar pacientes, agendar citas, generar cotizaciones y consultar soporte. |
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+## 4.4. Autonomous Learning Feature
+
+Como feature de aprendizaje autónomo se eligió la detección de rostros en el dispositivo con Google ML Kit (Google, s. f.-h), aplicada al probador virtual de monturas (US21) del cliente Flutter en iOS. El curso trabajó Kotlin, Flutter, los Web Services y la distribución de la aplicación, pero no el análisis de la cámara en tiempo real con modelos de visión que se ejecutan en el celular.
+
+El probador virtual se integró primero en Android. La aplicación Kotlin usa `com.google.mlkit:face-detection` 16.1.7 desde el Sprint 2 y el cliente Flutter incorporó el paquete `google_mlkit_face_detection` 1.0.3 con el commit [7131386](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/713138622ec097fc7131252dd32b98faf0f162c1) (26/11/2026, Becerra Ttito, Felix Orlando). En iOS, la cámara se abría pero el detector no devolvía rostros, por lo que la montura no se dibujaba. Quispe Llacsahuanga, César Augusto investigó el problema y lo resolvió en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39), integrado en `develop` con el PR #17 en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026).
+
+### 4.4.1. Alternativas evaluadas
+
+Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 144 resume los criterios revisados en la documentación de cada una.
+
+<a id="tabla-144"></a>
+
+**Tabla 144**
+
+*Comparación de alternativas para la detección del rostro en el probador virtual*
+
+| Criterio | ML Kit Face Detection | MediaPipe Face Landmarker | ARCore Augmented Faces |
+|---|---|---|---|
+| Plataformas y Flutter | Android e iOS. En Flutter se usa el paquete `google_mlkit_face_detection`, publicado por flutter-ml.dev (flutter-ml.dev, s. f.). | Android, iOS, web y Python; para Flutter ofrece el paquete `mediapipe_vision` (Google, s. f.-d). | Android, iOS, Unity y Unreal Engine (Google, s. f.-a). La guía no incluye una opción para Flutter. |
+| Datos del rostro | Coordenadas de ojos, orejas, mejillas, nariz y boca, contornos y ángulos de giro de la cabeza (Google, s. f.-c). | 478 puntos 3D del rostro y 52 coeficientes de expresión. | Malla 3D de 468 puntos y poses por región del rostro. |
+| Ejecución | En el celular y en tiempo real, sin enviar imágenes al backend. | En el celular. | Dentro de una sesión de realidad aumentada de ARCore. |
+| Ajuste al probador | Con la posición de los ojos y el giro de la cabeza basta para ubicar, escalar e inclinar la montura. | Entrega muchos más puntos de los que usa el probador; habría que rehacer el cálculo de la montura. | Está pensada para modelos 3D sobre una malla; exigiría rehacer el probador y sus monturas. |
+| Experiencia del equipo | Ya se usa en la aplicación Kotlin con la misma lógica de ojos. | Nueva para el equipo. | Nueva para el equipo. |
+| Decisión | **Elegida.** Mantiene la misma lógica en Kotlin y Flutter. | Descartada para este incremento. | Descartada para este incremento. |
+
+### 4.4.2. Spike Story
+
+La Tabla 145 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
+
+<a id="tabla-145"></a>
+
+**Tabla 145**
+
+*Spike Story de la detección de rostros en iOS*
+
+| Campo | Contenido |
+|---|---|
+| ID | SP01 |
+| Contexto | El probador virtual (US21) detecta el rostro en Android, pero en iOS el detector no devuelve rostros. No se sabe si la causa está en la configuración del proyecto iOS, en el formato de los cuadros de la cámara o en el paquete de Flutter. |
+| Historia | **Como** desarrollador del cliente Flutter, **quiero** investigar cómo ejecutar ML Kit Face Detection en iOS **para** que el probador virtual ubique la montura igual que en Android. |
+| Criterios de aceptación | **Escenario 1:** Detección en iOS. **Dado que** el cliente se ejecuta en un iPhone con cámara frontal, **cuando** el detector procesa los cuadros de la cámara, **entonces** devuelve la posición de ambos ojos del rostro principal.<br><br>**Escenario 2:** Coordenadas consistentes. **Dado que** el detector devuelve los ojos, **cuando** el cliente convierte las coordenadas a la vista de la cámara, **entonces** las posiciones coinciden con el rostro sin giros ni reflejos de más, en iOS y en Android.<br><br>**Escenario 3:** Fallas repetidas. **Dado que** el detector falla en quince cuadros seguidos, **cuando** ocurre la última falla, **entonces** el cliente informa el error una sola vez y deja de esperar el rostro. |
+| Definition of Done | La causa queda documentada; el cambio está en un commit identificable ([81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39)); `flutter analyze` no reporta observaciones y `flutter test` se aprueba; el probador se prueba en un iPhone físico con captura; otro integrante revisa e integra el Pull Request (PR #17). |
+| Tiempo asignado | Unas 6 horas, con pausas, el 27/11/2026. |
+
+### 4.4.3. Proceso de aprendizaje y hallazgos
+
+La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 146 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
+
+<a id="tabla-146"></a>
+
+**Tabla 146**
+
+*Hallazgos de la investigación y cambios aplicados*
+
+| Hallazgo | Qué se aprendió | Cambio aplicado |
+|---|---|---|
+| Recursos del modelo | En iOS, el detector necesita el paquete de recursos `GoogleMVFaceDetectorResources.bundle` dentro de la aplicación, como indica la guía del paquete. | Se copiaron los doce archivos del modelo en `ios/Runner/GoogleMVFaceDetectorResources.bundle`, se agregaron a los recursos de `Runner` en `project.pbxproj` y se marcaron como binarios en `.gitattributes`. |
+| Enlazado del SDK | La guía del paquete pide las opciones de enlazado `-ObjC` y `-all_load` cuando las dependencias de iOS se integran con Swift Package Manager. | Se agregaron a `OTHER_LDFLAGS` en las configuraciones Debug, Release y Profile. |
+| Orientación de los cuadros | En iOS, el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación que se le pasa. En Android, el cuadro llega acostado según el sensor. | En iOS se envía una rotación de 0° y no se vuelve a reflejar la imagen; en Android se conservan la orientación del sensor y el reflejo de la cámara frontal. |
+| Diagnóstico en el celular | Los errores del detector se descartaban sin registro, por lo que no se sabía por qué no aparecía el rostro. | Se agregó el modo `--dart-define=TRYON_DEBUG=true`, que muestra los cuadros analizados, los rostros vistos, los fallos seguidos, el tamaño, formato y rotación del cuadro y el último error. Tras quince fallos seguidos, `onDetectorError` avisa a la pantalla. |
+| Simulador de iOS | El simulador no tiene cámara, así que la prueba exige un iPhone físico. | El README del repositorio indica que el probador avisa que no está disponible en el simulador. |
+
+**Registro personal de aprendizaje.** La Tabla 147 resume las actividades, los errores y las fuentes de la investigación.
+
+<a id="tabla-147"></a>
+
+**Tabla 147**
+
+*Registro de aprendizaje de la feature autónoma*
+
+| Fecha | Actividad | Resultado o error encontrado | Fuente consultada |
+|---|---|---|---|
+| 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
+| 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 217](#figura-217)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
+
+### 4.4.4. Integración y pruebas
+
+El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 148.
+
+<a id="tabla-148"></a>
+
+**Tabla 148**
+
+*Pruebas del probador virtual en dispositivos físicos*
+
+| Dispositivo | Sistema operativo | Resultado | Evidencia |
+|---|---|---|---|
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 217](#figura-217) y [218](#figura-218) |
+| Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
+
+<a id="figura-217"></a>
+
+**Figura 217**
+
+*Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
+
+<img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
+
+<a id="figura-218"></a>
+
+**Figura 218**
+
+*Aplicación Logix OptiFlow instalada en el iPhone de prueba*
+
+<img src="assets/cap4/tb2/flutter-ios-icono.png" alt="Ícono de la aplicación Logix OptiFlow en la pantalla de inicio del iPhone" width="200">
+
+*Nota.* Capturas propias tomadas en el iPhone de Quispe Llacsahuanga, César Augusto, con la revisión que incluye el commit 81edf5d.
+
