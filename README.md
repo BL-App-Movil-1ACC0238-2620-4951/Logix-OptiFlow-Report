@@ -433,6 +433,11 @@ Las contribuciones por integrante al repositorio del informe durante AV2 se pres
   - [4.3.1. Diseño de entrevistas](Capitulo4.md#431-diseño-de-entrevistas)
   - [4.3.2. Registro de entrevistas](Capitulo4.md#432-registro-de-entrevistas)
   - [4.3.3. Evaluaciones según heurísticas](Capitulo4.md#433-evaluaciones-según-heurísticas)
+- [4.4. Autonomous Learning Feature](Capitulo4.md#44-autonomous-learning-feature)
+  - [4.4.1. Alternativas evaluadas](Capitulo4.md#441-alternativas-evaluadas)
+  - [4.4.2. Spike Story](Capitulo4.md#442-spike-story)
+  - [4.4.3. Proceso de aprendizaje y hallazgos](Capitulo4.md#443-proceso-de-aprendizaje-y-hallazgos)
+  - [4.4.4. Integración y pruebas](Capitulo4.md#444-integración-y-pruebas)
 
 
 ## [Conclusiones](Conclusiones.md)
