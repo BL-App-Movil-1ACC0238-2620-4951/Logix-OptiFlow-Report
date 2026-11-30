@@ -949,31 +949,79 @@ El backlog relaciona las historias con su prioridad y estimación para organizar
 *Product Backlog de OptiFlow*
 
 
-| # Orden | User Story Id | Título | Descripción | Story Points (1/2/3/5/8) |
-| :--- | :--- | :--- | :--- | :---: |
-| **1** | **US01** | Inicio de sesión en la aplicación móvil | **Como** usuario de la óptica (administrador, optómetra o asesor), **quiero** iniciar sesión en la plataforma móvil **para** acceder de forma segura a las funcionalidades correspondientes a mi rol. | **3** |
-| **2** | **US02** | Registro de pacientes desde el móvil | **Como** optómetra o asesor de ventas, **quiero** registrar nuevos pacientes directamente desde la aplicación móvil **para** gestionar su información dentro del sistema de la óptica. | **5** |
-| **3** | **US03** | Gestión de historia clínica electrónica | **Como** optómetra, **quiero** registrar y actualizar la historia clínica electrónica del paciente **para** mantener un control organizado de sus evaluaciones visuales. | **8** |
-| **4** | **US04** | Consulta de historial clínico y receta | **Como** paciente, **quiero** consultar mi historial clínico y receta desde la aplicación **para** acceder fácilmente a mi información visual. | **5** |
-| **5** | **US05** | Búsqueda de ópticas y disponibilidad de atención | **Como** paciente, **quiero** buscar ópticas disponibles, verlas en un mapa y consultar su disponibilidad de atención **para** elegir dónde recibir el servicio. | **5** |
-| **6** | **US06** | Reserva de cita para atención optométrica | **Como** paciente, **quiero** reservar una cita para atención optométrica **para** programar mi visita de manera rápida y organizada. | **8** |
-| **7** | **US07** | Consulta de inventario mediante escáner móvil | **Como** asesor de ventas, **quiero** escanear el código de una montura **para** consultar su stock y precio en tiempo real frente al cliente. | **5** |
-| **8** | **US08** | Generación de cotización vinculada a receta | **Como** asesor de ventas, **quiero** generar una cotización vinculada a la receta del paciente **para** elaborar un presupuesto de manera rápida y precisa. | **5** |
-| **9** | **US09** | Gestión de catálogo de monturas | **Como** asesor de ventas, **quiero** consultar y gestionar el catálogo de monturas **para** ofrecer productos disponibles de acuerdo con las necesidades del paciente. | **5** |
-| **10** | **US10** | Gestión de órdenes de trabajo | **Como** técnico de laboratorio o administrador, **quiero** gestionar las órdenes de trabajo mediante un tablero Kanban **para** controlar visualmente el proceso de fabricación de los lentes. | **8** |
-| **11** | **US11** | Seguimiento del estado de pedidos | **Como** paciente, **quiero** consultar el estado de mi pedido **para** conocer el avance de la elaboración de mis lentes. | **5** |
-| **12** | **US12** | Notificaciones del progreso de pedidos | **Como** paciente, **quiero** recibir notificaciones sobre el progreso de mi pedido **para** conocer oportunamente los cambios en su estado. | **5** |
-| **13** | **US13** | Recordatorios de control visual | **Como** paciente, **quiero** recibir recordatorios de mi cita y de mi próximo control visual **para** mantener un seguimiento periódico de mi salud visual. | **3** |
-| **14** | **US14** | Alertas de stock crítico | **Como** administrador, **quiero** visualizar alertas de stock crítico **para** identificar oportunamente los productos que necesitan reposición. | **5** |
-| **15** | **US15** | Historial de movimientos de inventario | **Como** administrador, **quiero** consultar el historial de movimientos de inventario **para** mantener la trazabilidad de los productos de la óptica. | **5** |
-| **16** | **US16** | Gestión de permisos por roles | **Como** administrador, **quiero** gestionar permisos según los roles de los usuarios **para** controlar el acceso a las funcionalidades e información de la aplicación. | **5** |
-| **17** | **US17** | Registro de ventas y pagos | **Como** administrador, **quiero** registrar las ventas y pagos realizados **para** mantener actualizado el control comercial de la óptica. | **8** |
-| **18** | **US18** | Dashboard de métricas operativas | **Como** administrador, **quiero** visualizar un dashboard con métricas operativas y comerciales **para** conocer el rendimiento de la óptica y facilitar la toma de decisiones. | **8** |
-| **19** | **US19** | Generación y exportación de reportes | **Como** administrador, **quiero** generar y exportar reportes de las operaciones de la óptica **para** analizar y compartir información relevante del negocio. | **5** |
-| **20** | **US20** | Consulta de información sin conexión | **Como** usuario de la aplicación, **quiero** consultar la última información descargada cuando no tenga conexión a internet **para** evitar interrupciones en la consulta. | **5** |
-| **21** | **US21** | Probador virtual de monturas | **Como** paciente, **quiero** probarme virtualmente las monturas del catálogo con la cámara de mi celular **para** elegir el modelo que mejor se adapta a mi rostro. | **8** |
+| # Orden | User Story Id | Título | Descripción | Story Points (1/2/3/5/8) | Sprint / alcance de TB2 |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **1** | **US01** | Inicio de sesión en la aplicación móvil | **Como** usuario de la óptica (administrador, optómetra o asesor), **quiero** iniciar sesión en la plataforma móvil **para** acceder de forma segura a las funcionalidades correspondientes a mi rol. | **3** | Sprint 2; integración y regresión de roles en Sprint 3. |
+| **2** | **US02** | Registro de pacientes desde el móvil | **Como** optómetra o asesor de ventas, **quiero** registrar nuevos pacientes directamente desde la aplicación móvil **para** gestionar su información dentro del sistema de la óptica. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **3** | **US03** | Gestión de historia clínica electrónica | **Como** optómetra, **quiero** registrar y actualizar la historia clínica electrónica del paciente **para** mantener un control organizado de sus evaluaciones visuales. | **8** | Sprint 3: implementación y cierre de aceptación. |
+| **4** | **US04** | Consulta de historial clínico y receta | **Como** paciente, **quiero** consultar mi historial clínico y receta desde la aplicación **para** acceder fácilmente a mi información visual. | **5** | Sprint 2; integración y regresión de roles en Sprint 3. |
+| **5** | **US05** | Búsqueda de ópticas y disponibilidad de atención | **Como** paciente, **quiero** buscar ópticas disponibles, verlas en un mapa y consultar su disponibilidad de atención **para** elegir dónde recibir el servicio. | **5** | Sprint 1; regresión en Kotlin y Flutter en Sprint 3. |
+| **6** | **US06** | Reserva de cita para atención optométrica | **Como** paciente, **quiero** reservar una cita para atención optométrica **para** programar mi visita de manera rápida y organizada. | **8** | Sprint 1; regresión en Kotlin y Flutter en Sprint 3. |
+| **7** | **US07** | Consulta de inventario mediante escáner móvil | **Como** asesor de ventas, **quiero** escanear el código de una montura **para** consultar su stock y precio en tiempo real frente al cliente. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **8** | **US08** | Generación de cotización vinculada a receta | **Como** asesor de ventas, **quiero** generar una cotización vinculada a la receta del paciente **para** elaborar un presupuesto de manera rápida y precisa. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **9** | **US09** | Gestión de catálogo de monturas | **Como** asesor de ventas, **quiero** consultar y gestionar el catálogo de monturas **para** ofrecer productos disponibles de acuerdo con las necesidades del paciente. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **10** | **US10** | Gestión de órdenes de trabajo | **Como** técnico de laboratorio o administrador, **quiero** gestionar las órdenes de trabajo mediante un tablero Kanban **para** controlar visualmente el proceso de fabricación de los lentes. | **8** | Sprint 3: implementación y cierre de aceptación. |
+| **11** | **US11** | Seguimiento del estado de pedidos | **Como** paciente, **quiero** consultar el estado de mi pedido **para** conocer el avance de la elaboración de mis lentes. | **5** | Sprint 2; integración y regresión de roles en Sprint 3. |
+| **12** | **US12** | Notificaciones del progreso de pedidos | **Como** paciente, **quiero** recibir notificaciones sobre el progreso de mi pedido **para** conocer oportunamente los cambios en su estado. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **13** | **US13** | Recordatorios de control visual | **Como** paciente, **quiero** recibir recordatorios de mi cita y de mi próximo control visual **para** mantener un seguimiento periódico de mi salud visual. | **3** | Sprint 3: implementación y cierre de aceptación. |
+| **14** | **US14** | Alertas de stock crítico | **Como** administrador, **quiero** visualizar alertas de stock crítico **para** identificar oportunamente los productos que necesitan reposición. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **15** | **US15** | Historial de movimientos de inventario | **Como** administrador, **quiero** consultar el historial de movimientos de inventario **para** mantener la trazabilidad de los productos de la óptica. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **16** | **US16** | Gestión de permisos por roles | **Como** administrador, **quiero** gestionar permisos según los roles de los usuarios **para** controlar el acceso a las funcionalidades e información de la aplicación. | **5** | Sprint 2; integración y regresión de roles en Sprint 3. |
+| **17** | **US17** | Registro de ventas y pagos | **Como** administrador, **quiero** registrar las ventas y pagos realizados **para** mantener actualizado el control comercial de la óptica. | **8** | Sprint 3: implementación y cierre de aceptación. |
+| **18** | **US18** | Dashboard de métricas operativas | **Como** administrador, **quiero** visualizar un dashboard con métricas operativas y comerciales **para** conocer el rendimiento de la óptica y facilitar la toma de decisiones. | **8** | Sprint 3: implementación y cierre de aceptación. |
+| **19** | **US19** | Generación y exportación de reportes | **Como** administrador, **quiero** generar y exportar reportes de las operaciones de la óptica **para** analizar y compartir información relevante del negocio. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **20** | **US20** | Consulta de información sin conexión | **Como** usuario de la aplicación, **quiero** consultar la última información descargada cuando no tenga conexión a internet **para** evitar interrupciones en la consulta. | **5** | Sprint 3: implementación y cierre de aceptación. |
+| **21** | **US21** | Probador virtual de monturas | **Como** paciente, **quiero** probarme virtualmente las monturas del catálogo con la cámara de mi celular **para** elegir el modelo que mejor se adapta a mi rostro. | **8** | Sprint 3: implementación y cierre de aceptación. |
+
+
+### 2.4.4. Spike Stories
+
+Las historias de investigación resuelven una duda antes de extender la implementación. Para el cierre de TB2 se registra la investigación de los idiomas y los formatos del cliente Flutter, relacionada con B2 del plan de trabajo. Su límite de ocho horas controla el alcance; no representa una funcionalidad aceptada por el usuario.
+
+<a id="spike-i18n-01"></a>
+
+**SPI-I18N-01 — Recursos y formatos regionales de Flutter**
+
+| Campo | Descripción |
+|---|---|
+| Contexto | Flutter usa textos en español dentro de las vistas y calendarios configurados con `Locale('es')`. TB2 requiere inglés por defecto y español latinoamericano, conservando los códigos, permisos y rutas del backend. |
+| Historia | **Como Developer, quiero** comparar la generación de recursos ARB y la selección de configuración regional **para** incorporar inglés y español latinoamericano sin duplicar las vistas ni alterar los datos enviados a la API. |
+| Pregunta de investigación | ¿Cómo se resuelven `en_US` y `es_419`, qué fallback exige `gen-l10n` y cómo se guardará el idioma entre reinicios y cierres de sesión? |
+| Alternativas | Recursos ARB con `gen-l10n`, que generan acceso tipado, frente a mapas de traducciones mantenidos manualmente. La comparación considera validación de claves, parámetros, fallback, formatos de fecha y mantenimiento. |
+| Timebox | Ocho horas de investigación y prueba, dentro del Sprint 3. |
+| Responsable | Celis Berrospi, Eslander. Revisión técnica: Atoche Gonzales, Nicolas Fernando y Becerra Ttito, Felix Orlando. |
+| Criterios de aceptación | **Dado que** el cliente inicia sin una preferencia guardada, **cuando** se determina el idioma, **entonces** se utiliza inglés de Estados Unidos.<br><br>**Dado que** la preferencia es español latinoamericano, **cuando** se generan los recursos, **entonces** las traducciones y sus parámetros se resuelven para `es_419` con un fallback definido.<br><br>**Dado que** existe una cuenta autenticada, **cuando** cambia el idioma, **entonces** la identidad, el rol y los códigos enviados a la API conservan su valor. |
+| Definition of Done | Se documentan la alternativa elegida y el fallback; existe un cambio identificable con ARB y configuración; `flutter gen-l10n` termina correctamente; las pruebas comprueban idioma inicial, persistencia y conservación de sesión; otro integrante puede reproducir el cambio desde la rama de trabajo. |
+| Resultado esperado | Decisión de implementación y pruebas que permiten completar B2; las capturas y los resultados se relacionan con el commit que los produce. |
+
+La investigación usa la [documentación oficial de internacionalización de Flutter](https://docs.flutter.dev/ui/internationalization). Se elige `gen-l10n` por sus recursos tipados y validación de parámetros. Los códigos de la API permanecen independientes de las etiquetas traducidas.
+
+### 2.4.5. Technical Stories
+
+Las historias técnicas describen el comportamiento del servicio que necesitan ambos clientes. El actor es Developer y los criterios se expresan en presente y tercera persona. Se asignan al Sprint 3 como cierre técnico y regresión; su estimación no vuelve a sumar los puntos de las historias funcionales del Product Backlog.
+
+<a id="tabla-ts-tb2"></a>
+
+**Tabla TS-TB2**
+
+*Historias técnicas de la API para el cierre del Sprint 3*
+
+| Id | Historia | Criterios de aceptación | Relación con el backlog | Sprint |
+|---|---|---|---|:---:|
+| TS-API-01 | **Como Developer, quiero** disponer de autenticación y autorización por rol **para** conectar Kotlin y Flutter con una misma sesión segura. | **Dado que** las credenciales son válidas, **cuando** se solicita `POST /api/v1/auth/tokens`, **entonces** el servicio entrega token, vencimiento, identidad y rol.<br>**Dado que** una solicitud no tiene token válido, **cuando** accede a un recurso protegido, **entonces** responde 401; si su rol no está autorizado, responde 403. | US01 y US16; F1 y A2. | 3 |
+| TS-API-02 | **Como Developer, quiero** consultar disponibilidad y reservar un horario de forma consistente **para** evitar citas duplicadas. | **Dado que** hay disponibilidad, **cuando** el paciente reserva mediante `POST /api/v1/appointments`, **entonces** el servicio crea la cita y responde 201 con `Location`.<br>**Dado que** el horario ya está reservado, **cuando** recibe otra reserva, **entonces** responde 409 sin crear una segunda cita. | US05 y US06; F1 y A2. | 3 |
+| TS-API-03 | **Como Developer, quiero** relacionar historia clínica, receta, cotización y venta **para** mantener la trazabilidad de la atención. | **Dado que** el paciente tiene registros clínicos, **cuando** se consultan sus datos con autorización, **entonces** el servicio devuelve solo los registros correspondientes.<br>**Dado que** una cotización ya tiene una venta, **cuando** se intenta registrar otra, **entonces** se conserva la unicidad de la venta. | US03, US04, US08 y US17; A2 y F2. | 3 |
+| TS-API-04 | **Como Developer, quiero** consultar catálogo, stock y movimientos por óptica **para** integrar el escáner y la reposición. | **Dado que** el personal pertenece a una óptica, **cuando** consulta su inventario, **entonces** recibe el stock de ese establecimiento.<br>**Dado que** se registra una reposición válida, **cuando** se confirma, **entonces** el stock y su movimiento quedan relacionados con la óptica y el proveedor. | US07, US09, US14 y US15; A2 y F2. | 3 |
+| TS-API-05 | **Como Developer, quiero** consultar y actualizar órdenes de trabajo con sus transiciones válidas **para** mantener el seguimiento del pedido. | **Dado que** una orden está en producción, **cuando** el personal autorizado registra una transición válida, **entonces** el servicio actualiza el estado y conserva su historial.<br>**Dado que** se consulta el pedido del paciente, **cuando** existe un retraso registrado, **entonces** la respuesta incluye el motivo y la fecha disponible. | US10 y US11; A2 y F2. | 3 |
+| TS-API-06 | **Como Developer, quiero** relacionar dispositivos, avisos y preferencias con la cuenta autenticada **para** entregar información al destinatario correcto. | **Dado que** un paciente tiene avisos, **cuando** consulta sus notificaciones, **entonces** recibe solo las asociadas con su identidad.<br>**Dado que** el dispositivo se registra para mensajería, **cuando** se procesa el envío, **entonces** el resultado se puede distinguir de la persistencia del aviso. | US12 y US13; A2 y F2. | 3 |
+| TS-API-07 | **Como Developer, quiero** consultar métricas con un periodo explícito **para** integrar reportes coherentes entre clientes. | **Dado que** el personal tiene autorización, **cuando** solicita un reporte con óptica y periodo válidos, **entonces** recibe las métricas de ese alcance.<br>**Dado que** falta un parámetro obligatorio o el periodo es inválido, **cuando** se procesa la solicitud, **entonces** responde 400 con una explicación del dato que debe corregirse. | US18 y US19; A2 y F2. | 3 |
+| TS-API-08 | **Como Developer, quiero** registrar la aceptación de términos y resolver los mensajes por idioma **para** conservar el consentimiento y un contrato comprensible. | **Dado que** el registro acepta la versión vigente de los términos, **cuando** se crea la cuenta, **entonces** se conserva la versión y el instante de aceptación.<br>**Dado que** la solicitud declara `Accept-Language: es-419`, **cuando** ocurre una validación, **entonces** el mensaje se resuelve en español latinoamericano; sin una preferencia soportada se usa inglés. | US02; B3 y D2. | 3 |
+
+**Definition of Done común:** cada historia tiene cambios identificables, pruebas de éxito y error, documentación OpenAPI coherente y revisión de sus datos y permisos en el entorno correspondiente. Los resultados se registran en 4.2.3.5; la existencia de una historia no acredita que su implementación haya terminado.
+
 
 <div style="break-before: page; page-break-before: always;"></div>
+
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
