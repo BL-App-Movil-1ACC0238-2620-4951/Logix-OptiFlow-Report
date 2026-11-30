@@ -2241,6 +2241,169 @@ El backend y la aplicación Kotlin están publicados y probados. El cliente Flut
 
 <div style="break-before: page; page-break-before: always;"></div>
 
+### 4.2.3. Sprint 3
+
+El Sprint 3 reúne el cierre de TB2 de OptiFlow. Se mantiene la experiencia de pacientes y personal en Kotlin y Flutter sobre la API `/api/v1`, y se incorporan las tareas de idiomas, accesibilidad, términos, aprendizaje autónomo, validación y publicación. El alcance y los responsables siguen la repartición del equipo; las evidencias se asocian con la versión que se revisa.
+
+#### 4.2.3.1. Sprint Planning 3
+
+La Tabla 137 registra la planificación del cierre. Las horas son estimaciones del trabajo; los resultados se verifican mediante código, pruebas, capturas y sesiones de validación.
+
+<a id="tabla-137"></a>
+
+**Tabla 137**
+
+*Sprint Planning 3*
+
+<table>
+<tbody>
+<tr><th>Sprint #</th><td>Sprint 3 — TB2 / Release Review.</td></tr>
+<tr><th colspan="2">Sprint Planning Background</th></tr>
+<tr><th>Date</th><td>29/11/2026 — registro del plan de cierre.</td></tr>
+<tr><th>Time</th><td>Coordinación asíncrona.</td></tr>
+<tr><th>Location</th><td>Repositorios de la organización Logix en GitHub.</td></tr>
+<tr><th>Prepared By</th><td>Celis Berrospi, Eslander.</td></tr>
+<tr><th>Attendees (to planning meeting)</th><td>Responsables del plan: Atoche Gonzales, Nicolas Fernando; Becerra Ttito, Felix Orlando; Celis Berrospi, Eslander; Morocho Pinedo, Mariana; Quispe Llacsahuanga, César Augusto.</td></tr>
+<tr><th>Sprint 2 Review Summary</th><td>Se conserva la publicación de Kotlin, la API y la Landing, junto con sus evidencias. Flutter 1.1.0+2 ya utiliza el contrato versionado, sesiones y permisos; la revisión de 231e941 aprobó 53 pruebas. Las entrevistas registradas aportan observaciones sobre navegación, reserva y selección de días. El cierre de TB2 incorpora la comprobación de ambas aplicaciones y su distribución.</td></tr>
+<tr><th>Sprint 2 Retrospective Summary</th><td>El informe y el código deben revisarse con el mismo corte para evitar describir una versión anterior del cliente. Cada evidencia identifica plataforma, revisión y entorno. El trabajo se divide por tarea para que los cambios puedan revisarse sin afectar el avance de los demás integrantes.</td></tr>
+<tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
+<tr><th>Sprint 3 Goal</th><td><strong>Our focus is on</strong> completing the TB2 release of OptiFlow for patients and optical-store staff. <strong>We believe it delivers</strong> a consistent, accessible and localized experience across Kotlin and Flutter, backed by the same API. <strong>This will be confirmed when</strong> the US01–US21 acceptance matrix identifies the result in each client, English and Latin American Spanish are available, terms acceptance is recorded, automated checks pass, the APKs can be installed from the distribution channel, and the validation videos and release evidence identify the reviewed versions.</td></tr>
+<tr><th>Sprint 3 Velocity</th><td>Capacidad planificada: 170 horas para 23 tareas. Equivale a los 42,5 puntos de esfuerzo del reparto, donde un punto representa aproximadamente medio día. La velocidad real se calcula al revisar las historias aceptadas.</td></tr>
+<tr><th>Sum of Story Points</th><td>El Product Backlog funcional US01–US21 suma 119 Story Points. El Sprint 3 revisa el cierre del conjunto y la regresión de los incrementos anteriores; esos 119 puntos no se presentan como velocidad completada ni se vuelven a sumar por tarea.</td></tr>
+</tbody>
+</table>
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La Tabla 138 conserva la división de responsabilidades del plan. L identifica a quien coordina el aspecto y C a quienes colaboran o revisan los cambios.
+
+<a id="tabla-138"></a>
+
+**Tabla 138**
+
+*Líderes y colaboradores del Sprint 3*
+
+| Team Member (Last Name, First Name) | GitHub Username | Planificación y documentación | Idiomas y accesibilidad | Integración y aprendizaje autónomo | Pruebas y distribución | Diseño, validación y presentación |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Atoche Gonzales, Nicolas Fernando | `THECOMAX` | C | **L** | C | C | C |
+| Becerra Ttito, Felix Orlando | `Felixb14` | C | C | C | **L** | C |
+| Celis Berrospi, Eslander | `Eslander-Celis` | **L** | C | C | C | C |
+| Morocho Pinedo, Mariana | `Patto04` | C | C | C | C | **L** |
+| Quispe Llacsahuanga, César Augusto | `user20-bit` | C | C | **L** | C | C |
+
+La coordinación de idiomas y accesibilidad se distribuye además por producto: Becerra trabaja Kotlin; Celis, Flutter; y Atoche, la Landing y los servicios. Esta división permite revisar los mismos criterios en las tres experiencias.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+La Tabla 139 reúne las 23 tareas del plan TB2. Las estimaciones suman 170 horas: Atoche, 36; Becerra, 36; Celis, 34; Morocho, 32; y Quispe, 32. El alcance funcional se relaciona con US01–US21; las tareas de documentación y publicación se registran como actividades adicionales.
+
+**To-do:** tarea planificada. **In-Process:** trabajo iniciado. **To-Review:** existen avances para contrastar con sus criterios. **Done:** los criterios y la evidencia de cierre están comprobados.
+
+<a id="tabla-139"></a>
+
+**Tabla 139**
+
+*Sprint Backlog 3*
+
+<table>
+<thead>
+<tr><th>Sprint #</th><th colspan="7">Sprint 3</th></tr>
+<tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+<tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation<br>(Hours)</th><th>Assigned To</th><th>Status<br>(To-do / In-Process / To-Review / Done)</th></tr>
+</thead>
+<tbody>
+<tr><td>—</td><td>Organización del Sprint</td><td>A1</td><td>Planificación y colaboración</td><td>Registrar meta, responsables, backlog y actividad de GitHub.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Servicios y pruebas</td><td>A2</td><td>Desarrollo, pruebas y servicios</td><td>Relacionar commits, suites y OpenAPI con las historias del Sprint 3.</td><td>12</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Ejecución y publicación</td><td>A3</td><td>Evidencias del incremento</td><td>Registrar vistas finales, video, Render, Pages y APK distribuido.</td><td>8</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Idiomas</td><td>B1</td><td>Idiomas del cliente Kotlin</td><td>Inglés por defecto, español latinoamericano, recursos y selector.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Idiomas</td><td>B2</td><td>Idiomas del cliente Flutter</td><td>Recursos ARB, en_US/es_419, preferencia guardada y pruebas.</td><td>6</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>—</td><td>Idiomas de servicios y web</td><td>B3</td><td>Idiomas de Landing y API</td><td>Resolver textos y errores en inglés y español latinoamericano.</td><td>8</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>US01–US21</td><td>Accesibilidad</td><td>C1</td><td>Accesibilidad móvil</td><td>Revisar etiquetas, Semantics, contraste, áreas táctiles y TalkBack.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Accesibilidad web</td><td>C2</td><td>Accesibilidad de la Landing</td><td>Revisar ARIA, navegación por teclado, foco y resultados de auditoría.</td><td>6</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Ética y responsabilidad</td><td>D1</td><td>Términos y condiciones</td><td>Redactar términos, publicarlos y relacionarlos con ética y protección de datos.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>US02</td><td>Registro de pacientes</td><td>D2</td><td>Aceptación de términos</td><td>Registrar aceptación, versión e instante en los clientes y el backend.</td><td>6</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>US21</td><td>Probador virtual</td><td>E</td><td>Aprendizaje autónomo</td><td>Documentar alternativas, investigación, integración y prueba física del detector.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Integración</td><td>F1</td><td>Contrato y permisos de Flutter</td><td>Comprobar API versionada, sesión Bearer y recorridos con cuentas separadas.</td><td>12</td><td>Quispe Llacsahuanga, César Augusto</td><td>To-Review</td></tr>
+<tr><td>US01–US21</td><td>Release móvil</td><td>F2</td><td>Distribución y cobertura</td><td>Construir APK firmado, distribuirlo y verificar la matriz funcional por cliente.</td><td>8</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Historias del Sprint</td><td>G1</td><td>Spike y Technical Stories</td><td>Registrar SPI-I18N-01, historias técnicas y asignación del Product Backlog.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>To-Review</td></tr>
+<tr><td>—</td><td>Diseño y publicación</td><td>G2</td><td>Style Guidelines y ASO</td><td>Documentar estilos Web/Mobile y los elementos de la ficha de tienda.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>—</td><td>Cierre del informe</td><td>H1</td><td>Versiones, Insights y Student Outcome</td><td>Actualizar el registro TB2 y relacionar las acciones individuales con evidencias.</td><td>4</td><td>Celis Berrospi, Eslander</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Presentación del producto</td><td>H2</td><td>Videos y exposición</td><td>Publicar videos finales, tiempos y capturas, y enlazar la exposición.</td><td>8</td><td>Quispe Llacsahuanga, César Augusto</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Validación</td><td>H3</td><td>Entrevistas y heurísticas</td><td>Completar entre tres y cinco sesiones por segmento y revisar hallazgos.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Resultados</td><td>H4</td><td>Conclusiones y evidencias</td><td>Contrastar Lean UX con las validaciones y actualizar el alcance de Flutter.</td><td>8</td><td>Celis Berrospi, Eslander</td><td>In-Process</td></tr>
+<tr><td>—</td><td>Sustento</td><td>H5</td><td>Bibliografía</td><td>Comprobar fuentes, cuartiles, fechas y citas de las publicaciones.</td><td>4</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Documento final</td><td>H6</td><td>Formato y exportación</td><td>Revisar plantilla, índice, numeración, enlaces y PDF completo.</td><td>4</td><td>Atoche Gonzales, Nicolas Fernando</td><td>To-do</td></tr>
+<tr><td>—</td><td>Material de exposición</td><td>H7</td><td>Keynote y Performance Report</td><td>Preparar presentación y participación con las valoraciones del equipo.</td><td>8</td><td>Morocho Pinedo, Mariana</td><td>To-do</td></tr>
+<tr><td>—</td><td>Entrega</td><td>H8</td><td>Archivos y ensayo de la demo</td><td>Preparar nomenclatura, artefactos, cuentas y recorrido en celular físico.</td><td>4</td><td>Becerra Ttito, Felix Orlando</td><td>To-do</td></tr>
+</tbody>
+</table>
+
+Las evidencias de desarrollo, pruebas y servicios corresponden a A2, y las de ejecución y despliegue a A3. La distribución del APK se contrasta con la matriz funcional de F2. La rama de una tarea y su commit permiten localizar el cambio que se revisa.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La Tabla 140 resume la actividad sin merges incluida en las ramas de referencia entre el 13/11/2026 y el 29/11/2026, después de AV2. Los recuentos proceden del historial de cada repositorio; no equivalen a horas ni a historias aceptadas.
+
+<a id="tabla-140"></a>
+
+**Tabla 140**
+
+*Actividad registrada después de AV2, corte del 29/11/2026*
+
+| Repositorio | Rama | Autor registrado | Commits sin merge | Alcance observado |
+|---|---|---|:---:|---|
+| Logix-OptiFlow-Report | `develop` | `Patto04` | 3 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Report | `develop` | `THECOMAX` | 2 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Report | `develop` | `user20-bit` | 1 | Entrevistas y actualización de evidencias de AV2. |
+| Logix-OptiFlow-Flutter | `develop` | `user20-bit` | 2 | Integración, operación clínica, inventario, cámara y soporte de iOS. |
+| Logix-OptiFlow-Flutter | `develop` | `Felixb14` | 31 | Integración, operación clínica, inventario, cámara y soporte de iOS. |
+| Logix-OptiFlow-Back-End | `develop` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
+| Logix-OptiFlow-landing-page | `main` | — | 0 | Sin nuevos commits dentro del intervalo consultado. |
+
+Las Figuras 208, 209, 210 y 211 conservan los paneles públicos de GitHub de Report, Flutter, backend y Landing, capturados el 29/11/2026. Cada panel muestra su propio periodo y rama; por ello, sus totales pueden incluir actividad anterior al intervalo de la Tabla 140.
+
+<a id="figura-208"></a>
+
+**Figura 208**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Report, 29/11/2026*
+
+![Contribuciones al repositorio Report](assets/cap4/sprint3/report-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Report/graphs/contributors).
+
+<a id="figura-209"></a>
+
+**Figura 209**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Flutter, 29/11/2026*
+
+![Contribuciones al repositorio Flutter](assets/cap4/sprint3/flutter-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/graphs/contributors).
+
+<a id="figura-210"></a>
+
+**Figura 210**
+
+*GitHub Insights del repositorio Logix-OptiFlow-Back-End, 29/11/2026*
+
+![Contribuciones al repositorio Back-End](assets/cap4/sprint3/backend-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Back-End/graphs/contributors).
+
+<a id="figura-211"></a>
+
+**Figura 211**
+
+*GitHub Insights del repositorio Logix-OptiFlow-landing-page, 29/11/2026*
+
+![Contribuciones al repositorio landing-page](assets/cap4/sprint3/landing-insights-20261129.png)
+
+[Consultar el panel](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-landing-page/graphs/contributors).
+
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de entrevistas
@@ -2316,11 +2479,11 @@ Se consideran entre tres y cinco participantes de cada segmento. En el registro 
 
 Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). En AV2, cada sesión se registra con la aplicación y la versión que se probaron.
 
-**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 208 es una captura de ese video.
+**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 212 es una captura de ese video.
 
-<a id="figura-208"></a>
+<a id="figura-212"></a>
 
-**Figura 208**
+**Figura 212**
 
 *Captura del video de las entrevistas de validación anteriores*
 
@@ -2328,51 +2491,51 @@ Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-
 
 #### Registro de sesiones de AV2
 
-La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 137 registra los datos del participante, la versión evaluada y el video de cada sesión.
+La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 141 registra los datos del participante, la versión evaluada y el video de cada sesión.
 
-<a id="tabla-137"></a>
+<a id="tabla-141"></a>
 
-**Tabla 137**
+**Tabla 141**
 
 *Registro de entrevistas de validación de AV2*
 
 | ID | Segmento | Nombre y apellidos | Edad | Distrito                      | Fecha      | Versión / dispositivo | URL del video                                                                                               | Inicio y duración     | Resumen de tareas y comentarios                                                                      | Captura del cuadro de video |
 |---|---|--------------------|------|-------------------------------|------------|-----------------------|-------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------|-----------------------------|
-| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 211](#figura-211)   |
-| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 210](#figura-210)   |
-| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 209](#figura-209)   |
-| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 212](#figura-212)   |
+| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 215](#figura-215)   |
+| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 214](#figura-214)   |
+| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 213](#figura-213)   |
+| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 216](#figura-216)   |
 
 
 **Capturas de los cuadros de video de AV2:**
 
-<a id="figura-209"></a>
+<a id="figura-213"></a>
 
-**Figura 209**
+**Figura 213**
 
 *Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 1](assets/cap4/entrevistas/entrevista_1.jpg)
 
-<a id="figura-210"></a>
+<a id="figura-214"></a>
 
-**Figura 210**
+**Figura 214**
 
 *Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
 
-<a id="figura-211"></a>
+<a id="figura-215"></a>
 
-**Figura 211**
+**Figura 215**
 
 *Captura del video de la entrevista 2 de AV2 (Juan Pablo - Paciente)*
 
 ![Entrevista 2](assets/cap4/entrevistas/entrevista_2.jpg)
 
-<a id="figura-212"></a>
+<a id="figura-216"></a>
 
-**Figura 212**
+**Figura 216**
 
 *Captura del video de la entrevista 2 de AV2 (Mauro Barreto - Personal de óptica)*
 
@@ -2380,13 +2543,13 @@ La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 1
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 138 y 139 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
+La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 142 y 143 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
 
 #### OptiFlow - Pacientes
 
-<a id="tabla-138"></a>
+<a id="tabla-142"></a>
 
-**Tabla 138**
+**Tabla 142**
 
 *Evaluación heurística de la experiencia del paciente*
 
@@ -2405,9 +2568,9 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 
 #### OptiFlow - Personal de óptica
 
-<a id="tabla-139"></a>
+<a id="tabla-143"></a>
 
-**Tabla 139**
+**Tabla 143**
 
 *Evaluación heurística de la experiencia del personal de óptica*
 
@@ -2434,11 +2597,11 @@ El probador virtual se integró primero en Android. La aplicación Kotlin usa `c
 
 ### 4.4.1. Alternativas evaluadas
 
-Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 140 resume los criterios revisados en la documentación de cada una.
+Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 144 resume los criterios revisados en la documentación de cada una.
 
-<a id="tabla-140"></a>
+<a id="tabla-144"></a>
 
-**Tabla 140**
+**Tabla 144**
 
 *Comparación de alternativas para la detección del rostro en el probador virtual*
 
@@ -2453,11 +2616,11 @@ Se compararon tres opciones de Google para ubicar una montura sobre el rostro. L
 
 ### 4.4.2. Spike Story
 
-La Tabla 141 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
+La Tabla 145 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
 
-<a id="tabla-141"></a>
+<a id="tabla-145"></a>
 
-**Tabla 141**
+**Tabla 145**
 
 *Spike Story de la detección de rostros en iOS*
 
@@ -2472,11 +2635,11 @@ La Tabla 141 presenta la Spike Story que guió la investigación, con su context
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
 
-La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 142 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
+La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 146 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
 
-<a id="tabla-142"></a>
+<a id="tabla-146"></a>
 
-**Tabla 142**
+**Tabla 146**
 
 *Hallazgos de la investigación y cambios aplicados*
 
@@ -2488,11 +2651,11 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 | Diagnóstico en el celular | Los errores del detector se descartaban sin registro, por lo que no se sabía por qué no aparecía el rostro. | Se agregó el modo `--dart-define=TRYON_DEBUG=true`, que muestra los cuadros analizados, los rostros vistos, los fallos seguidos, el tamaño, formato y rotación del cuadro y el último error. Tras quince fallos seguidos, `onDetectorError` avisa a la pantalla. |
 | Simulador de iOS | El simulador no tiene cámara, así que la prueba exige un iPhone físico. | El README del repositorio indica que el probador avisa que no está disponible en el simulador. |
 
-**Registro personal de aprendizaje.** La Tabla 143 resume las actividades, los errores y las fuentes de la investigación.
+**Registro personal de aprendizaje.** La Tabla 147 resume las actividades, los errores y las fuentes de la investigación.
 
-<a id="tabla-143"></a>
+<a id="tabla-147"></a>
 
-**Tabla 143**
+**Tabla 147**
 
 *Registro de aprendizaje de la feature autónoma*
 
@@ -2500,35 +2663,35 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 |---|---|---|---|
 | 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
 | 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
-| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 213](#figura-213)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 217](#figura-217)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
 | 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
 
 ### 4.4.4. Integración y pruebas
 
-El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 144.
+El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 148.
 
-<a id="tabla-144"></a>
+<a id="tabla-148"></a>
 
-**Tabla 144**
+**Tabla 148**
 
 *Pruebas del probador virtual en dispositivos físicos*
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 217](#figura-217) y [218](#figura-218) |
 | Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
 
-<a id="figura-213"></a>
+<a id="figura-217"></a>
 
-**Figura 213**
+**Figura 217**
 
 *Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
 
 <img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
 
-<a id="figura-214"></a>
+<a id="figura-218"></a>
 
-**Figura 214**
+**Figura 218**
 
 *Aplicación Logix OptiFlow instalada en el iPhone de prueba*
 
