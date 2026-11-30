@@ -14,6 +14,8 @@ Las referencias se agrupan por dominio de negocio, métodos de ingeniería de so
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Cóndor, J. (2026, 17 de marzo). De Europa al Perú: franquicia Opticalia busca conquistar mercado óptico, ¿rival para GMO? <i>Gestión</i>. <a href="https://gestion.pe/economia/empresas/opticalia-con-la-mira-en-opticas-independientes-expansion-a-la-vista-y-gmo-entre-ceja-noticia/">https://gestion.pe/economia/empresas/opticalia-con-la-mira-en-opticas-independientes-expansion-a-la-vista-y-gmo-entre-ceja-noticia/</a></p>
 
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Congreso de la República del Perú. (2011). <i>Ley N.° 29733, Ley de Protección de Datos Personales</i>. Diario Oficial El Peruano. <a href="https://www.gob.pe/institucion/anpd/normas-legales/2018346-29733-2011">https://www.gob.pe/institucion/anpd/normas-legales/2018346-29733-2011</a></p>
+
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Dantas, L. F., Fleck, J. L., Cyrino Oliveira, F. L., &amp; Hamacher, S. (2018). No-shows in appointment scheduling – A systematic literature review. <i>Health Policy, 122</i>(4), 412–421. <a href="https://doi.org/10.1016/j.healthpol.2018.02.002">https://doi.org/10.1016/j.healthpol.2018.02.002</a></p>
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Gupta, D., &amp; Denton, B. (2008). Appointment scheduling in health care: Challenges and opportunities. <i>IIE Transactions, 40</i>(9), 800–819. <a href="https://doi.org/10.1080/07408170802165880">https://doi.org/10.1080/07408170802165880</a></p>
@@ -25,6 +27,8 @@ Las referencias se agrupan por dominio de negocio, métodos de ingeniería de so
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Robotham, D., Satkunanathan, S., Reynolds, J., Stahl, D., &amp; Wykes, T. (2016). Using digital notifications to improve attendance in clinic: Systematic review and meta-analysis. <i>BMJ Open, 6</i>(10), Artículo e012116. <a href="https://doi.org/10.1136/bmjopen-2016-012116">https://doi.org/10.1136/bmjopen-2016-012116</a></p>
 
 ## Métodos y técnicas de ingeniería de software
+
+<p style="padding-left: 0.5in; text-indent: -0.5in;">Association for Computing Machinery. (2018). <i>ACM code of ethics and professional conduct</i>. <a href="https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-and-professional-conduct.pdf">https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-and-professional-conduct.pdf</a></p>
 
 <p style="padding-left: 0.5in; text-indent: -0.5in;">Brown, S. (s. f.). <i>Container diagram</i>. The C4 model. <a href="https://c4model.com/diagrams/container">https://c4model.com/diagrams/container</a></p>
 
