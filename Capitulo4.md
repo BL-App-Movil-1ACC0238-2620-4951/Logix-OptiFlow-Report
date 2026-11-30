@@ -112,15 +112,15 @@ Ruta de referencia: https://miro.com
 
 El cliente multiplataforma está en [Logix-OptiFlow-Flutter](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter). Para TB2 se toma `develop` en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) (29/11/2026), que define la versión `1.1.0+2` y exige Dart `>=3.5.0 <4.0.0`. Usa `go_router` para las rutas, `get_it` para la inyección de dependencias, `http` para las solicitudes, `flutter_secure_storage` y `shared_preferences` para la sesión y las preferencias, `sqflite` para la caché sin conexión, `flutter_map` y `geolocator` para el mapa de ópticas, `mobile_scanner` para el escáner, `firebase_messaging` para las notificaciones, y `camera` con `google_mlkit_face_detection` para el probador virtual. La revisión `0344413` de AV2 se conserva en las evidencias del Sprint 2. Las dependencias se declaran en `pubspec.yaml`.
 
-La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
+La configuración y los comandos de Flutter se documentan por separado de Gradle y Android Studio, utilizados por el cliente Kotlin del Sprint 1. Las herramientas se obtienen de la [instalación de Flutter](https://docs.flutter.dev/install) (Flutter, s. f.-a) y se comprueban con `flutter --version` y `flutter doctor`; la [referencia de la CLI](https://docs.flutter.dev/reference/flutter-cli) (Flutter, s. f.-b) describe los comandos de análisis, pruebas y construcción. **Versión de Flutter empleada para el APK de AV2:** Flutter 3.47.9, canal `stable` (revisión `c197ca5199`), con Dart 3.13.7. Es la misma revisión registrada en el archivo `.metadata` del repositorio Flutter.
 
 ##### Desarrollo y pruebas de servicios
 
-El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/).
+El backend utiliza Java 21 y Maven. El JDK compila y ejecuta los servicios; Maven resuelve dependencias, compila, ejecuta pruebas y empaqueta el JAR. Las versiones del proyecto se encuentran en `pom.xml` y `Dockerfile`. Referencias: [Java](https://dev.java/learn/) y [Maven](https://maven.apache.org/) (Apache Software Foundation, s. f.).
 
-PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) y [Flyway](https://documentation.red-gate.com/fd).
+PostgreSQL es la base compartida del entorno desplegado. Flyway aplica las migraciones y JPA valida su correspondencia con las entidades. H2 se utiliza en el perfil local de esta revisión; una ejecución con H2 no sustituye la verificación de migraciones en PostgreSQL. Referencias: [PostgreSQL](https://www.postgresql.org/docs/) (PostgreSQL Global Development Group, s. f.) y [Flyway](https://documentation.red-gate.com/fd) (Redgate, s. f.).
 
-Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/).
+Las pruebas del backend emplean JUnit, Spring Boot Test y MockMvc para reglas y solicitudes HTTP; Cucumber relaciona escenarios Gherkin (Cucumber, s. f.) con Steps en Java. Swagger UI permite consultar e interactuar con la especificación generada por springdoc. Referencias: [JUnit](https://junit.org/junit5/docs/current/user-guide/) (JUnit Team, s. f.), [Spring Boot Testing](https://docs.spring.io/spring-boot/reference/testing/index.html) (Spring, s. f.), [Cucumber](https://cucumber.io/docs/) y [springdoc](https://springdoc.org/) (springdoc, s. f.).
 
 ##### Colaboración y publicación
 
@@ -154,7 +154,7 @@ El informe utiliza ramas por alcance y Pull Requests hacia `develop`. La revisi�
 
 ##### Flujo de trabajo con GitFlow
 
-Se establece **GitFlow** como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 108 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
+Se establece **GitFlow** (Driessen, 2010) como convención para organizar el desarrollo en ramas con responsabilidades definidas. La Tabla 108 describe la política de integración; los historiales de cada producto muestran qué ramas se utilizaron en cada Sprint.
 
 
 Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 108.
@@ -176,9 +176,9 @@ Las ramas del flujo de trabajo GitFlow se presentan en la Tabla 108.
 
 La política de trabajo establece Pull Requests hacia `develop` para integrar funcionalidades, con revisión de otro integrante antes de incorporarlas. Flutter y la Landing Page mantienen sus historiales publicados en `main`.
 
-Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
+Los mensajes siguen [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) (Conventional Commits, s. f.): `type(scope): description`, con alcance opcional. Se usan `feat` para funcionalidades, `fix` para correcciones, `test` para pruebas, `docs` para documentación, `refactor` para reorganización y `ci` para automatización. Por ejemplo, `test(auth): verify patient access restrictions`. El cuerpo puede explicar en español lo que cambia. Un cambio incompatible se señala con `!` o con un pie `BREAKING CHANGE:`. Los mensajes históricos se conservan tal como fueron publicados.
 
-Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
+Las entregas adoptan [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) (Preston-Werner, s. f.), con formato `MAJOR.MINOR.PATCH`: una corrección compatible incrementa PATCH; una funcionalidad compatible, MINOR; y un cambio incompatible en una API estable, MAJOR. Las ramas de preparación siguen `release/<version>` y la publicación puede identificarse con una etiqueta `v<version>`, asociada con su commit. El cambio de rutas a `/api/v1` debe comunicarse a los clientes aunque el backend todavía declare `0.1.0` en Maven. La versión del artefacto se registra junto con su commit y enlace de distribución.
 
 #### 4.1.3. Source Code Style Guide & Conventions
 
@@ -198,8 +198,8 @@ Las guías de estilo por lenguaje se resumen en la Tabla 109.
 
 | Lenguaje | Producto | Guía adoptada |
 |---|---|---|
-| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) |
-| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) |
+| Dart | Cliente Flutter | [Effective Dart: Style](https://dart.dev/effective-dart/style) (Dart, s. f.) |
+| Kotlin | Aplicación Android | [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) (JetBrains, s. f.) |
 | Java | Web Services | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) |
 | HTML, CSS y JavaScript | Landing Page | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) |
 | Gherkin | Archivos `.feature` de pruebas de aceptación | [Gherkin Conventions for Readable Specifications](https://specflow.org/gherkin/gherkin-conventions-for-readablespecifications/) |
@@ -2241,6 +2241,113 @@ El backend y la aplicación Kotlin están publicados y probados. El cliente Flut
 
 <div style="break-before: page; page-break-before: always;"></div>
 
+### 4.2.3. Sprint 3
+
+<!-- Las secciones 4.2.3.1 a 4.2.3.5, 4.2.3.7 y 4.2.3.9 las completan A1 y A2. Aquí van 4.2.3.6 y 4.2.3.8 (tarea A3). -->
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+**Resumen del sprint.** El Sprint 3 cierra el incremento que se presenta en el Release Review del TB2. Su alcance está en el Sprint Backlog 3 (4.2.3.3). Frente al Sprint 2, [COMPLETAR: resumen de 3 a 5 líneas de lo que se terminó y de lo que quedó fuera, tomado de 4.2.3.3 y de los commits]. Entre las mejoras de este sprint están el idioma de la Landing Page (inglés por defecto y español es-419) y la aceptación de los términos y condiciones al registrarse [COMPLETAR: quitar lo que no se terminó].
+
+**Video de navegación del Sprint 3:** [COMPLETAR: enlace de OneDrive, abierto y verificado]. **Duración:** [COMPLETAR: mm:ss]. **Recorrido:** [COMPLETAR: minuto de la búsqueda de ópticas, del inicio de sesión y de la reserva, y de las vistas del personal].
+
+**Web Services.** El servicio publicado en Render ejecuta el commit `[COMPLETAR: SHA corto]` de `develop`. La Figura 208 muestra su Swagger UI, capturado el [COMPLETAR: dd/mm/2026].
+
+<a id="figura-208"></a>
+
+**Figura 208**
+
+*Swagger UI del backend publicado en Render, Sprint 3*
+
+![Swagger UI del backend publicado en Render, Sprint 3](assets/cap4/sprint3/swagger-render.png)
+
+**Aplicación Android (Kotlin).** La versión [COMPLETAR: x.y (n)], firmada para release desde `develop` (`[COMPLETAR: SHA]`), se instaló en [COMPLETAR: modelo del celular] y se conectó al backend de Render. Las vistas finales de cada rol se muestran en 4.2.2.6 [COMPLETAR: agregar aquí las capturas de las pantallas que cambiaron en el sprint, si las hay].
+
+**Aplicación Flutter.** La versión [COMPLETAR: x.y.z+n] (`[COMPLETAR: SHA]`) usa las rutas de `/api/v1`, inicia sesión con el formato de sesión actual y envía el encabezado `Authorization: Bearer` en las operaciones protegidas. Muestra pantallas distintas para el paciente y para el personal, que se probaron con cuentas separadas en [COMPLETAR: modelo del celular].
+
+**Landing Page.** Las Figuras 209 y 210 muestran la Landing Page del commit `[COMPLETAR: SHA]`. La primera la muestra en escritorio y en inglés, su idioma por defecto (`lang="en"`); la segunda, en ancho de celular y en español es-419 después de usar el selector de idioma. Los textos están en archivos de traducción, uno por idioma.
+
+<a id="figura-209"></a>
+
+**Figura 209**
+
+*Landing Page en inglés abierta en escritorio, Sprint 3*
+
+![Landing Page en inglés abierta en escritorio.png](assets/cap4/sprint3/landing%20english.png)
+
+<a id="figura-210"></a>
+
+**Figura 210**
+
+*Landing Page en español es-419 abierta en ancho de celular, Sprint 3*
+
+![Landing Page en español es-419 abierta en ancho de celular.png](assets/cap4/sprint3/landing-mobile-spanish.png)
+
+##### Términos y condiciones
+
+Los términos y condiciones se publican como una página enlazada desde el pie de la Landing Page (Figura 212) y se muestran en el registro de las aplicaciones mediante una casilla obligatoria (Figura 211). Su redacción considera la protección de los datos personales y de los datos sensibles de salud según la Ley 29733 (Congreso de la República del Perú, 2011) y los principios de conducta profesional del código de ética de la ACM (Association for Computing Machinery, 2018). El contenido se explica en [COMPLETAR: sección «Ética y responsabilidad» del informe].
+
+<a id="figura-211"></a>
+
+**Figura 211**
+
+*Registro términos y condiciones, aplicación
+
+![terminos y condiciones app.png](assets/cap4/sprint3/terminos%20y%20condiciones%20app.png)
+
+<a id="figura-212"></a>
+
+**Figura 212**
+
+*Pie de la Landing Page con el enlace a la página de términos y condiciones*
+
+![pie de pagina.png](assets/cap4/sprint3/pie%20de%20pagina.png)
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Las evidencias de GitHub Pages, Render y Firebase App Distribution del Sprint 1 están en 4.2.1.8 y las del Sprint 2, en 4.2.2.8. Para el Sprint 3 se indica el commit o la versión final que tiene publicada cada producto en el Release Review.
+
+La Tabla 137 muestra la versión de cada producto y dónde está publicada.
+
+<a id="tabla-137"></a>
+
+**Tabla 137**
+
+*Versión publicada de cada producto en el Sprint 3*
+
+| Producto | Revisión de código | Resultado | Despliegue Sprint 3 |
+|---|---|---|---|
+| Landing Page | `main`, `[COMPLETAR: SHA]`. | [COMPLETAR: enlace de la ejecución del workflow y su resultado]. | Publicada en GitHub Pages; capturas en las Figuras 213 y 214. |
+| Backend | `develop`, `[COMPLETAR: SHA]`. | [COMPLETAR: número] pruebas aprobadas, [COMPLETAR: enlace de la CI] y [COMPLETAR: número] operaciones documentadas. | `[COMPLETAR: SHA]` activo en Render; Swagger publicado en la Figura 208. |
+| Android/Kotlin | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y (n)]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+| Flutter | `develop`, `[COMPLETAR: SHA]`, versión [COMPLETAR: x.y.z+n]. | [COMPLETAR: APK release firmado, instalado y probado contra Render]. | [COMPLETAR: cómo se entregó el APK, si aplica]. |
+
+##### Publicación de la Landing Page
+
+La ejecución [COMPLETAR: número y enlace] del workflow `Deploy static content to Pages` se inició el [COMPLETAR: dd/mm/2026 y hora] para `main` y el commit `[COMPLETAR: SHA]`, y terminó con `[COMPLETAR: resultado]`. La Figura 213 muestra la ejecución. La [Landing pública](https://bl-app-movil-1acc0238-2620-4951.github.io/Logix-OptiFlow-landing-page/) estaba en línea el [COMPLETAR: dd/mm/2026]; la Figura 214 es una captura de esa URL.
+
+<a id="figura-213"></a>
+
+**Figura 213**
+
+*Workflow de GitHub Pages del commit del Sprint 3 completado correctamente*
+
+![Workflow de GitHub Pages del commit del Sprint 3 completado correctamente](assets/cap4/sprint3/workflow-pages.png)
+
+<a id="figura-214"></a>
+
+**Figura 214**
+
+*Landing Page pública de OptiFlow, Sprint 3*
+
+![landing URL.png](assets/cap4/sprint3/landing%20URL.png)
+
+##### Despliegue del backend en Render
+
+Todo el backend se ejecuta en Render: el servicio con el commit `[COMPLETAR: SHA]` de `develop` y su base de datos PostgreSQL. La documentación de la API se publica con Swagger UI en [https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html](https://logix-optiflow-back-end.onrender.com/swagger-ui/index.html) y contiene [COMPLETAR: número] operaciones; la Figura 208 la muestra publicada en esa dirección.
+
+<div style="break-before: page; page-break-before: always;"></div>
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de entrevistas
@@ -2316,11 +2423,11 @@ Se consideran entre tres y cinco participantes de cada segmento. En el registro 
 
 Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). En AV2, cada sesión se registra con la aplicación y la versión que se probaron.
 
-**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 208 es una captura de ese video.
+**Video de entrevistas de validación:** [evidencia audiovisual en el Anexo H](Anexos.md#anexo-h-entrevistas-de-validación). La Figura 215 es una captura de ese video.
 
-<a id="figura-208"></a>
+<a id="figura-215"></a>
 
-**Figura 208**
+**Figura 215**
 
 *Captura del video de las entrevistas de validación anteriores*
 
@@ -2328,65 +2435,65 @@ Los videos de las entrevistas anteriores están en el [Anexo H](Anexos.md#anexo-
 
 #### Registro de sesiones de AV2
 
-La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 137 registra los datos del participante, la versión evaluada y el video de cada sesión.
+La validación contempla entre tres y cinco entrevistas por segmento. La Tabla 138 registra los datos del participante, la versión evaluada y el video de cada sesión.
 
-<a id="tabla-137"></a>
+<a id="tabla-138"></a>
 
-**Tabla 137**
+**Tabla 138**
 
 *Registro de entrevistas de validación de AV2*
 
 | ID | Segmento | Nombre y apellidos | Edad | Distrito                      | Fecha      | Versión / dispositivo | URL del video                                                                                               | Inicio y duración     | Resumen de tareas y comentarios                                                                      | Captura del cuadro de video |
 |---|---|--------------------|------|-------------------------------|------------|-----------------------|-------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------|-----------------------------|
-| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 211](#figura-211)   |
-| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 210](#figura-210)   |
-| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 209](#figura-209)   |
-| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 212](#figura-212)   |
+| V2-P01 | Paciente | Juan Pablo         | 20   | Lima                          | 12/11/2026 | Android / Móvil       | [Video entrevista 2](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing)    | 0:00 - 13:00 (13 min) | Explicó que la propuesta de la aplicación le pareció interesante para la reserva y gestión de citas. | [Figura 218](#figura-218)   |
+| V2-P02 | Paciente | Ana Cordoba        | 47   | Villa Maria del Triunfo, Lima | 25/11/2026 | Android /Móvil        | [Video entrevista 3](https://drive.google.com/file/d/1-d9QjnjQtGbrVn9lOCbGhwe_SVqCZGw2/view?usp=sharing) | 0:00 - 14:36 (14 min) | Tuvo Algunas dificultades en la navegación de la aplicación                                          | [Figura 217](#figura-217)   |
+| V2-S01 | Personal de óptica | Camila Gutiérrez   | 35   | Chorrillos, Lima              | 12/11/2026 | Android / Móvil       | [Video entrevista 1](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) | 0:00 - 19:00 (19 min) | Le pareció una buena aplicación y recomendó añadir consejos de ópticas.                              | [Figura 216](#figura-216)   |
+| V2-S02 | Personal de óptica | Mauro Barreto      | 45   | Chiclayo, Lambayeque          | 28/11/2026 | Android / Móvil       | [Video entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411521_upc_edu_pe/IQDTrE_RB5hrTYuvV2xewfk1AV-2gHNV2CisUrz3hbV8NDQ?e=VSfK5a) | 0:00 - 8:00 (8 min)   | Le pareció una buena aplicación y recomendó mejorar la selección de días.                           | [Figura 219](#figura-219)   |
 
 
 **Capturas de los cuadros de video de AV2:**
 
-<a id="figura-209"></a>
+<a id="figura-216"></a>
 
-**Figura 209**
+**Figura 216**
 
 *Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 1](assets/cap4/entrevistas/entrevista_1.jpg)
 
-<a id="figura-210"></a>
+<a id="figura-217"></a>
 
-**Figura 210**
+**Figura 217**
 
 *Captura del video de la entrevista 1 de AV2 (Camila Gutiérrez - Personal de óptica)*
 
 ![Entrevista 3](assets/cap4/entrevistas/entrevista_3.png)
 
-<a id="figura-211"></a>
+<a id="figura-218"></a>
 
-**Figura 211**
+**Figura 218**
 
 *Captura del video de la entrevista 2 de AV2 (Juan Pablo - Paciente)*
 
 ![Entrevista 2](assets/cap4/entrevistas/entrevista_2.jpg)
 
-<a id="figura-212"></a>
+<a id="figura-219"></a>
 
-**Figura 212**
+**Figura 219**
 
 *Captura del video de la entrevista 2 de AV2 (Mauro Barreto - Personal de óptica)*
 
-![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_op2.jpg)
+![Entrevista 2 de óptica](assets/cap4/entrevistas/entrevista_2_optica.jpg)
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 138 y 139 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
+La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jakob Nielsen para las experiencias del paciente y del personal de óptica. Las Tablas 139 y 140 muestran las observaciones y recomendaciones de los recorridos en la aplicación Android/Kotlin. Las capturas y el detalle de cada hallazgo están en el [Anexo K](Anexos.md#anexo-k-registro-de-evaluación-heurística).
 
 #### OptiFlow - Pacientes
 
-<a id="tabla-138"></a>
+<a id="tabla-139"></a>
 
-**Tabla 138**
+**Tabla 139**
 
 *Evaluación heurística de la experiencia del paciente*
 
@@ -2405,9 +2512,9 @@ La evaluación de OptiFlow considera las diez heurísticas de usabilidad de Jako
 
 #### OptiFlow - Personal de óptica
 
-<a id="tabla-139"></a>
+<a id="tabla-140"></a>
 
-**Tabla 139**
+**Tabla 140**
 
 *Evaluación heurística de la experiencia del personal de óptica*
 
@@ -2434,11 +2541,11 @@ El probador virtual se integró primero en Android. La aplicación Kotlin usa `c
 
 ### 4.4.1. Alternativas evaluadas
 
-Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 140 resume los criterios revisados en la documentación de cada una.
+Se compararon tres opciones de Google para ubicar una montura sobre el rostro. La Tabla 141 resume los criterios revisados en la documentación de cada una.
 
-<a id="tabla-140"></a>
+<a id="tabla-141"></a>
 
-**Tabla 140**
+**Tabla 141**
 
 *Comparación de alternativas para la detección del rostro en el probador virtual*
 
@@ -2453,11 +2560,11 @@ Se compararon tres opciones de Google para ubicar una montura sobre el rostro. L
 
 ### 4.4.2. Spike Story
 
-La Tabla 141 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
+La Tabla 142 presenta la Spike Story que guió la investigación, con su contexto, criterios de aceptación y Definition of Done.
 
-<a id="tabla-141"></a>
+<a id="tabla-142"></a>
 
-**Tabla 141**
+**Tabla 142**
 
 *Spike Story de la detección de rostros en iOS*
 
@@ -2472,11 +2579,11 @@ La Tabla 141 presenta la Spike Story que guió la investigación, con su context
 
 ### 4.4.3. Proceso de aprendizaje y hallazgos
 
-La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 142 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
+La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la página del paquete en pub.dev (flutter-ml.dev, s. f.). La Tabla 143 relaciona cada hallazgo con el cambio aplicado en el commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39).
 
-<a id="tabla-142"></a>
+<a id="tabla-143"></a>
 
-**Tabla 142**
+**Tabla 143**
 
 *Hallazgos de la investigación y cambios aplicados*
 
@@ -2488,11 +2595,11 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 | Diagnóstico en el celular | Los errores del detector se descartaban sin registro, por lo que no se sabía por qué no aparecía el rostro. | Se agregó el modo `--dart-define=TRYON_DEBUG=true`, que muestra los cuadros analizados, los rostros vistos, los fallos seguidos, el tamaño, formato y rotación del cuadro y el último error. Tras quince fallos seguidos, `onDetectorError` avisa a la pantalla. |
 | Simulador de iOS | El simulador no tiene cámara, así que la prueba exige un iPhone físico. | El README del repositorio indica que el probador avisa que no está disponible en el simulador. |
 
-**Registro personal de aprendizaje.** La Tabla 143 resume las actividades, los errores y las fuentes de la investigación.
+**Registro personal de aprendizaje.** La Tabla 144 resume las actividades, los errores y las fuentes de la investigación.
 
-<a id="tabla-143"></a>
+<a id="tabla-144"></a>
 
-**Tabla 143**
+**Tabla 144**
 
 *Registro de aprendizaje de la feature autónoma*
 
@@ -2500,35 +2607,35 @@ La investigación partió de la guía de ML Kit (Google, s. f.-c) y de la págin
 |---|---|---|---|
 | 27/11/2026 | Revisar la guía de instalación para iOS del paquete `google_mlkit_face_detection`. | El proyecto iOS no incluía el paquete de recursos `GoogleMVFaceDetectorResources.bundle` ni las opciones de enlazado `-ObjC` y `-all_load`. | flutter-ml.dev (s. f.) |
 | 27/11/2026 | Agregar el modo de diagnóstico `TRYON_DEBUG` y probar el probador en el iPhone. | En iOS el plugin `camera` entrega cada cuadro derecho y en espejo, y ML Kit para iOS no usa la rotación del sensor que se le enviaba. | Google (s. f.-c) y código de `face_camera.dart` |
-| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 213](#figura-213)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
+| 27/11/2026 | Usar rotación de 0° y no reflejar la imagen en iOS, y avisar a la pantalla tras quince fallos seguidos. | El detector encuentra el rostro y la montura se dibuja sobre los ojos en el iPhone ([Figura 220](#figura-220)). | Commit [81edf5d](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/81edf5d98a39fe68a694487d125f36f32e9f4c39) |
 | 29/11/2026 | Revisión e integración del PR #17 por Morocho Pinedo, Mariana. | El cambio queda en `develop`, revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e). | Repositorio Logix-OptiFlow-Flutter |
 
 ### 4.4.4. Integración y pruebas
 
-El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 144.
+El cambio se integró en `develop` con el PR #17, en la revisión [231e941](https://github.com/BL-App-Movil-1ACC0238-2620-4951/Logix-OptiFlow-Flutter/commit/231e941c4936a82e6d0024809948073fd75d549e) del 29/11/2026. Ese día se ejecutaron sobre esa revisión, con Flutter 3.47.9 y Dart 3.13.7, `flutter pub get`, que resolvió las dependencias; `flutter analyze`, que terminó sin observaciones (*No issues found!*), y `flutter test`, que aprobó las 53 pruebas (*All tests passed!*). Las pruebas automatizadas no cubren la cámara ni el detector, por lo que el probador se comprueba en dispositivos físicos, como muestra la Tabla 145.
 
-<a id="tabla-144"></a>
+<a id="tabla-145"></a>
 
-**Tabla 144**
+**Tabla 145**
 
 *Pruebas del probador virtual en dispositivos físicos*
 
 | Dispositivo | Sistema operativo | Resultado | Evidencia |
 |---|---|---|---|
-| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 213](#figura-213) y [214](#figura-214) |
+| iPhone 14 Pro, app instalada como "Logix OptiFlow" | iOS 27.2.1 | Cumple. La etiqueta "Rostro detectado" aparece con la cámara frontal y la montura Oakley Pitchman se dibuja sobre los ojos, alineada con el giro de la cabeza. | [Figuras 220](#figura-220) y [214](#figura-221) |
 | Android | — | No se repitió en Android: el cambio solo modifica la rama de iOS y la detección en Android ya funcionaba desde el commit `7131386`. | — |
 
-<a id="figura-213"></a>
+<a id="figura-220"></a>
 
-**Figura 213**
+**Figura 220**
 
 *Probador virtual del cliente Flutter en un iPhone físico con el rostro detectado*
 
 <img src="assets/cap4/tb2/flutter-ios-probador.png" alt="Probador virtual en iPhone con la montura Oakley Pitchman sobre el rostro y la etiqueta Rostro detectado" width="300">
 
-<a id="figura-214"></a>
+<a id="figura-221"></a>
 
-**Figura 214**
+**Figura 221**
 
 *Aplicación Logix OptiFlow instalada en el iPhone de prueba*
 

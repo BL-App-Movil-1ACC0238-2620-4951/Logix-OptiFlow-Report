@@ -46,12 +46,12 @@ La Tabla CO1 registra los datos del video y el minuto en que empieza cada sesió
 | Dato | Registro |
 |---|---|
 | Versión de la aplicación / commit | Aplicación Android/Kotlin, versión 1.0 (1), commit `22bf023`; backend `71ed60c` en Render. |
-| Dispositivo y sistema operativo | Celular Android (registro "Android / Móvil" de la [Tabla 137](Capitulo4.md#tabla-137)). |
+| Dispositivo y sistema operativo | Celular Android (registro "Android / Móvil" de la [Tabla 138](Capitulo4.md#tabla-138)). |
 | Enlace de distribución | Firebase App Distribution, grupo `optiflow-testers`: [vínculo de invitación](https://appdistribution.firebase.dev/i/5e18cd4d3fbc92c8). |
 | Video en OneDrive / Microsoft Stream | [Video entrevista 1 – Personal de óptica](https://drive.google.com/file/d/1q51NqsGhTk0uyQjnSMAkDzWZMivnve6G/view?usp=drive_link) y [Video entrevista 2 – Paciente](https://drive.google.com/file/d/1HvduPGEgaxsbCoU6wP-B1a5vP6F-LBwt/view?usp=sharing), grabados el 12/11/2026. |
 | Duración total | 32 minutos: 19 minutos de la sesión con el personal de óptica y 13 minutos de la sesión con el paciente. |
 | Inicio de las sesiones por segmento | Personal de óptica (V2-S01, Camila Gutiérrez): 00:00 del video de la entrevista 1. Paciente (V2-P01, Juan Pablo): 00:00 del video de la entrevista 2. |
-| Captura representativa | [Figura 209](Capitulo4.md#figura-209) (personal de óptica) y [Figura 210](Capitulo4.md#figura-210) (paciente). |
+| Captura representativa | [Figura 216](Capitulo4.md#figura-216) (personal de óptica) y [Figura 217](Capitulo4.md#figura-217) (paciente). |
 
 <div style="break-before: page; page-break-before: always;"></div>
 
@@ -59,9 +59,9 @@ La Tabla CO1 registra los datos del video y el minuto en que empieza cada sesió
 
 El video presenta OptiFlow como una solución que reúne en un solo lugar la información y los procesos de la atención en ópticas. Muestra las funciones para el paciente —búsqueda de ópticas en un mapa, reserva de citas, pedidos, avisos y prueba virtual de monturas— y para el personal de la óptica —cotizaciones, ventas, inventario, taller y reportes—, además de la seguridad y los servicios en la nube. La captura muestra la búsqueda de ópticas cercanas y la opción de reservar una cita.
 
-<a id="figura-215"></a>
+<a id="figura-222"></a>
 
-**Figura 215**
+**Figura 222**
 
 *Búsqueda de ópticas cercanas y opción de reservar una cita en OptiFlow*
 
@@ -83,9 +83,9 @@ El video presenta OptiFlow como una solución que reúne en un solo lugar la inf
 
 El video empieza con una portada del equipo Logix y sigue con el testimonio de cada uno de los cinco integrantes.
 
-<a id="figura-216"></a>
+<a id="figura-223"></a>
 
-**Figura 216**
+**Figura 223**
 
 *Portada del video About the Team del equipo Logix*
 
