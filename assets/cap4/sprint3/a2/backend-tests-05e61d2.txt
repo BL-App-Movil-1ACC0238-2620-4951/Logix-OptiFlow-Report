@@ -1,0 +1,29 @@
+mvn -B test, backend develop 05e61d2, 29/11/2026, Java 21.0.11, Maven 3.9.16
+com.optiflow.platform.clinical.domain.model.aggregates.ClinicalCommercialRulesTest: tests=7 failures=0 errors=0 skipped=0
+com.optiflow.platform.clinical.infrastructure.outboundservices.PaymentGatewayAdapterTest: tests=6 failures=0 errors=0 skipped=0
+com.optiflow.platform.clinical.interfaces.rest.CheckoutApiTest: tests=5 failures=0 errors=0 skipped=0
+com.optiflow.platform.clinical.interfaces.rest.ClinicalCommercialApiTest: tests=3 failures=0 errors=0 skipped=0
+com.optiflow.platform.inventory.interfaces.rest.StoreInventoryApiTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.application.commandhandlers.SendPushNotificationHandlerTest: tests=3 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.application.eventhandlers.BirthdayDiscountSchedulerTest: tests=1 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.application.eventhandlers.ScheduledNotificationDispatcherTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.application.services.NotificationApplicationServiceTest: tests=6 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.domain.model.aggregates.NotificationAndLoyaltyRulesTest: tests=4 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.infrastructure.outboundservices.FirebaseMessagingAdapterTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.infrastructure.persistence.NotificationPersistenceIntegrationTest: tests=1 failures=0 errors=0 skipped=0
+com.optiflow.platform.notification.interfaces.rest.NotificationApiTest: tests=4 failures=0 errors=0 skipped=0
+com.optiflow.platform.production.domain.model.aggregates.ProductionTrackingRulesTest: tests=5 failures=0 errors=0 skipped=0
+com.optiflow.platform.production.interfaces.rest.ProductionTrackingApiTest: tests=3 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.acceptance.SearchBookingAcceptanceTest: tests=4 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.application.queryservices.GetPatientsByBirthdayQueryServiceTest: tests=1 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.domain.model.aggregates.AppointmentBookingRulesTest: tests=5 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.domain.model.valueobjects.GeoLocationTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.domain.model.valueobjects.PhoneNumberTest: tests=20 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.interfaces.rest.SearchAndBookingApiTest: tests=8 failures=0 errors=0 skipped=0
+com.optiflow.platform.searchbooking.interfaces.rest.assemblers.FromOpticalStoreQueryParamsAssemblerTest: tests=5 failures=0 errors=0 skipped=0
+com.optiflow.platform.shared.infrastructure.documentation.openapi.OpenApiDocumentationTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.shared.infrastructure.security.AuthenticationAuthorizationApiTest: tests=22 failures=0 errors=0 skipped=0
+com.optiflow.platform.shared.infrastructure.security.JwtTokenServiceTest: tests=2 failures=0 errors=0 skipped=0
+com.optiflow.platform.shared.infrastructure.seed.DataSeederTest: tests=1 failures=0 errors=0 skipped=0
+com.optiflow.platform.shared.interfaces.rest.ApiRequestErrorsTest: tests=9 failures=0 errors=0 skipped=0
+TOTAL: 27 suites, 135 tests, 0 failures, 0 errors, 0 skipped

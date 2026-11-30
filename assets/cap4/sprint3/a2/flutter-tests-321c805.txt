@@ -1,0 +1,5 @@
+flutter test, rama feature/registration-terms 321c805, 29/11/2026
+Flutter 3.47.7 • channel stable • https://github.com/flutter/flutter.git
+00:00 +59: test/localization_test.dart: language selector updates the access screen without losing entered data
+00:00 +60: test/localization_test.dart: language selector updates the access screen without losing entered data
+00:01 +61: All tests passed!

@@ -1,0 +1,66 @@
+Logix-OptiFlow-Mobile (Kotlin), rama main, commit a2bb026 (version 2.0.0)
+Comando: ./gradlew :app:testLocalDebugUnitTest --rerun-tasks
+Fecha: 30/11/2026 (hora de Lima)
+
+Suite | Pruebas | Fallos | Errores | Omitidas | Tiempo (s)
+AuthInterceptorTest | 4 | 0 | 0 | 0 | 0.352
+    - sends english as the default language
+    - does not send authorization without a session
+    - does not send authorization with a blank token
+    - sends the bearer token when there is a session
+ProductionApiTest | 3 | 0 | 0 | 0 | 0.686
+    - moving a stage patches only the status
+    - reads the work order with lenses and history
+    - a delay sends the reason and the new date
+SafeApiCallTest | 3 | 0 | 0 | 0 | 0.017
+    - does not swallow a cancellation
+    - returns the value of a successful call
+    - returns the error as a failure instead of throwing
+SearchBookingApiTest | 9 | 0 | 0 | 0 | 0.15
+    - a taken time slot arrives as a conflict
+    - the store agenda is read by day
+    - sign in posts the credentials and reads the session
+    - nearby search sends the location and radius
+    - cancelling patches the appointment status
+    - sign up sends the patient data
+    - wrong credentials arrive as an http error
+    - the profile update does not send email or password
+    - booking sends patient, store and time slot
+UnauthorizedInterceptorTest | 3 | 0 | 0 | 0 | 0.044
+    - a 401 without a token is a failed sign in, not an expired session
+    - a 401 with a token closes the session
+    - other responses keep the session
+DomainRulesTest | 8 | 0 | 0 | 0 | 0.012
+    - work orders follow the workshop stages in order
+    - a delivered work order has no next stage
+    - slots do not wrap past midnight
+    - a slot that does not fit before the end is not published
+    - a morning is split into thirty minute slots in Lima time
+    - the distance between Miraflores and San Isidro is about three kilometers
+    - a range shorter than one slot gives no slots
+    - the distance to the same point is zero
+RoleAccessTest | 7 | 0 | 0 | 0 | 0.005
+    - only the admin manages staff and opens reports
+    - sales advisor sells but does not see clinical care or reports
+    - technician only sees production
+    - a session knows if it belongs to a patient or to staff
+    - the role from the sign in response is recognized
+    - without a staff role there is no staff section
+    - optometrist works with agenda, patients and clinical care
+UseCasesTest | 8 | 0 | 0 | 0 | 0.029
+    - store slots are shown in time order
+    - if the initial stock fails the created frame is still reported
+    - without initial stock the frame is only added to the catalog
+    - a new frame enters the store stock with its initial units
+    - the first available slot skips past slots and stores without slots
+    - publishing a day sends every slot together
+    - staff members are sorted by name ignoring case
+    - if the catalog rejects the frame the stock is not touched
+StringResourcesTest | 5 | 0 | 0 | 0 | 0.081
+    - no text is empty
+    - apostrophes are escaped so android does not drop them
+    - both languages have the same keys
+    - both languages use the same placeholders
+    - the main screens are translated
+
+Total: 50 pruebas, 0 fallos, 0 errores, 0 omitidas. BUILD SUCCESSFUL

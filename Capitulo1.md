@@ -14,14 +14,16 @@ La visión de OptiFlow es convertirse en una plataforma de referencia para el ag
 
 **Alcance de la aplicación:** la propuesta integral comprende la búsqueda de ópticas, la consulta de catálogos y disponibilidad, la reserva de citas y el seguimiento posterior del paciente. Para TB1, el incremento del Sprint 1 se concentra en la búsqueda y reserva, correspondientes a US05 y US06.
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 1.1.2. Perfiles de integrantes del equipo
 
 
-Los perfiles de los integrantes del equipo se resumen en la Tabla 5.
+Los perfiles de los integrantes del equipo se resumen en la Tabla 6.
 
-<a id="tabla-5"></a>
+<a id="tabla-6"></a>
 
-**Tabla 5**
+**Tabla 6**
 
 *Perfiles de los integrantes del equipo*
 
@@ -34,6 +36,8 @@ Los perfiles de los integrantes del equipo se resumen en la Tabla 5.
 <img src="assets/members/Mariana.jpeg"> | Mariana Morocho Pinedo - u202411521 Soy estudiante de Ingeniería de Software. Cuento con conocimientos en lenguajes de programación como C++, Python y Java, los cuales he aplicado en distintos proyectos académicos orientados a la resolución de problemas y desarrollo de sistemas. Me caracterizo por ser proactiva y  con disposición de generar un buen ambiente.
 <img src="assets/members/cesar.jpeg"> | Quispe Llacsahuanga César Augusto - u202417405 Soy estudiante de Ingeniería de Software, interesado en el desarrollo de soluciones tecnológicas y el aprendizaje continuo en herramientas de programación. Cuento con conocimientos en lógica de programación, bases de datos y desarrollo de aplicaciones, lo que me permite contribuir en la construcción de sistemas eficientes. Me caracterizo por ser responsable, proactivo y con buena disposición para el trabajo en equipo, adaptándome a nuevos retos y aportando en el cumplimiento de los objetivos del proyecto.
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 1.2. Solution Profile
 
@@ -98,6 +102,8 @@ Estos resultados permiten establecer una relación directa con la problemática 
 Además, el uso de sistemas electrónicos para gestionar información clínica puede contribuir a mejorar la eficiencia operativa. Una revisión sistemática y metaanálisis encontró una reducción promedio de **22.4% en el tiempo de documentación** asociada al uso de historias clínicas electrónicas (Campanella et al., 2016), lo que respalda el valor de centralizar la información clínica y reducir procesos manuales.
 
 Es importante señalar que estos porcentajes corresponden a estudios realizados en diferentes contextos sanitarios y **no representan directamente una estimación del mercado peruano de ópticas**. Por ello, para OptiFlow se plantea utilizar estos resultados como referencia y posteriormente medir el impacto real de la solución mediante los indicadores definidos durante la validación del producto.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 1.2.2. Lean UX Process
 
@@ -256,16 +262,18 @@ Creemos que el seguimiento móvil de pedidos y las notificaciones oportunas redu
 #### 1.2.2.4. Lean UX Canvas
 
 
-El Lean UX Canvas de OptiFlow se muestra en la Figura 6.
+El Lean UX Canvas de OptiFlow se muestra en la Figura 9.
 
-<a id="figura-6"></a>
+<a id="figura-9"></a>
 
-**Figura 6**
+**Figura 9**
 
 *Lean UX Canvas de OptiFlow*
 
 ![Lean UX Canvas.png](assets/cap1/Lean%20UX%20Canvas.png)
 
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ## 1.3. Segmentos objetivo
 
