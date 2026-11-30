@@ -974,6 +974,8 @@ El backlog relaciona las historias con su prioridad y estimación para organizar
 | **21** | **US21** | Probador virtual de monturas | **Como** paciente, **quiero** probarme virtualmente las monturas del catálogo con la cámara de mi celular **para** elegir el modelo que mejor se adapta a mi rostro. | **8** | Sprint 3: implementación y cierre de aceptación. |
 
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 ### 2.4.4. Spike Stories
 
 Las historias de investigación resuelven una duda antes de extender la implementación. Para el cierre de TB2 se registra la investigación de los idiomas y los formatos del cliente Flutter, relacionada con B2 del plan de trabajo. Su límite de ocho horas controla el alcance; no representa una funcionalidad aceptada por el usuario.
@@ -995,6 +997,8 @@ Las historias de investigación resuelven una duda antes de extender la implemen
 | Resultado esperado | Decisión de implementación y pruebas que permiten completar B2; las capturas y los resultados se relacionan con el commit que los produce. |
 
 La investigación usa la [documentación oficial de internacionalización de Flutter](https://docs.flutter.dev/ui/internationalization). Se elige `gen-l10n` por sus recursos tipados y validación de parámetros. Los códigos de la API permanecen independientes de las etiquetas traducidas.
+
+<div style="break-before: page; page-break-before: always;"></div>
 
 ### 2.4.5. Technical Stories
 
