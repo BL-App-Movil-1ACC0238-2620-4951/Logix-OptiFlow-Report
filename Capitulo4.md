@@ -2243,8 +2243,6 @@ El backend y la aplicación Kotlin están publicados y probados. El cliente Flut
 
 ### 4.2.3. Sprint 3
 
-<!-- Las secciones 4.2.3.1 a 4.2.3.5, 4.2.3.7 y 4.2.3.9 las completan A1 y A2. Aquí van 4.2.3.6 y 4.2.3.8 (tarea A3). -->
-
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
 **Resumen del sprint.** El Sprint 3 cierra el incremento que se presenta en el Release Review del TB2. Su alcance está en el Sprint Backlog 3 (4.2.3.3). Frente al Sprint 2, [COMPLETAR: resumen de 3 a 5 líneas de lo que se terminó y de lo que quedó fuera, tomado de 4.2.3.3 y de los commits]. Entre las mejoras de este sprint están el idioma de la Landing Page (inglés por defecto y español es-419) y la aceptación de los términos y condiciones al registrarse [COMPLETAR: quitar lo que no se terminó].
