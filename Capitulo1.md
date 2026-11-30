@@ -262,11 +262,11 @@ Creemos que el seguimiento móvil de pedidos y las notificaciones oportunas redu
 #### 1.2.2.4. Lean UX Canvas
 
 
-El Lean UX Canvas de OptiFlow se muestra en la Figura 8.
+El Lean UX Canvas de OptiFlow se muestra en la Figura 9.
 
-<a id="figura-8"></a>
+<a id="figura-9"></a>
 
-**Figura 8**
+**Figura 9**
 
 *Lean UX Canvas de OptiFlow*
 
