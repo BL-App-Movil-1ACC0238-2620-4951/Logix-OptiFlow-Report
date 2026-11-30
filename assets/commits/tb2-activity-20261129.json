@@ -1,0 +1,269 @@
+{
+  "corte": "2026-11-29",
+  "periodo": "2026-11-13 a 2026-11-29, America/Lima",
+  "report_develop": "6e2d04ad79e4fa5a931528def9d352c0660298bd",
+  "report_historial_sin_merges": 216,
+  "flutter_develop": "231e941c4936a82e6d0024809948073fd75d549e",
+  "repositorios": [
+    {
+      "name": "Report",
+      "branch": "develop",
+      "retrieved": 11,
+      "commits": [
+        {
+          "sha": "f30f6686d09fcfffbd937623dd1400e33ddf1de5",
+          "author": "Patto04",
+          "date": "2026-11-29T14:00:50Z",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "d47e669753ff3aee49fb625945da3af6c4df6333",
+          "author": "Patto04",
+          "date": "2026-11-29T13:57:50Z",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "398c0ebae95036bcea465de717cc5e68bddae58b",
+          "author": "Patto04",
+          "date": "2026-11-29T13:56:13Z",
+          "message": "docs: add optpmetrist 2."
+        },
+        {
+          "sha": "939a46b93270be82580f32a34ebd78a4afcd0af0",
+          "author": "THECOMAX",
+          "date": "2026-11-29T06:23:46Z",
+          "message": "fix: interview link modified"
+        },
+        {
+          "sha": "71de53a4a41e5ec55c969d101958b984a2aba8c7",
+          "author": "THECOMAX",
+          "date": "2026-11-29T06:11:35Z",
+          "message": "feat: interview patient added"
+        },
+        {
+          "sha": "68e838f1fa7c68809d376e1b99d788682fff9344",
+          "author": "user20-bit",
+          "date": "2026-11-28T01:43:40Z",
+          "message": "docs: fill pending av2 fields and add page breaks per section"
+        }
+      ]
+    },
+    {
+      "name": "Flutter",
+      "branch": "develop",
+      "retrieved": 46,
+      "commits": [
+        {
+          "sha": "81edf5d98a39fe68a694487d125f36f32e9f4c39",
+          "author": "user20-bit",
+          "date": "2026-11-28T03:01:05Z",
+          "message": "feat: Fix iOS face detection in virtual try-on"
+        },
+        {
+          "sha": "2d8ef8d336973eb2f958ec001c647c0fa28af93c",
+          "author": "user20-bit",
+          "date": "2026-11-28T02:56:09Z",
+          "message": "feat: Add staff help and agenda navigation"
+        },
+        {
+          "sha": "53c6d250774b17292ef986b8a791124aae9ebc65",
+          "author": "Felixb14",
+          "date": "2026-11-26T07:58:13Z",
+          "message": "fix: home card overflow"
+        },
+        {
+          "sha": "9d07c420414d295fed07ccac00429b65b02c73d1",
+          "author": "Felixb14",
+          "date": "2026-11-26T07:53:36Z",
+          "message": "fix: improve ios support"
+        },
+        {
+          "sha": "30660fe88b2219bec4c7963f56e0717c1770c677",
+          "author": "Felixb14",
+          "date": "2026-11-26T07:25:44Z",
+          "message": "chore: use optiflow launcher icon and app name"
+        },
+        {
+          "sha": "2263b4d8614ebcbd5476045b2879a764cb11898c",
+          "author": "Felixb14",
+          "date": "2026-11-26T06:48:51Z",
+          "message": "chore: add release signing, version 1.1.0 and build guide"
+        },
+        {
+          "sha": "17f12658a74717c83539b68ac3ab504d97a264e6",
+          "author": "Felixb14",
+          "date": "2026-11-26T06:36:10Z",
+          "message": "chore: add iOS camera and location permission texts"
+        },
+        {
+          "sha": "713138622ec097fc7131252dd32b98faf0f162c1",
+          "author": "Felixb14",
+          "date": "2026-11-26T06:25:50Z",
+          "message": "feat: add virtual frame try-on with face detection"
+        },
+        {
+          "sha": "1391ce123249c9f29bd9555403cef3ca353be63c",
+          "author": "Felixb14",
+          "date": "2026-11-26T06:05:11Z",
+          "message": "feat: add push notifications with firebase messaging"
+        },
+        {
+          "sha": "98be27cb0ccc6999480ada7c142d196c0de854f4",
+          "author": "Felixb14",
+          "date": "2026-11-26T05:24:59Z",
+          "message": "fix: show patient dates in Lima time"
+        },
+        {
+          "sha": "a9ff1e60fd001174be885a5c2230527cd4e5a545",
+          "author": "Felixb14",
+          "date": "2026-11-25T22:57:00Z",
+          "message": "fix: load patient purchases when profile opens after login"
+        },
+        {
+          "sha": "38fc291fe47a9e2ab571fb46da8e4d12e77ac3d3",
+          "author": "Felixb14",
+          "date": "2026-11-25T22:03:34Z",
+          "message": "feat: add offline cache with sqflite"
+        },
+        {
+          "sha": "789c35d6966a8dc3f339497d060745ad1c26867e",
+          "author": "Felixb14",
+          "date": "2026-11-25T21:52:13Z",
+          "message": "feat: add staff, suppliers and schedule management"
+        },
+        {
+          "sha": "f6b2113ee4d519b39087fd424d537088c85309ec",
+          "author": "Felixb14",
+          "date": "2026-11-25T21:36:16Z",
+          "message": "feat: add alerts and reports design with csv export"
+        },
+        {
+          "sha": "54f0478301bd69a9f32d375a511fbaf508acd29b",
+          "author": "Felixb14",
+          "date": "2026-11-25T21:28:29Z",
+          "message": "feat: add inventory design and new frame form"
+        },
+        {
+          "sha": "7cbcd355079ae459f526fb6b8a63cc72af718ba9",
+          "author": "Felixb14",
+          "date": "2026-11-25T21:12:56Z",
+          "message": "feat: add work order tracking and production board"
+        },
+        {
+          "sha": "1fa3bd58e5af53c2951c7977fb8e46ac4e85d261",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:57:34Z",
+          "message": "feat: add barcode scanner with camera"
+        },
+        {
+          "sha": "9fdad11070068fe536bd756fb1b8c31a40be09c3",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:53:54Z",
+          "message": "feat: add quote and sale design with open sales in patient record"
+        },
+        {
+          "sha": "0d1f3cf2a9982d9d0cce5b3aaa0bfa34d0ce7d4b",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:47:45Z",
+          "message": "feat: add clinical care design"
+        },
+        {
+          "sha": "2fa9712a8ad489ebdcfb10a551ac8e730592c85c",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:43:21Z",
+          "message": "feat: add staff patients, record and new appointment design"
+        },
+        {
+          "sha": "3d0e5501a63d7950ed67ccbc3c368c94ad77670a",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:23:01Z",
+          "message": "feat: add staff home and agenda design"
+        },
+        {
+          "sha": "41eecff946777d8675521ce20bb01d4a09ab2041",
+          "author": "Felixb14",
+          "date": "2026-11-25T20:05:14Z",
+          "message": "feat: add patient profile, settings and info screens"
+        },
+        {
+          "sha": "8195721dfefb8d5655ed5f2799fc743b0f5b882a",
+          "author": "Felixb14",
+          "date": "2026-11-25T19:57:43Z",
+          "message": "feat: add patient orders tracking and purchases payment"
+        },
+        {
+          "sha": "7862536a556ff163a030d93c41e6607fe73933c2",
+          "author": "Felixb14",
+          "date": "2026-11-25T19:33:25Z",
+          "message": "feat: add patient prescriptions list and detail"
+        },
+        {
+          "sha": "c3835bffb6daf158bff11b51000c0b60e232b57c",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:53:18Z",
+          "message": "feat: use spanish material localizations"
+        },
+        {
+          "sha": "fbac682bf6de18a692c39f44b2079c7e0070bb56",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:50:34Z",
+          "message": "feat: add patient appointments flow"
+        },
+        {
+          "sha": "a72ca4c310b1539d58fcca99dc0fc0957dc17be2",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:43:02Z",
+          "message": "feat: add frame catalog and detail"
+        },
+        {
+          "sha": "981be2f7864aae2f10c8d30ab55d441c728006b1",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:33:44Z",
+          "message": "feat: add store search with map and location"
+        },
+        {
+          "sha": "01f8b3c4ec6c07afa4155eb1c7b0ccadb7234fb5",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:26:58Z",
+          "message": "feat: add patient home and notifications"
+        },
+        {
+          "sha": "351bd072d9e6298e824e91c456fcd60049d86e3d",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:20:48Z",
+          "message": "feat: add kotlin design system"
+        },
+        {
+          "sha": "3ec741d39039562ad1e2fa2efa721c024edf9f98",
+          "author": "Felixb14",
+          "date": "2026-11-25T18:04:15Z",
+          "message": "chore: replace demo data with api data"
+        },
+        {
+          "sha": "df92895e2b08106bd836d8d44d4b6c16caaefabd",
+          "author": "Felixb14",
+          "date": "2026-11-25T17:27:08Z",
+          "message": "refactor: split app state into view models"
+        },
+        {
+          "sha": "7bf319a58a7fbc857f7b36c7d8de1dd5a6b3a868",
+          "author": "Felixb14",
+          "date": "2026-11-25T17:07:53Z",
+          "message": "refactor: organize code by bounded context with get_it"
+        }
+      ]
+    },
+    {
+      "name": "Back-End",
+      "branch": "develop",
+      "retrieved": 0,
+      "commits": []
+    },
+    {
+      "name": "landing-page",
+      "branch": "main",
+      "retrieved": 0,
+      "commits": []
+    }
+  ]
+}
